@@ -60,9 +60,9 @@
 | 公共交通部落 | [@fhs_publictransport_zone](https://t.me/fhs_publictransport_zone) | 582 | 公共交通相关的个人频道，涉及杭州公交和地铁。 |
 
 <a id="section-channel-2"></a>
-| 环球网 | [@huanqiu_news](https://t.me/huanqiu_news) | 1,263 | 环球网非官方发布频道。 |
+| 环球网 | [@huanqiu_news](https://t.me/huanqiu_news) | 1,265 | 环球网非官方发布频道。 |
 
-| 台湾 中央社 香港 苹果日报 | [@ttww_rss](https://t.me/ttww_rss) | 7,119 | \[RSS全文订阅 实时更新\]	。 |
+| 台湾 中央社 香港 苹果日报 | [@ttww_rss](https://t.me/ttww_rss) | 7,125 | \[RSS全文订阅 实时更新\]	。 |
 
 | Anyway.Now | [@anwnews](https://t.me/anwnews) | 1,725 | 读者诸君你好。 |
 
@@ -74,7 +74,9 @@
 
 | Crypto Market Aggregator / 币圈新闻汇总 | [@cryptomarketaggregator](https://t.me/cryptomarketaggregator) | 8,794 | AI自动汇总币圈新闻。 |
 
-| 工劳快讯：关注当代打工人 | [@laborpower](https://t.me/laborpower) | 8,910 | 我们发布最新中国工人。 |
+| 工劳快讯：关注当代打工人 | [@laborpower](https://t.me/laborpower) | 8,918 | 我们发布最新中国工人。 |
+
+| 禁闻网 | [@jinxw](https://t.me/jinxw) | 10,261 | 禁闻网新闻频道。 |
 
 ### 💻 数码科技
 
@@ -223,6 +225,8 @@
 
 <a id="section-channel-8"></a>
 | BBC news | [@bbc_chinese_news](https://t.me/bbc_chinese_news) | 610 | BBC非官方新闻发布频道。 |
+
+| 热门短剧影视分享 | [@zh_video](https://t.me/zh_video) | 5,433 | 热门短剧影视分享		内容均收集。 |
 
 ### 🎵 音乐音频
 
@@ -437,8 +441,8 @@
 | QDOWGLE | [@ZH_wool](https://t.me/ZH_wool) | 114 | - |
 | Tbo 交流群 | [@TboJiangGroup](https://t.me/TboJiangGroup) | 51 | Tbo 框架用户讨论群的加入入口。 |
 | 𝐕 𝐀 𝐆 𝐔 𝐄 - 針 | [@oz_sensei](https://t.me/oz_sensei) | 46 | - |
-| 参考消息 | [@cankaoxiaoxi_news](https://t.me/cankaoxiaoxi_news) | 835 | 参考消息非官方发布频道。 |
-| 全港交通消息 | [@hk_traffic_news](https://t.me/hk_traffic_news) | 43,539 | 全港即時最新交通消息 	RTH。 |
+| 参考消息 | [@cankaoxiaoxi_news](https://t.me/cankaoxiaoxi_news) | 844 | 参考消息非官方发布频道。 |
+| 全港交通消息 | [@hk_traffic_news](https://t.me/hk_traffic_news) | 43,487 | 全港即時最新交通消息 	RTH。 |
 | アニメ新番組 Ch | [@bangumi_online_ch](https://t.me/bangumi_online_ch) | 5,093 | You can view an。 |
 | 好软分享·列表频道 | [@haoruanfenxianglist](https://t.me/haoruanfenxianglist) | 4,492 | 👇列表清单👇	⭐️  ⭐️	👆。 |
 | 今日诗词 | [@jinrishici](https://t.me/jinrishici) | 1,185 | 利用今日诗词API。 |
@@ -449,7 +453,7 @@
 | 502云寄售 | [@fakw502](https://t.me/fakw502) | 9,225 | 负责人 - @fakw502k。 |
 | 9Marks 健康教会九标志 | [@ixmarkscn](https://t.me/ixmarkscn) | 2,403 | 九标志事工存在的目的是为了用圣。 |
 | vchat闲谈 | [@v_chat_channel](https://t.me/v_chat_channel) | 1,210 | 目前发布开机通知。 |
-| 小夜美目美化 | [@xymhbnb](https://t.me/xymhbnb) | 1,729 | You can view an。 |
+| 小夜美目美化 | [@xymhbnb](https://t.me/xymhbnb) | 1,724 | You can view an。 |
 
 
 

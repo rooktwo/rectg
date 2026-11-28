@@ -1,10 +1,10 @@
 {
   "added": [
-    "v_chat_channel",
-    "xymhbnb"
+    "jinxw",
+    "zh_video"
   ],
-  "generated_at": "2026-11-27T22:30:20.715589+00:00",
-  "readme_sha256": "b65bfb687601ed275f88ab6084a315856c46570c0839a45f1288d7d3525f8925",
+  "generated_at": "2026-11-28T22:30:11.837483+00:00",
+  "readme_sha256": "90ed75ac8a052dfaa9b6b7a9a3d36f2e4745eea8de13388589dd2427aee36f0f",
   "removed": [],
   "resources": {
     "abcthoughts": {
@@ -218,8 +218,8 @@
       "reviewPending": false
     },
     "cankaoxiaoxi_news": {
-      "countCheckedAt": "2026-11-20T02:40:51.068704+00:00",
-      "countStale": true,
+      "countCheckedAt": "2026-11-28T04:52:17.682471+00:00",
+      "countStale": false,
       "listConflict": false,
       "reviewPending": false
     },
@@ -524,14 +524,14 @@
       "reviewPending": false
     },
     "hk_traffic_news": {
-      "countCheckedAt": "2026-11-20T04:49:05.611930+00:00",
-      "countStale": true,
+      "countCheckedAt": "2026-11-28T07:13:06.902737+00:00",
+      "countStale": false,
       "listConflict": false,
       "reviewPending": false
     },
     "huanqiu_news": {
-      "countCheckedAt": "2026-11-20T04:58:33.681359+00:00",
-      "countStale": true,
+      "countCheckedAt": "2026-11-28T14:12:08.198943+00:00",
+      "countStale": false,
       "listConflict": false,
       "reviewPending": false
     },
@@ -601,6 +601,11 @@
       "listConflict": false,
       "reviewPending": false
     },
+    "jinxw": {
+      "countCheckedAt": "2026-11-27T11:42:53.216147+00:00",
+      "countStale": false,
+      "reviewPending": false
+    },
     "jisfw": {
       "countCheckedAt": "2026-11-14T18:54:16.623108+00:00",
       "countStale": true,
@@ -656,10 +661,10 @@
       "reviewPending": true
     },
     "laborpower": {
-      "countCheckedAt": "2026-11-20T05:41:00.640985+00:00",
+      "countCheckedAt": "2026-11-18T18:10:30.902232+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "laoself": {
       "countCheckedAt": "2026-11-14T19:00:03.812155+00:00",
@@ -1538,8 +1543,8 @@
       "reviewPending": true
     },
     "ttww_rss": {
-      "countCheckedAt": "2026-11-20T21:36:44.273094+00:00",
-      "countStale": true,
+      "countCheckedAt": "2026-11-28T10:14:36.781044+00:00",
+      "countStale": false,
       "listConflict": false,
       "reviewPending": false
     },
@@ -1604,8 +1609,9 @@
       "reviewPending": false
     },
     "v_chat_channel": {
-      "countCheckedAt": "2026-11-27T05:57:24.677175+00:00",
+      "countCheckedAt": "2026-11-27T18:43:44.369249+00:00",
       "countStale": false,
+      "listConflict": false,
       "reviewPending": false
     },
     "v_zelenskiy_official": {
@@ -1652,7 +1658,7 @@
     },
     "wikipedia_zh_patrol": {
       "countCheckedAt": "2026-11-21T19:22:10.166204+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -1723,8 +1729,9 @@
       "reviewPending": true
     },
     "xymhbnb": {
-      "countCheckedAt": "2026-11-27T18:47:24.936445+00:00",
+      "countCheckedAt": "2026-11-28T18:51:30.987766+00:00",
       "countStale": false,
+      "listConflict": false,
       "reviewPending": false
     },
     "yeqingjie_gjg666": {
@@ -1775,6 +1782,11 @@
       "listConflict": false,
       "reviewPending": true
     },
+    "zh_video": {
+      "countCheckedAt": "2026-11-28T10:43:29.824687+00:00",
+      "countStale": false,
+      "reviewPending": false
+    },
     "zh_wool": {
       "countCheckedAt": null,
       "countStale": true,
@@ -1783,7 +1795,7 @@
     },
     "zhihu_bazaar": {
       "countCheckedAt": "2026-11-21T21:57:04.458571+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -1813,8 +1825,11 @@
     }
   },
   "updated_counts": [
-    "cloud_nas",
-    "jinrishici",
-    "fakw502"
+    "huanqiu_news",
+    "ttww_rss",
+    "laborpower",
+    "cankaoxiaoxi_news",
+    "hk_traffic_news",
+    "xymhbnb"
   ]
 }
