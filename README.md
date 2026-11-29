@@ -74,9 +74,13 @@
 
 | Crypto Market Aggregator / 币圈新闻汇总 | [@cryptomarketaggregator](https://t.me/cryptomarketaggregator) | 8,794 | AI自动汇总币圈新闻。 |
 
-| 工劳快讯：关注当代打工人 | [@laborpower](https://t.me/laborpower) | 8,918 | 我们发布最新中国工人。 |
+| 工劳快讯：关注当代打工人 | [@laborpower](https://t.me/laborpower) | 8,915 | 我们发布最新中国工人。 |
 
 | 禁闻网 | [@jinxw](https://t.me/jinxw) | 10,261 | 禁闻网新闻频道。 |
+
+| 中国股市财经新闻阅读 A股票 | [@astock233](https://t.me/astock233) | 7,478 | 市面上的快讯频道充斥着大量冗余。 |
+
+| 中国数字时代(非官方) | [@letscorp](https://t.me/letscorp) | 1,125 | 中国数字时代 (China D。 |
 
 ### 💻 数码科技
 
@@ -447,7 +451,7 @@
 | 好软分享·列表频道 | [@haoruanfenxianglist](https://t.me/haoruanfenxianglist) | 4,492 | 👇列表清单👇	⭐️  ⭐️	👆。 |
 | 今日诗词 | [@jinrishici](https://t.me/jinrishici) | 1,185 | 利用今日诗词API。 |
 | 北美跳槽面经 | [@usinterview](https://t.me/usinterview) | 546 | You can view an。 |
-| RTHK即時新聞 | [@rthk_new_c](https://t.me/rthk_new_c) | 48,824 | RTHK即時新聞 	RTHK。 |
+| RTHK即時新聞 | [@rthk_new_c](https://t.me/rthk_new_c) | 48,724 | RTHK即時新聞 	RTHK。 |
 | 春都早桜风曼暖 | [@sakurato](https://t.me/sakurato) | 13,454 | You can view an。 |
 | Trump.truthsocial_中文 | [@trump_ts](https://t.me/trump_ts) | 4,287 | You can view an。 |
 | 502云寄售 | [@fakw502](https://t.me/fakw502) | 9,225 | 负责人 - @fakw502k。 |

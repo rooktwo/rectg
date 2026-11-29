@@ -1,57 +1,57 @@
 {
   "added": [
-    "jinxw",
-    "zh_video"
+    "astock233",
+    "letscorp"
   ],
-  "generated_at": "2026-11-28T22:30:11.837483+00:00",
-  "readme_sha256": "90ed75ac8a052dfaa9b6b7a9a3d36f2e4745eea8de13388589dd2427aee36f0f",
+  "generated_at": "2026-11-29T22:30:12.557332+00:00",
+  "readme_sha256": "742ec07a840114eede60f6affb8a41ca22e16dc649cc1f1b387fca9a8218066b",
   "removed": [],
   "resources": {
     "abcthoughts": {
       "countCheckedAt": "2026-11-22T18:19:30.606979+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": true
     },
     "abiyahmedaliofficial": {
       "countCheckedAt": "2026-11-22T18:27:01.035873+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": true,
       "reviewPending": true
     },
     "aboutrss": {
       "countCheckedAt": "2026-11-22T18:18:38.272215+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": true
     },
     "acgstickers": {
       "countCheckedAt": "2026-11-22T18:25:37.326396+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": true,
       "reviewPending": true
     },
     "adclose": {
       "countCheckedAt": "2026-11-22T18:24:03.110475+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": true
     },
     "agentone_r": {
       "countCheckedAt": "2026-11-22T18:26:08.716661+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": true
     },
     "ai_copilot_channel": {
       "countCheckedAt": "2026-11-22T18:19:09.676005+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": true
     },
     "alistshare": {
       "countCheckedAt": "2026-11-22T18:24:55.418168+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": true
     },
@@ -63,13 +63,13 @@
     },
     "apod_hans": {
       "countCheckedAt": "2026-11-22T18:25:58.257312+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
     "app_store": {
       "countCheckedAt": "2026-11-22T18:24:24.034327+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -81,26 +81,31 @@
     },
     "applenuts": {
       "countCheckedAt": "2026-11-22T18:18:59.202483+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": true
     },
     "apppie": {
       "countCheckedAt": "2026-11-22T18:24:44.957182+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": true
     },
     "archlinuxcn": {
       "countCheckedAt": "2026-11-22T18:22:07.963302+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": true
     },
     "archlinuxcn_updates": {
       "countCheckedAt": "2026-11-22T18:22:28.919251+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
+      "reviewPending": false
+    },
+    "astock233": {
+      "countCheckedAt": "2026-11-27T08:57:51.502963+00:00",
+      "countStale": false,
       "reviewPending": false
     },
     "awesomechatgpt": {
@@ -137,7 +142,7 @@
       "countCheckedAt": "2026-11-23T18:07:03.873297+00:00",
       "countStale": false,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "bbc_chinese_news": {
       "countCheckedAt": "2026-11-19T20:39:10.266056+00:00",
@@ -602,8 +607,9 @@
       "reviewPending": false
     },
     "jinxw": {
-      "countCheckedAt": "2026-11-27T11:42:53.216147+00:00",
+      "countCheckedAt": "2026-11-28T18:51:51.959832+00:00",
       "countStale": false,
+      "listConflict": false,
       "reviewPending": false
     },
     "jisfw": {
@@ -661,10 +667,10 @@
       "reviewPending": true
     },
     "laborpower": {
-      "countCheckedAt": "2026-11-18T18:10:30.902232+00:00",
-      "countStale": true,
+      "countCheckedAt": "2026-11-28T15:53:49.162934+00:00",
+      "countStale": false,
       "listConflict": false,
-      "reviewPending": true
+      "reviewPending": false
     },
     "laoself": {
       "countCheckedAt": "2026-11-14T19:00:03.812155+00:00",
@@ -683,6 +689,11 @@
       "countStale": true,
       "listConflict": false,
       "reviewPending": true
+    },
+    "letscorp": {
+      "countCheckedAt": "2026-11-29T14:21:55.052428+00:00",
+      "countStale": false,
+      "reviewPending": false
     },
     "lightfantasy": {
       "countCheckedAt": "2026-11-20T19:12:39.134336+00:00",
@@ -1076,7 +1087,7 @@
     },
     "rachelnotice": {
       "countCheckedAt": "2026-11-22T19:06:48.932293+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": true
     },
@@ -1094,7 +1105,7 @@
     },
     "reejob": {
       "countCheckedAt": "2026-11-22T19:09:15.545097+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": true
     },
@@ -1105,8 +1116,8 @@
       "reviewPending": true
     },
     "rthk_new_c": {
-      "countCheckedAt": "2026-11-19T19:49:38.245270+00:00",
-      "countStale": true,
+      "countCheckedAt": "2026-11-29T05:22:08.005164+00:00",
+      "countStale": false,
       "listConflict": false,
       "reviewPending": false
     },
@@ -1783,8 +1794,9 @@
       "reviewPending": true
     },
     "zh_video": {
-      "countCheckedAt": "2026-11-28T10:43:29.824687+00:00",
+      "countCheckedAt": "2026-11-28T18:52:23.388323+00:00",
       "countStale": false,
+      "listConflict": false,
       "reviewPending": false
     },
     "zh_wool": {
@@ -1825,11 +1837,7 @@
     }
   },
   "updated_counts": [
-    "huanqiu_news",
-    "ttww_rss",
     "laborpower",
-    "cankaoxiaoxi_news",
-    "hk_traffic_news",
-    "xymhbnb"
+    "rthk_new_c"
   ]
 }
