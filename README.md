@@ -78,9 +78,11 @@
 
 | 禁闻网 | [@jinxw](https://t.me/jinxw) | 10,261 | 禁闻网新闻频道。 |
 
-| 中国股市财经新闻阅读 A股票 | [@astock233](https://t.me/astock233) | 7,478 | 市面上的快讯频道充斥着大量冗余。 |
+| 中国股市财经新闻阅读 A股票 | [@astock233](https://t.me/astock233) | 7,510 | 市面上的快讯频道充斥着大量冗余。 |
 
 | 中国数字时代(非官方) | [@letscorp](https://t.me/letscorp) | 1,125 | 中国数字时代 (China D。 |
+
+| 透视大马 | [@themalaysianinsightcn](https://t.me/themalaysianinsightcn) | 1,809 | 《透视大马》对马来西亚政治。 |
 
 ### 💻 数码科技
 
@@ -458,6 +460,8 @@
 | 9Marks 健康教会九标志 | [@ixmarkscn](https://t.me/ixmarkscn) | 2,403 | 九标志事工存在的目的是为了用圣。 |
 | vchat闲谈 | [@v_chat_channel](https://t.me/v_chat_channel) | 1,210 | 目前发布开机通知。 |
 | 小夜美目美化 | [@xymhbnb](https://t.me/xymhbnb) | 1,724 | You can view an。 |
+| 说真话的徐某人 | [@mountaintalk](https://t.me/mountaintalk) | 1,966 | 欢迎订阅油管主频道。 |
+
 
 
 
