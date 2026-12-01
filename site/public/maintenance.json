@@ -1,10 +1,11 @@
 {
   "added": [
-    "mountaintalk",
-    "themalaysianinsightcn"
+    "livenews_7x24",
+    "push_forum",
+    "remote_job_cn"
   ],
-  "generated_at": "2026-11-30T22:30:12.391073+00:00",
-  "readme_sha256": "c63dfeec4a20ac1e7c2f917c89fe656f51269a942bef7fa49cac9bb9a3851b28",
+  "generated_at": "2026-12-01T22:30:15.328008+00:00",
+  "readme_sha256": "5e0ee5aa88db25afc7b35dfbc80f02a966e9fbbd3fa75f0e97ed8c3981234f7e",
   "removed": [],
   "resources": {
     "abcthoughts": {
@@ -727,6 +728,11 @@
       "listConflict": false,
       "reviewPending": true
     },
+    "livenews_7x24": {
+      "countCheckedAt": "2026-11-29T05:36:26.639673+00:00",
+      "countStale": false,
+      "reviewPending": false
+    },
     "lover_links": {
       "countCheckedAt": "2026-11-14T19:06:00.847763+00:00",
       "countStale": true,
@@ -830,8 +836,9 @@
       "reviewPending": true
     },
     "mountaintalk": {
-      "countCheckedAt": "2026-11-30T02:33:21.683598+00:00",
+      "countCheckedAt": "2026-11-30T18:24:04.435703+00:00",
       "countStale": false,
+      "listConflict": false,
       "reviewPending": false
     },
     "movieanywhere": {
@@ -1056,6 +1063,11 @@
       "listConflict": true,
       "reviewPending": true
     },
+    "push_forum": {
+      "countCheckedAt": "2026-12-01T04:07:35.858211+00:00",
+      "countStale": false,
+      "reviewPending": false
+    },
     "pvszforquanx": {
       "countCheckedAt": "2026-11-14T19:46:40.387420+00:00",
       "countStale": true,
@@ -1115,6 +1127,11 @@
       "countStale": true,
       "listConflict": false,
       "reviewPending": true
+    },
+    "remote_job_cn": {
+      "countCheckedAt": "2026-11-23T15:02:45.980511+00:00",
+      "countStale": false,
+      "reviewPending": false
     },
     "reutersworldchannel": {
       "countCheckedAt": null,
@@ -1471,8 +1488,9 @@
       "reviewPending": true
     },
     "themalaysianinsightcn": {
-      "countCheckedAt": "2026-11-29T23:36:22.983501+00:00",
+      "countCheckedAt": "2026-11-30T18:23:53.940018+00:00",
       "countStale": false,
+      "listConflict": false,
       "reviewPending": false
     },
     "thespeechless": {
@@ -1627,7 +1645,7 @@
     },
     "usinterview": {
       "countCheckedAt": "2026-11-24T19:15:42.924312+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -1849,6 +1867,6 @@
     }
   },
   "updated_counts": [
-    "astock233"
+    "themalaysianinsightcn"
   ]
 }
