@@ -84,7 +84,9 @@
 
 | 透视大马 | [@themalaysianinsightcn](https://t.me/themalaysianinsightcn) | 1,812 | 《透视大马》对马来西亚政治。 |
 
-| 财经资讯7x24 | [@livenews_7x24](https://t.me/livenews_7x24) | 1,919 | 财经资讯7x24滚动发布		维。 |
+| 财经资讯7x24 | [@livenews_7x24](https://t.me/livenews_7x24) | 1,923 | 财经资讯7x24滚动发布		维。 |
+
+| 彭博中文 股票财经新闻 | [@bloombergzh](https://t.me/bloombergzh) | 12,721 | 彭博新闻社（Bloomberg。 |
 
 ### 💻 数码科技
 
@@ -463,8 +465,8 @@
 | vchat闲谈 | [@v_chat_channel](https://t.me/v_chat_channel) | 1,210 | 目前发布开机通知。 |
 | 小夜美目美化 | [@xymhbnb](https://t.me/xymhbnb) | 1,724 | You can view an。 |
 | 说真话的徐某人 | [@mountaintalk](https://t.me/mountaintalk) | 1,966 | 欢迎订阅油管主频道。 |
-| 信息推送 | [@push_forum](https://t.me/push_forum) | 1,660 | 聚合订阅推送	消息太多。 |
-| 远程工作Hub | [@remote_job_cn](https://t.me/remote_job_cn) | 603 | 分享全球远程工作相关的文章。 |
+| 信息推送 | [@push_forum](https://t.me/push_forum) | 1,658 | 聚合订阅推送	消息太多。 |
+| 远程工作Hub | [@remote_job_cn](https://t.me/remote_job_cn) | 609 | 分享全球远程工作相关的文章。 |
 
 
 

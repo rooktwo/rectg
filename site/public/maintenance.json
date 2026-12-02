@@ -1,11 +1,9 @@
 {
   "added": [
-    "livenews_7x24",
-    "push_forum",
-    "remote_job_cn"
+    "bloombergzh"
   ],
-  "generated_at": "2026-12-01T22:30:15.328008+00:00",
-  "readme_sha256": "5e0ee5aa88db25afc7b35dfbc80f02a966e9fbbd3fa75f0e97ed8c3981234f7e",
+  "generated_at": "2026-12-02T22:30:30.982572+00:00",
+  "readme_sha256": "bc7eee51842576b9a892d372433de74ca741a670702454aac675d4991a41e19d",
   "removed": [],
   "resources": {
     "abcthoughts": {
@@ -182,6 +180,11 @@
       "listConflict": false,
       "reviewPending": true
     },
+    "bloombergzh": {
+      "countCheckedAt": "2026-12-01T18:28:24.741021+00:00",
+      "countStale": false,
+      "reviewPending": false
+    },
     "botnews": {
       "countCheckedAt": "2026-11-14T18:07:37.714306+00:00",
       "countStale": true,
@@ -238,7 +241,7 @@
     },
     "cctv_news_official": {
       "countCheckedAt": "2026-11-25T18:04:17.307939+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -729,8 +732,9 @@
       "reviewPending": true
     },
     "livenews_7x24": {
-      "countCheckedAt": "2026-11-29T05:36:26.639673+00:00",
+      "countCheckedAt": "2026-12-01T18:48:33.912207+00:00",
       "countStale": false,
+      "listConflict": false,
       "reviewPending": false
     },
     "lover_links": {
@@ -1064,8 +1068,9 @@
       "reviewPending": true
     },
     "push_forum": {
-      "countCheckedAt": "2026-12-01T04:07:35.858211+00:00",
+      "countCheckedAt": "2026-12-01T18:48:54.848956+00:00",
       "countStale": false,
+      "listConflict": false,
       "reviewPending": false
     },
     "pvszforquanx": {
@@ -1129,8 +1134,9 @@
       "reviewPending": true
     },
     "remote_job_cn": {
-      "countCheckedAt": "2026-11-23T15:02:45.980511+00:00",
+      "countCheckedAt": "2026-12-01T18:49:05.319359+00:00",
       "countStale": false,
+      "listConflict": false,
       "reviewPending": false
     },
     "reutersworldchannel": {
@@ -1507,7 +1513,7 @@
     },
     "tiaalert": {
       "countCheckedAt": "2026-11-25T18:03:56.352695+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -1705,7 +1711,7 @@
     },
     "windseasonhk": {
       "countCheckedAt": "2026-11-25T18:03:35.348192+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -1867,6 +1873,8 @@
     }
   },
   "updated_counts": [
-    "themalaysianinsightcn"
+    "livenews_7x24",
+    "push_forum",
+    "remote_job_cn"
   ]
 }
