@@ -1,9 +1,9 @@
 {
   "added": [
-    "bloombergzh"
+    "jia17888"
   ],
-  "generated_at": "2026-12-02T22:30:30.982572+00:00",
-  "readme_sha256": "bc7eee51842576b9a892d372433de74ca741a670702454aac675d4991a41e19d",
+  "generated_at": "2026-12-03T22:30:32.239253+00:00",
+  "readme_sha256": "904cfbab807ad000cbb93d52eda149e1d730251491f0572eeef49896bc949f05",
   "removed": [],
   "resources": {
     "abcthoughts": {
@@ -164,7 +164,7 @@
     },
     "bigwalnut": {
       "countCheckedAt": "2026-11-26T18:40:03.031142+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -183,6 +183,7 @@
     "bloombergzh": {
       "countCheckedAt": "2026-12-01T18:28:24.741021+00:00",
       "countStale": false,
+      "listConflict": false,
       "reviewPending": false
     },
     "botnews": {
@@ -265,7 +266,7 @@
     },
     "cloud_nas": {
       "countCheckedAt": "2026-11-26T18:39:31.581584+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -595,8 +596,13 @@
     },
     "ixmarkscn": {
       "countCheckedAt": "2026-11-26T18:39:42.054021+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
+      "reviewPending": false
+    },
+    "jia17888": {
+      "countCheckedAt": "2026-12-01T15:43:25.424404+00:00",
+      "countStale": false,
       "reviewPending": false
     },
     "jike_collection": {
@@ -1177,7 +1183,7 @@
     },
     "sakurato": {
       "countCheckedAt": "2026-11-26T18:39:10.459202+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -1872,9 +1878,5 @@
       "reviewPending": true
     }
   },
-  "updated_counts": [
-    "livenews_7x24",
-    "push_forum",
-    "remote_job_cn"
-  ]
+  "updated_counts": []
 }
