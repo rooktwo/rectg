@@ -1,9 +1,9 @@
 {
   "added": [
-    "jia17888"
+    "christianitytodayzh"
   ],
-  "generated_at": "2026-12-03T22:30:32.239253+00:00",
-  "readme_sha256": "904cfbab807ad000cbb93d52eda149e1d730251491f0572eeef49896bc949f05",
+  "generated_at": "2026-12-04T22:30:30.824753+00:00",
+  "readme_sha256": "11a6458b4b67cfb686f87f2aa4376cb542f9cf5404f0b59268d9c3c8ce174b98",
   "removed": [],
   "resources": {
     "abcthoughts": {
@@ -181,7 +181,7 @@
       "reviewPending": true
     },
     "bloombergzh": {
-      "countCheckedAt": "2026-12-01T18:28:24.741021+00:00",
+      "countCheckedAt": "2026-12-04T21:19:51.326214+00:00",
       "countStale": false,
       "listConflict": false,
       "reviewPending": false
@@ -262,6 +262,11 @@
       "countCheckedAt": "2026-11-20T03:07:09.549155+00:00",
       "countStale": true,
       "listConflict": false,
+      "reviewPending": false
+    },
+    "christianitytodayzh": {
+      "countCheckedAt": "2026-12-01T18:45:34.236073+00:00",
+      "countStale": false,
       "reviewPending": false
     },
     "cloud_nas": {
@@ -404,7 +409,7 @@
     },
     "fakw502": {
       "countCheckedAt": "2026-11-27T18:42:30.906989+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -603,6 +608,7 @@
     "jia17888": {
       "countCheckedAt": "2026-12-01T15:43:25.424404+00:00",
       "countStale": false,
+      "listConflict": false,
       "reviewPending": false
     },
     "jike_collection": {
@@ -613,7 +619,7 @@
     },
     "jinrishici": {
       "countCheckedAt": "2026-11-27T03:51:06.966807+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -1663,7 +1669,7 @@
     },
     "v_chat_channel": {
       "countCheckedAt": "2026-11-27T18:43:44.369249+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -1713,7 +1719,7 @@
       "countCheckedAt": "2026-11-21T19:22:10.166204+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "windseasonhk": {
       "countCheckedAt": "2026-11-25T18:03:35.348192+00:00",
@@ -1878,5 +1884,7 @@
       "reviewPending": true
     }
   },
-  "updated_counts": []
+  "updated_counts": [
+    "bloombergzh"
+  ]
 }

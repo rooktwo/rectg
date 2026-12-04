@@ -86,7 +86,9 @@
 
 | 财经资讯7x24 | [@livenews_7x24](https://t.me/livenews_7x24) | 1,923 | 财经资讯7x24滚动发布		维。 |
 
-| 彭博中文 股票财经新闻 | [@bloombergzh](https://t.me/bloombergzh) | 12,721 | 彭博新闻社（Bloomberg。 |
+| 彭博中文 股票财经新闻 | [@bloombergzh](https://t.me/bloombergzh) | 12,769 | 彭博新闻社（Bloomberg。 |
+
+| Christianity Today 中文 | [@christianitytodayzh](https://t.me/christianitytodayzh) | 1,554 | 今日基督教的Telegram频。 |
 
 ### 💻 数码科技
 
