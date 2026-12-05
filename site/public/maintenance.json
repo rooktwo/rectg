@@ -1,9 +1,10 @@
 {
   "added": [
-    "christianitytodayzh"
+    "pkm_channel",
+    "yiovetheme"
   ],
-  "generated_at": "2026-12-04T22:30:30.824753+00:00",
-  "readme_sha256": "11a6458b4b67cfb686f87f2aa4376cb542f9cf5404f0b59268d9c3c8ce174b98",
+  "generated_at": "2026-12-05T22:30:36.330559+00:00",
+  "readme_sha256": "7a70cc1ae128a3307e758cc2e49668f207b77aa0a8a1839ffbe30964d0178c4e",
   "removed": [],
   "resources": {
     "abcthoughts": {
@@ -230,7 +231,7 @@
     },
     "cankaoxiaoxi_news": {
       "countCheckedAt": "2026-11-28T04:52:17.682471+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -244,7 +245,7 @@
       "countCheckedAt": "2026-11-25T18:04:17.307939+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "ce_observe": {
       "countCheckedAt": "2026-11-14T18:09:53.768598+00:00",
@@ -267,6 +268,7 @@
     "christianitytodayzh": {
       "countCheckedAt": "2026-12-01T18:45:34.236073+00:00",
       "countStale": false,
+      "listConflict": false,
       "reviewPending": false
     },
     "cloud_nas": {
@@ -541,13 +543,13 @@
     },
     "hk_traffic_news": {
       "countCheckedAt": "2026-11-28T07:13:06.902737+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
     "huanqiu_news": {
       "countCheckedAt": "2026-11-28T14:12:08.198943+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -606,7 +608,7 @@
       "reviewPending": false
     },
     "jia17888": {
-      "countCheckedAt": "2026-12-01T15:43:25.424404+00:00",
+      "countCheckedAt": "2026-12-05T20:04:47.810283+00:00",
       "countStale": false,
       "listConflict": false,
       "reviewPending": false
@@ -625,7 +627,7 @@
     },
     "jinxw": {
       "countCheckedAt": "2026-11-28T18:51:51.959832+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -685,7 +687,7 @@
     },
     "laborpower": {
       "countCheckedAt": "2026-11-28T15:53:49.162934+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -1036,6 +1038,11 @@
       "countStale": true,
       "listConflict": false,
       "reviewPending": true
+    },
+    "pkm_channel": {
+      "countCheckedAt": "2026-12-04T20:21:44.628925+00:00",
+      "countStale": false,
+      "reviewPending": false
     },
     "playstationnewssss": {
       "countCheckedAt": "2026-11-19T10:00:16.169224+00:00",
@@ -1603,7 +1610,7 @@
     },
     "ttww_rss": {
       "countCheckedAt": "2026-11-28T10:14:36.781044+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -1789,7 +1796,7 @@
     },
     "xymhbnb": {
       "countCheckedAt": "2026-11-28T18:51:30.987766+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -1804,6 +1811,11 @@
       "countStale": true,
       "listConflict": false,
       "reviewPending": true
+    },
+    "yiovetheme": {
+      "countCheckedAt": "2026-12-04T00:05:53.580874+00:00",
+      "countStale": false,
+      "reviewPending": false
     },
     "yitianshijie": {
       "countCheckedAt": "2026-11-19T20:00:29.205427+00:00",
@@ -1843,7 +1855,7 @@
     },
     "zh_video": {
       "countCheckedAt": "2026-11-28T18:52:23.388323+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -1885,6 +1897,6 @@
     }
   },
   "updated_counts": [
-    "bloombergzh"
+    "jia17888"
   ]
 }

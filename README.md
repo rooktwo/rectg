@@ -148,6 +148,8 @@
 <a id="section-channel-3"></a>
 | CloudNAS | [@cloud_nas](https://t.me/cloud_nas) | 11,716 | CloudNAS发布频道。 |
 
+| Telegram 主题美化 (Yiove Theme) | [@yiovetheme](https://t.me/yiovetheme) | 5,028 | 分享好看的 Telegram。 |
+
 ### 👨‍💻 开发运维
 
 | 名称 | 链接 | 人数 | 简介 |
@@ -469,7 +471,9 @@
 | 说真话的徐某人 | [@mountaintalk](https://t.me/mountaintalk) | 1,966 | 欢迎订阅油管主频道。 |
 | 信息推送 | [@push_forum](https://t.me/push_forum) | 1,658 | 聚合订阅推送	消息太多。 |
 | 远程工作Hub | [@remote_job_cn](https://t.me/remote_job_cn) | 609 | 分享全球远程工作相关的文章。 |
-| 張嘉軒分析師 | [@jia17888](https://t.me/jia17888) | 862 | You can view an。 |
+| 張嘉軒分析師 | [@jia17888](https://t.me/jia17888) | 858 | You can view an。 |
+| PKM - 个人知识管理频道 | [@pkm_channel](https://t.me/pkm_channel) | 803 | 社群: 	联系: @mzwle。 |
+
 
 
 
