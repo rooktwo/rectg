@@ -1,10 +1,9 @@
 {
   "added": [
-    "pkm_channel",
-    "yiovetheme"
+    "nysbsy"
   ],
-  "generated_at": "2026-12-05T22:30:36.330559+00:00",
-  "readme_sha256": "7a70cc1ae128a3307e758cc2e49668f207b77aa0a8a1839ffbe30964d0178c4e",
+  "generated_at": "2026-12-06T22:30:37.572119+00:00",
+  "readme_sha256": "71651ce1378b50dcc48ff1bc3e773535259530dfdbfe68014bd8654d0472b519",
   "removed": [],
   "resources": {
     "abcthoughts": {
@@ -105,7 +104,7 @@
     },
     "astock233": {
       "countCheckedAt": "2026-11-29T18:36:51.764945+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -266,7 +265,7 @@
       "reviewPending": false
     },
     "christianitytodayzh": {
-      "countCheckedAt": "2026-12-01T18:45:34.236073+00:00",
+      "countCheckedAt": "2026-12-06T21:40:24.316478+00:00",
       "countStale": false,
       "listConflict": false,
       "reviewPending": false
@@ -458,8 +457,8 @@
       "reviewPending": true
     },
     "gaokaocountdown": {
-      "countCheckedAt": "2026-11-23T18:07:35.263364+00:00",
-      "countStale": true,
+      "countCheckedAt": "2026-12-06T02:31:56.563312+00:00",
+      "countStale": false,
       "listConflict": false,
       "reviewPending": false
     },
@@ -711,7 +710,7 @@
     },
     "letscorp": {
       "countCheckedAt": "2026-11-29T18:37:02.236499+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -961,6 +960,11 @@
       "listConflict": false,
       "reviewPending": true
     },
+    "nysbsy": {
+      "countCheckedAt": "2026-12-04T17:31:38.874959+00:00",
+      "countStale": false,
+      "reviewPending": false
+    },
     "openwrt_flippy": {
       "countCheckedAt": "2026-11-14T19:30:20.538598+00:00",
       "countStale": true,
@@ -1040,8 +1044,9 @@
       "reviewPending": true
     },
     "pkm_channel": {
-      "countCheckedAt": "2026-12-04T20:21:44.628925+00:00",
+      "countCheckedAt": "2026-12-06T21:42:09.577075+00:00",
       "countStale": false,
+      "listConflict": false,
       "reviewPending": false
     },
     "playstationnewssss": {
@@ -1166,7 +1171,7 @@
     },
     "rthk_new_c": {
       "countCheckedAt": "2026-11-29T05:22:08.005164+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -1813,8 +1818,9 @@
       "reviewPending": true
     },
     "yiovetheme": {
-      "countCheckedAt": "2026-12-04T00:05:53.580874+00:00",
+      "countCheckedAt": "2026-12-06T21:41:38.168637+00:00",
       "countStale": false,
+      "listConflict": false,
       "reviewPending": false
     },
     "yitianshijie": {
@@ -1897,6 +1903,9 @@
     }
   },
   "updated_counts": [
-    "jia17888"
+    "christianitytodayzh",
+    "yiovetheme",
+    "gaokaocountdown",
+    "pkm_channel"
   ]
 }

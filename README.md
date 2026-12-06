@@ -88,7 +88,9 @@
 
 | 彭博中文 股票财经新闻 | [@bloombergzh](https://t.me/bloombergzh) | 12,769 | 彭博新闻社（Bloomberg。 |
 
-| Christianity Today 中文 | [@christianitytodayzh](https://t.me/christianitytodayzh) | 1,554 | 今日基督教的Telegram频。 |
+| Christianity Today 中文 | [@christianitytodayzh](https://t.me/christianitytodayzh) | 1,555 | 今日基督教的Telegram频。 |
+
+| 纽约时报 股票财经新闻 | [@nysbsy](https://t.me/nysbsy) | 2,350 | 《纽约时报》（英文：The N。 |
 
 ### 💻 数码科技
 
@@ -148,7 +150,7 @@
 <a id="section-channel-3"></a>
 | CloudNAS | [@cloud_nas](https://t.me/cloud_nas) | 11,716 | CloudNAS发布频道。 |
 
-| Telegram 主题美化 (Yiove Theme) | [@yiovetheme](https://t.me/yiovetheme) | 5,028 | 分享好看的 Telegram。 |
+| Telegram 主题美化 (Yiove Theme) | [@yiovetheme](https://t.me/yiovetheme) | 5,029 | 分享好看的 Telegram。 |
 
 ### 👨‍💻 开发运维
 
@@ -170,7 +172,7 @@
 | faangbbs APP北美程序员大群 | [@faangbbs](https://t.me/faangbbs) | 64 | 北美程序员社群 FAANGBBS 的交流入口。 |
 
 <a id="section-channel-4"></a>
-| ⏱高考倒计时 | [@gaokaocountdown](https://t.me/gaokaocountdown) | 897 | 高考倒计时频道	高考倒计时Bo。 |
+| ⏱高考倒计时 | [@gaokaocountdown](https://t.me/gaokaocountdown) | 937 | 高考倒计时频道	高考倒计时Bo。 |
 
 | 开源中国 | [@oschina001](https://t.me/oschina001) | 867 | 开源中国  是目前中国最大的开。 |
 
@@ -472,7 +474,7 @@
 | 信息推送 | [@push_forum](https://t.me/push_forum) | 1,658 | 聚合订阅推送	消息太多。 |
 | 远程工作Hub | [@remote_job_cn](https://t.me/remote_job_cn) | 609 | 分享全球远程工作相关的文章。 |
 | 張嘉軒分析師 | [@jia17888](https://t.me/jia17888) | 858 | You can view an。 |
-| PKM - 个人知识管理频道 | [@pkm_channel](https://t.me/pkm_channel) | 803 | 社群: 	联系: @mzwle。 |
+| PKM - 个人知识管理频道 | [@pkm_channel](https://t.me/pkm_channel) | 802 | 社群: 	联系: @mzwle。 |
 
 
 
