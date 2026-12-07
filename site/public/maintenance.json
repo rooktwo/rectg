@@ -1,9 +1,7 @@
 {
-  "added": [
-    "nysbsy"
-  ],
-  "generated_at": "2026-12-06T22:30:37.572119+00:00",
-  "readme_sha256": "71651ce1378b50dcc48ff1bc3e773535259530dfdbfe68014bd8654d0472b519",
+  "added": [],
+  "generated_at": "2026-12-07T22:30:37.149210+00:00",
+  "readme_sha256": "5ecc768ecdc7284588724e0994724a8ad467395868d5e433137643adbd449cb6",
   "removed": [],
   "resources": {
     "abcthoughts": {
@@ -854,7 +852,7 @@
     },
     "mountaintalk": {
       "countCheckedAt": "2026-11-30T18:24:04.435703+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -961,8 +959,9 @@
       "reviewPending": true
     },
     "nysbsy": {
-      "countCheckedAt": "2026-12-04T17:31:38.874959+00:00",
+      "countCheckedAt": "2026-12-06T21:43:54.322407+00:00",
       "countStale": false,
+      "listConflict": false,
       "reviewPending": false
     },
     "openwrt_flippy": {
@@ -1519,7 +1518,7 @@
     },
     "themalaysianinsightcn": {
       "countCheckedAt": "2026-11-30T18:23:53.940018+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -1903,9 +1902,6 @@
     }
   },
   "updated_counts": [
-    "christianitytodayzh",
-    "yiovetheme",
-    "gaokaocountdown",
-    "pkm_channel"
+    "nysbsy"
   ]
 }

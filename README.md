@@ -90,7 +90,7 @@
 
 | Christianity Today 中文 | [@christianitytodayzh](https://t.me/christianitytodayzh) | 1,555 | 今日基督教的Telegram频。 |
 
-| 纽约时报 股票财经新闻 | [@nysbsy](https://t.me/nysbsy) | 2,350 | 《纽约时报》（英文：The N。 |
+| 纽约时报 股票财经新闻 | [@nysbsy](https://t.me/nysbsy) | 2,348 | 《纽约时报》（英文：The N。 |
 
 ### 💻 数码科技
 
