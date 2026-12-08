@@ -1,7 +1,7 @@
 {
   "added": [],
-  "generated_at": "2026-12-07T22:30:37.149210+00:00",
-  "readme_sha256": "5ecc768ecdc7284588724e0994724a8ad467395868d5e433137643adbd449cb6",
+  "generated_at": "2026-12-08T22:30:35.584742+00:00",
+  "readme_sha256": "8f399d92a359f36e9e7a1eeab203fc15a3fb261d2f80a9642468bccc40bc9a56",
   "removed": [],
   "resources": {
     "abcthoughts": {
@@ -744,7 +744,7 @@
     },
     "livenews_7x24": {
       "countCheckedAt": "2026-12-01T18:48:33.912207+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -1092,7 +1092,7 @@
     },
     "push_forum": {
       "countCheckedAt": "2026-12-01T18:48:54.848956+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -1158,7 +1158,7 @@
     },
     "remote_job_cn": {
       "countCheckedAt": "2026-12-01T18:49:05.319359+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -1727,10 +1727,10 @@
       "reviewPending": true
     },
     "wikipedia_zh_patrol": {
-      "countCheckedAt": "2026-11-21T19:22:10.166204+00:00",
-      "countStale": true,
+      "countCheckedAt": "2026-12-04T02:21:59.166850+00:00",
+      "countStale": false,
       "listConflict": false,
-      "reviewPending": true
+      "reviewPending": false
     },
     "windseasonhk": {
       "countCheckedAt": "2026-11-25T18:03:35.348192+00:00",
@@ -1902,6 +1902,6 @@
     }
   },
   "updated_counts": [
-    "nysbsy"
+    "wikipedia_zh_patrol"
   ]
 }

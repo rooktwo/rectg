@@ -321,7 +321,7 @@
 | 維基人 官方推播頻道 | [@the_Wikipedian](https://t.me/the_Wikipedian) | 246 | 中文维基人编撰的刊物，关注维基百科政策和社区议题。 |
 
 <a id="section-channel-14"></a>
-| wikipedia-zh patrol | [@wikipedia_zh_patrol](https://t.me/wikipedia_zh_patrol) | 771 | 中文维基百科社群巡查频道	🌐。 |
+| wikipedia-zh patrol | [@wikipedia_zh_patrol](https://t.me/wikipedia_zh_patrol) | 779 | 中文维基百科社群巡查频道	🌐。 |
 
 | 知乎大巴扎 | [@zhihu_bazaar](https://t.me/zhihu_bazaar) | 21,849 | 搬运和备份一些知乎上的内容。 |
 
