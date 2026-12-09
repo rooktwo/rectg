@@ -1,7 +1,10 @@
 {
-  "added": [],
-  "generated_at": "2026-12-08T22:30:35.584742+00:00",
-  "readme_sha256": "8f399d92a359f36e9e7a1eeab203fc15a3fb261d2f80a9642468bccc40bc9a56",
+  "added": [
+    "postgraduate_offer",
+    "stockintelligence"
+  ],
+  "generated_at": "2026-12-09T22:30:38.498529+00:00",
+  "readme_sha256": "4092b78de69a3e92710eab77d7ab17a2f8b1252f0bb9061823137a32cdde884a",
   "removed": [],
   "resources": {
     "abcthoughts": {
@@ -1072,6 +1075,11 @@
       "listConflict": false,
       "reviewPending": true
     },
+    "postgraduate_offer": {
+      "countCheckedAt": "2026-12-03T06:30:56.635828+00:00",
+      "countStale": false,
+      "reviewPending": false
+    },
     "programmerjokes": {
       "countCheckedAt": "2026-11-14T19:44:55.009296+00:00",
       "countStale": true,
@@ -1329,6 +1337,11 @@
       "countStale": true,
       "listConflict": false,
       "reviewPending": true
+    },
+    "stockintelligence": {
+      "countCheckedAt": "2026-12-01T06:57:47.523147+00:00",
+      "countStale": false,
+      "reviewPending": false
     },
     "stopca": {
       "countCheckedAt": "2026-11-14T20:10:30.656819+00:00",
@@ -1901,7 +1914,5 @@
       "reviewPending": true
     }
   },
-  "updated_counts": [
-    "wikipedia_zh_patrol"
-  ]
+  "updated_counts": []
 }

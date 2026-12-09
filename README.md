@@ -152,6 +152,8 @@
 
 | Telegram 主题美化 (Yiove Theme) | [@yiovetheme](https://t.me/yiovetheme) | 5,029 | 分享好看的 Telegram。 |
 
+| 智能講股 | [@stockintelligence](https://t.me/stockintelligence) | 2,358 | 📣SI 智能講股24小時實時期。 |
+
 ### 👨‍💻 开发运维
 
 | 名称 | 链接 | 人数 | 简介 |
@@ -223,6 +225,8 @@
 | 无意识电波配送 确信 | [@justAboringchannel](https://t.me/justAboringchannel) | 711 | RuaYiii 的个人频道，分享日常兴趣和见闻。 |
 
 <a id="section-channel-7"></a>
+| Postgrad Offer （Description 有填資料連結） | [@postgraduate_offer](https://t.me/postgraduate_offer) | 7,288 | 填資料：	睇結果： @post。 |
+
 ### 🎬 影视剧集
 
 | 名称 | 链接 | 人数 | 简介 |
