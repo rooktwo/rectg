@@ -1,10 +1,7 @@
 {
-  "added": [
-    "postgraduate_offer",
-    "stockintelligence"
-  ],
-  "generated_at": "2026-12-09T22:30:38.498529+00:00",
-  "readme_sha256": "4092b78de69a3e92710eab77d7ab17a2f8b1252f0bb9061823137a32cdde884a",
+  "added": [],
+  "generated_at": "2026-12-10T22:30:36.767622+00:00",
+  "readme_sha256": "c638814778a19213144c58c049481ce678db243c50710cdc95076fbfe8fc3dcc",
   "removed": [],
   "resources": {
     "abcthoughts": {
@@ -1076,8 +1073,9 @@
       "reviewPending": true
     },
     "postgraduate_offer": {
-      "countCheckedAt": "2026-12-03T06:30:56.635828+00:00",
+      "countCheckedAt": "2026-12-09T21:21:29.951709+00:00",
       "countStale": false,
+      "listConflict": false,
       "reviewPending": false
     },
     "programmerjokes": {
@@ -1339,8 +1337,9 @@
       "reviewPending": true
     },
     "stockintelligence": {
-      "countCheckedAt": "2026-12-01T06:57:47.523147+00:00",
+      "countCheckedAt": "2026-12-09T21:21:40.417925+00:00",
       "countStale": false,
+      "listConflict": false,
       "reviewPending": false
     },
     "stopca": {
@@ -1914,5 +1913,8 @@
       "reviewPending": true
     }
   },
-  "updated_counts": []
+  "updated_counts": [
+    "stockintelligence",
+    "postgraduate_offer"
+  ]
 }
