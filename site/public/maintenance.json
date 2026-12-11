@@ -1,6 +1,6 @@
 {
   "added": [],
-  "generated_at": "2026-12-10T22:30:36.767622+00:00",
+  "generated_at": "2026-12-11T22:30:43.862761+00:00",
   "readme_sha256": "c638814778a19213144c58c049481ce678db243c50710cdc95076fbfe8fc3dcc",
   "removed": [],
   "resources": {
@@ -180,7 +180,7 @@
     },
     "bloombergzh": {
       "countCheckedAt": "2026-12-04T21:19:51.326214+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -1740,7 +1740,7 @@
     },
     "wikipedia_zh_patrol": {
       "countCheckedAt": "2026-12-04T02:21:59.166850+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -1913,8 +1913,5 @@
       "reviewPending": true
     }
   },
-  "updated_counts": [
-    "stockintelligence",
-    "postgraduate_offer"
-  ]
+  "updated_counts": []
 }
