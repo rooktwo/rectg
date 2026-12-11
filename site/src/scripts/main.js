@@ -1,4 +1,5 @@
-import { capturedDate } from './captured-date.js';
+import { portrait, telegramLabel } from './identity.js';
+import { captureSummary } from './captured-date.js';
 import PinyinMatchModule from 'pinyin-match';
 import { getSavedIds, readStorage, writeStorage, syncBookmarks } from './shared';
 
@@ -14,14 +15,16 @@ let visibleCount = pageSize;
 let searchTimer;
 let composing = false;
 let state = readLocation();
-let view = readStorage('rectg:view') === 'list' ? 'list' : 'grid';
+const narrow = matchMedia('(max-width: 599px)');
+let listView = readStorage('rectg:view') === 'list';
+let compact = readStorage('rectg:mobile-view') === 'compact';
 let filteredItems = [];
 let matchesById = new Map();
 const grid = $('#active-grid');
 const search = $('#search-input');
-const mobile = matchMedia('(max-width: 800px)');
+const topics = $('#topics');
 const sidebar = $('#sidebar');
-let previousFocus;
+const categoryNav = $('#category-nav');
 
 function readLocation() {
   const params = new URLSearchParams(location.search);
@@ -85,51 +88,74 @@ function createCard(item) {
   title.href = `/p/${encodeURIComponent(item.id)}/`;
   title.title = item.title;
   highlight(title, item.title, match?.title);
-  card.querySelector('.card-type').textContent = item.typeName;
+  card.querySelector('.username').textContent = telegramLabel(item.url);
   card.querySelector('.card-category').textContent = item.categoryName;
   highlight(card.querySelector('.card-desc'), item.desc || '暂无简介，前往 Telegram 了解更多。', match?.desc);
-  card.querySelector('.count-date').textContent = capturedDate(item.countCheckedAt) ? `${item.countStale ? '人数未刷新，上次采集' : '人数采集'}：${capturedDate(item.countCheckedAt)}` : '人数未刷新';
-  if (capturedDate(item.countCheckedAt)) card.querySelector('.count-date').setAttribute('datetime', item.countCheckedAt);
-  else card.querySelector('.count-date').removeAttribute('datetime');
-  card.querySelector('.review-status').textContent = item.reviewPending === false ? ' · 文本样本已审核' : ' · 内容待复核';
-  card.querySelector('.resource-count strong').textContent = item.countStr || '—';
-  card.querySelector('.resource-count span').textContent = item.typeName === '群组' ? '成员' : item.typeName === '机器人' ? '月活' : '订阅';
+  const summary = card.querySelector('.freshness');
+  summary.id = `info-${item.id}`;
+  summary.textContent = captureSummary(item);
+  const count = card.querySelector('.resource-count');
+  count.setAttribute('aria-describedby', summary.id);
+  count.querySelector('span').textContent = item.countStr || '—';
   const copy = card.querySelector('[data-copy-url]');
   copy.dataset.copyUrl = item.url;
   copy.setAttribute('aria-label', `复制 ${item.title} 的链接`);
-  const direct = card.querySelector('.card-action-primary');
+  const direct = card.querySelector('.card-open');
   direct.href = item.url;
   direct.setAttribute('aria-label', `在 Telegram 打开 ${item.title}`);
   const bookmark = card.querySelector('[data-bookmark]');
   bookmark.dataset.bookmark = item.id;
-  const firstLetter = Array.from(item.title || '?')[0].toUpperCase();
-  let hash = 2166136261;
-  for (let i = 0; i < firstLetter.length; i++) { hash ^= firstLetter.charCodeAt(i); hash = Math.imul(hash, 16777619); }
-  const avatar = card.querySelector('.card-icon');
-  avatar.className = `card-icon avatar-color-${(hash >>> 0) % 6}`;
-  card.querySelector('.avatar-letter').textContent = firstLetter;
-  const username = item.url.match(/^https?:\/\/t\.me\/([a-zA-Z0-9_]+)(?:[/?#]|$)/)?.[1];
-  if (username && !['joinchat', 'c'].includes(username)) {
-    const image = document.createElement('img');
-    Object.assign(image, { src: `https://unavatar.io/telegram/${username}`, alt: '', loading: 'lazy', decoding: 'async', width: 42, height: 42 });
-    image.addEventListener('error', () => { image.hidden = true; }, { once: true });
+  const avatar = card.querySelector('.portrait');
+  const { style, letter, src } = portrait(item);
+  avatar.setAttribute('style', style);
+  avatar.textContent = letter;
+  if (src) {
+    const image = new Image();
+    image.alt = '';
+    image.loading = 'lazy';
+    image.decoding = 'async';
+    image.referrerPolicy = 'no-referrer';
+    image.onerror = () => image.remove();
+    image.src = src;
     avatar.append(image);
   }
   return card;
 }
 
 function renderCards(appendFrom = 0) {
-  const fragment = document.createDocumentFragment();
-  filteredItems.slice(appendFrom, visibleCount).forEach(item => fragment.append(createCard(item)));
-  if (appendFrom) grid.append(fragment); else grid.replaceChildren(fragment);
+  const items = filteredItems.slice(appendFrom, visibleCount);
+  // Keep matching server-rendered cards and their in-flight avatar requests.
+  const reuse = !appendFrom && !state.q && !grid.querySelector('mark')
+    && items.every((item, index) => grid.children[index]?.dataset.id === item.id);
+  if (reuse) {
+    while (grid.childElementCount > items.length) grid.lastElementChild.remove();
+  } else {
+    const fragment = document.createDocumentFragment();
+    items.forEach(item => fragment.append(createCard(item)));
+    if (appendFrom) grid.append(fragment); else grid.replaceChildren(fragment);
+  }
   syncBookmarks();
   $('#load-more-wrap').hidden = filteredItems.length <= visibleCount;
   $('#page-count').textContent = `已显示 ${Math.min(visibleCount, filteredItems.length)} / ${filteredItems.length} 个资源`;
   $('#load-more').firstChild.textContent = `再显示 ${Math.min(pageSize, Math.max(0, filteredItems.length - visibleCount))} 个 `;
-  $('#results-end').hidden = !filteredItems.length || filteredItems.length > visibleCount;
-  $('#results-end').textContent = `共 ${filteredItems.length} 个收录 · 人数仅供参考`;
   $('#results-announcement').textContent = `找到 ${filteredItems.length} 个资源，已显示 ${Math.min(visibleCount, filteredItems.length)} 个`;
 }
+
+function revealSelectedTopic() {
+  const selected = categoryNav.querySelector('.active');
+  if (!selected) return;
+  const container = topics.open ? topics : sidebar;
+  const item = selected.getBoundingClientRect();
+  const box = container.getBoundingClientRect();
+  const top = topics.open ? topics.querySelector('.section-heading').getBoundingClientRect().bottom : box.top;
+  if (item.top < top || item.bottom > box.bottom) {
+    container.scrollTop += (item.top + item.bottom - top - box.bottom) / 2;
+  }
+}
+
+new ResizeObserver(() => {
+  if (!narrow.matches && !topics.open) revealSelectedTopic();
+}).observe(sidebar);
 
 function render() {
   const section = sections.find(section => section.id === state.section);
@@ -146,49 +172,71 @@ function render() {
   else if (state.sort === 'members') filteredItems.sort((a, b) => numericCount(b) - numericCount(a));
   else if (state.q) filteredItems.sort((a, b) => (matchesById.get(a.id)?.score || 0) - (matchesById.get(b.id)?.score || 0) || numericCount(b) - numericCount(a));
 
-  const name = section?.name || ({ featured: '目录摘选', all: '全部收录', saved: '我的收藏' })[state.section];
+  const name = section?.name || ({ featured: '精选资源', all: '全部资源', saved: '我的收藏' })[state.section];
   const searchScope = section?.name || (state.section === 'saved' ? '我的收藏' : '全部收录');
   $('#active-section-title').textContent = state.q ? '搜索结果' : name;
   $('#active-section-meta').textContent = filteredItems.length;
-  const description = state.q ? `在「${searchScope}」中搜索“${state.q}”` : state.section === 'saved' ? '收藏保存在当前浏览器中。' : '';
-  $('#active-section-desc').textContent = description;
-  $('#active-section-desc').hidden = !description;
+  $('#active-section-desc').hidden = state.section !== 'saved' || Boolean(state.q);
+  $('.count-hint').hidden = !filteredItems.length;
   $('#browse-all').hidden = state.section !== 'featured' || Boolean(state.q);
   $('#directory-about').hidden = state.section !== 'featured' || Boolean(state.q);
   $('#active-section').dataset.currentId = state.section;
   $('#sort-select').value = state.sort;
-  search.placeholder = section ? `在${section.name}中搜索…` : state.section === 'saved' ? '在收藏中搜索…' : '搜索名称、简介或 t.me 地址';
+  search.placeholder = section ? `在${section.name}中搜索…` : state.section === 'saved' ? '在收藏中搜索…' : '搜索频道、关键词或 @用户名';
   $('#clear-search-btn').hidden = !search.value;
   $('#search-shortcut').hidden = Boolean(search.value);
   document.title = state.q ? `搜索 ${state.q} - rectg` : `${section ? `${section.name} Telegram 频道和群组` : state.section === 'featured' ? 'Telegram 中文目录' : name} - rectg`;
   const canonical = document.querySelector('link[rel="canonical"]');
   if (canonical) canonical.href = `https://www.rectg.com${section ? `/category/${encodeURIComponent(section.id)}/` : '/'}`;
   document.querySelectorAll('[data-section]').forEach(link => {
-    const selected = link.dataset.section === state.section;
+    const selected = link.dataset.section === (state.q && state.section === 'featured' ? 'all' : state.section);
     link.classList.toggle('active', selected);
     if (selected) link.setAttribute('aria-current', 'page'); else link.removeAttribute('aria-current');
   });
+  if (!narrow.matches) revealSelectedTopic();
   const typeSelect = $('#type-select');
   typeSelect.value = state.type;
   for (const option of typeSelect.options) {
     if (option.value !== 'all') option.textContent = `${option.value}（${matching.filter(item => item.typeName === option.value).length}）`;
   }
-  const hasConditions = Boolean(state.q) || state.type !== 'all' || state.sort !== 'default';
-  $('#result-status').hidden = !hasConditions;
-  $('#result-status-text').textContent = `${filteredItems.length} 个结果${state.type === 'all' ? '' : ` · 仅${state.type}`}`;
+  const filters = [];
+  if (state.q) filters.push(`在「${searchScope}」中搜索“${state.q}”`);
+  if (state.type !== 'all') filters.push(`仅${state.type}`);
+  $('#result-status').hidden = filters.length === 0;
+  $('#result-status-text').textContent = filters.join(' · ');
   $('#search-all-btn').hidden = !state.q || (!section && state.section !== 'saved');
   $('#empty-state').hidden = filteredItems.length > 0;
   const noSaved = state.section === 'saved' && !source.length;
   $('#empty-state h2').textContent = noSaved ? '还没有收藏' : '没有找到相关资源';
-  $('#empty-state p').textContent = noSaved ? '点击资源右上角的书签，下次就能在这里找到它。' : state.q ? '试试更短的关键词、拼音或 t.me 用户名。' : '这个分类暂无该类型的资源，试试其他筛选。';
+  $('#empty-state p').textContent = noSaved ? '点击频道旁的书签，即可在这里找到它。' : state.q ? '试试更短的关键词、拼音或 t.me 用户名。' : '这个分类暂无该类型的资源，试试其他筛选。';
   $('#empty-reset').textContent = noSaved ? '去发现频道' : '清除筛选';
   renderCards();
 }
 
 function syncView() {
-  grid.classList.toggle('list-view', view === 'list');
-  document.querySelectorAll('[data-view]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.view === view)));
+  const useList = narrow.matches ? compact : listView;
+  const label = useList ? '切换到卡片' : narrow.matches ? '切换到紧凑列表' : '切换到列表';
+  grid.classList.toggle('list-view', useList);
+  const toggle = $('#change-view');
+  toggle.title = label;
+  toggle.setAttribute('aria-label', label);
+  toggle.classList.toggle('show-grid', useList);
 }
+
+narrow.addEventListener('change', () => {
+  if (topics.open) topics.close();
+  syncView();
+});
+$('#change-view').addEventListener('click', () => {
+  if (narrow.matches) {
+    compact = !compact;
+    writeStorage('rectg:mobile-view', compact ? 'compact' : 'standard');
+  } else {
+    listView = !listView;
+    writeStorage('rectg:view', listView ? 'list' : 'grid');
+  }
+  syncView();
+});
 
 function changeState(next, { replace = false, scroll = false, syncInput = true } = {}) {
   clearTimeout(searchTimer);
@@ -200,39 +248,28 @@ function changeState(next, { replace = false, scroll = false, syncInput = true }
   if (scroll) window.scrollTo({ top: 0, behavior: 'instant' });
 }
 
-function syncSidebar(open = false) {
-  const expanded = mobile.matches && open;
-  const exposed = !mobile.matches || expanded;
-  sidebar.classList.toggle('open', expanded);
-  sidebar.setAttribute('aria-hidden', String(!exposed));
-  sidebar.inert = !exposed;
-  $('#sidebar-overlay').classList.toggle('open', expanded);
-  $('#menu-btn').setAttribute('aria-expanded', String(expanded));
-  $('#main-content').inert = expanded;
-  $('.site-header').inert = expanded;
-  document.body.classList.toggle('menu-open', expanded);
-  if (expanded) { sidebar.setAttribute('role', 'dialog'); sidebar.setAttribute('aria-modal', 'true'); }
-  else { sidebar.removeAttribute('role'); sidebar.removeAttribute('aria-modal'); }
-}
-
-function closeSidebar() {
-  const wasOpen = sidebar.classList.contains('open');
-  syncSidebar(false);
-  if (wasOpen && previousFocus instanceof HTMLElement) previousFocus.focus({ preventScroll: true });
-}
-
+// Move the same links into the mobile drawer, keeping selection and counts in sync.
 $('#menu-btn').addEventListener('click', () => {
-  previousFocus = document.activeElement;
-  syncSidebar(true);
-  $('#close-sidebar-btn').focus();
+  topics.append(categoryNav);
+  topics.showModal();
+  $('#menu-btn').setAttribute('aria-expanded', 'true');
+  revealSelectedTopic();
 });
-$('#close-sidebar-btn').addEventListener('click', closeSidebar);
-$('#sidebar-overlay').addEventListener('click', closeSidebar);
-mobile.addEventListener('change', () => {
-  if (mobile.matches && sidebar.contains(document.activeElement)) $('#menu-btn').focus();
-  syncSidebar(false);
+$('#close-topics').addEventListener('click', () => topics.close());
+topics.addEventListener('close', () => {
+  sidebar.append(categoryNav);
+  $('#menu-btn').setAttribute('aria-expanded', 'false');
+  if (!narrow.matches) revealSelectedTopic();
 });
-syncSidebar(false);
+topics.addEventListener('click', event => {
+  if (event.target !== topics) return;
+  const box = topics.getBoundingClientRect();
+  if (event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom) topics.close();
+});
+
+function closeCounts() {
+  grid.querySelectorAll('.resource-count[aria-expanded="true"]').forEach(button => button.setAttribute('aria-expanded', 'false'));
+}
 
 function commitSearch() {
   if (composing) return;
@@ -256,8 +293,8 @@ $('#empty-reset').addEventListener('click', () => {
   changeState({ section: goDiscover ? 'featured' : state.section, q: '', type: 'all', sort: 'default' }, { scroll: goDiscover });
   search.focus({ preventScroll: goDiscover });
 });
-$('#sort-select').addEventListener('change', event => changeState({ sort: event.target.value }));
-$('#type-select').addEventListener('change', event => changeState({ type: event.target.value }));
+$('#sort-select').addEventListener('change', event => changeState({ sort: event.target.value }, { scroll: true }));
+$('#type-select').addEventListener('change', event => changeState({ type: event.target.value }, { scroll: true }));
 $('#load-more').addEventListener('click', event => {
   const previousCount = visibleCount;
   visibleCount += pageSize;
@@ -267,33 +304,26 @@ $('#load-more').addEventListener('click', event => {
 
 document.addEventListener('click', event => {
   if (!(event.target instanceof Element)) return;
+  const count = event.target.closest('.resource-count');
+  const showInfo = count?.getAttribute('aria-expanded') === 'false';
+  closeCounts();
+  if (showInfo) count.setAttribute('aria-expanded', 'true');
   const nav = event.target.closest('[data-section]');
   if (nav && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey && event.button === 0) {
     event.preventDefault();
-    closeSidebar();
+    if (topics.open) topics.close();
     changeState({ section: nav.dataset.section, q: '', type: 'all', sort: 'default' }, { scroll: true });
   }
-  const display = event.target.closest('[data-view]');
-  if (display) { view = display.dataset.view; writeStorage('rectg:view', view); syncView(); }
   if (event.target.closest('.card-title')) rememberPosition();
 });
 
 document.addEventListener('keydown', event => {
   if (event.isComposing) return;
-  if (sidebar.classList.contains('open')) {
-    if (event.key === 'Escape') { event.preventDefault(); closeSidebar(); }
-    if (event.key === 'Tab') {
-      const controls = [...sidebar.querySelectorAll('a[href], button')].filter(element => element.getClientRects().length);
-      const first = controls[0];
-      const last = controls.at(-1);
-      if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
-      else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
-    }
-    return;
-  }
+  if (topics.open) return;
+  if (event.key === 'Escape') closeCounts();
   const editable = document.activeElement?.matches('input, textarea, select, [contenteditable="true"]');
   if ((event.key === '/' && !editable) || (event.key.toLowerCase() === 'k' && (event.metaKey || event.ctrlKey))) {
-    event.preventDefault(); search.focus(); search.select();
+    event.preventDefault(); search.focus(); search.select(); search.scrollIntoView({ block: 'center' });
   }
   if (event.key === 'Escape' && document.activeElement === search) { changeState({ q: '' }); search.focus(); }
 });

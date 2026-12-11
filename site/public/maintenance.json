@@ -1,19 +1,85 @@
 {
   "added": [],
-  "generated_at": "2026-12-11T22:30:43.862761+00:00",
-  "readme_sha256": "c638814778a19213144c58c049481ce678db243c50710cdc95076fbfe8fc3dcc",
-  "removed": [],
+  "generated_at": "2026-12-11T23:35:33.764901+00:00",
+  "readme_sha256": "1d729546e08bbbe1ff78a80a30a23cd8548adfd31db4077abd800c6f2f798311",
+  "removed": [
+    "times001",
+    "financenewsdaily",
+    "zaobaosg",
+    "lychee_wood",
+    "shuangyunews_rss",
+    "testflights",
+    "breakingnews_t",
+    "fnnew",
+    "yuan_en",
+    "economist_rss",
+    "korea_rss",
+    "golden_wind_news",
+    "btcnewsdaily",
+    "tsbblog",
+    "huanqiu_news",
+    "ttww_rss",
+    "caixin_news",
+    "chinesecaixin",
+    "cctv_news_official",
+    "jinxw",
+    "astock233",
+    "letscorp",
+    "themalaysianinsightcn",
+    "bloombergzh",
+    "nysbsy",
+    "v_zelenskiy_official",
+    "newlearnerchannel",
+    "reutersworldchannel",
+    "nicktalk",
+    "technical_with_love",
+    "mikuri520",
+    "matlab_tips",
+    "sidehustleus",
+    "tg_internetsecurity",
+    "trumpjr",
+    "xuehuashe",
+    "simpread",
+    "niche_software",
+    "shmirziyoyev",
+    "tvbox888",
+    "xinhanewsagency",
+    "notonlyshare",
+    "zuoluotvofficial",
+    "bbc_chinese_news",
+    "forwardlikehell",
+    "leehsienloong",
+    "weekly_books",
+    "xiaozhangdubao",
+    "mtfront",
+    "dbzhjs",
+    "lengyanxiangyang",
+    "pikapush",
+    "creativemotion",
+    "jike_collection",
+    "windseasonhk",
+    "lymbo_chatting",
+    "durov",
+    "abiyahmedaliofficial",
+    "lover_links",
+    "newsfw",
+    "pincongessence",
+    "wikinews_zh_broadcast",
+    "tw_reporter_org",
+    "cankaoxiaoxi_news",
+    "rthk_new_c",
+    "trump_ts",
+    "fakw502",
+    "v_chat_channel",
+    "xymhbnb",
+    "mountaintalk",
+    "push_forum"
+  ],
   "resources": {
     "abcthoughts": {
       "countCheckedAt": "2026-11-22T18:19:30.606979+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": true
-    },
-    "abiyahmedaliofficial": {
-      "countCheckedAt": "2026-11-22T18:27:01.035873+00:00",
-      "countStale": true,
-      "listConflict": true,
       "reviewPending": true
     },
     "aboutrss": {
@@ -100,12 +166,6 @@
       "listConflict": false,
       "reviewPending": false
     },
-    "astock233": {
-      "countCheckedAt": "2026-11-29T18:36:51.764945+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": false
-    },
     "awesomechatgpt": {
       "countCheckedAt": "2026-11-14T18:00:05.697990+00:00",
       "countStale": true,
@@ -142,12 +202,6 @@
       "listConflict": false,
       "reviewPending": true
     },
-    "bbc_chinese_news": {
-      "countCheckedAt": "2026-11-19T20:39:10.266056+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": false
-    },
     "beautifultgtheme": {
       "countCheckedAt": "2026-11-14T18:02:54.045546+00:00",
       "countStale": true,
@@ -178,12 +232,6 @@
       "listConflict": false,
       "reviewPending": true
     },
-    "bloombergzh": {
-      "countCheckedAt": "2026-12-04T21:19:51.326214+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": false
-    },
     "botnews": {
       "countCheckedAt": "2026-11-14T18:07:37.714306+00:00",
       "countStale": true,
@@ -195,18 +243,6 @@
       "countStale": true,
       "listConflict": false,
       "reviewPending": true
-    },
-    "breakingnews_t": {
-      "countCheckedAt": "2026-11-14T18:08:09.110819+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": true
-    },
-    "btcnewsdaily": {
-      "countCheckedAt": "2026-11-15T18:10:46.288701+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": false
     },
     "bunte_welt": {
       "countCheckedAt": "2026-11-14T18:08:40.511013+00:00",
@@ -220,26 +256,8 @@
       "listConflict": false,
       "reviewPending": true
     },
-    "caixin_news": {
-      "countCheckedAt": "2026-11-20T02:37:09.177036+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": false
-    },
-    "cankaoxiaoxi_news": {
-      "countCheckedAt": "2026-11-28T04:52:17.682471+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": false
-    },
     "cantonweather": {
       "countCheckedAt": "2026-11-15T18:32:04.888785+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": true
-    },
-    "cctv_news_official": {
-      "countCheckedAt": "2026-11-25T18:04:17.307939+00:00",
       "countStale": true,
       "listConflict": false,
       "reviewPending": true
@@ -255,12 +273,6 @@
       "countStale": true,
       "listConflict": false,
       "reviewPending": true
-    },
-    "chinesecaixin": {
-      "countCheckedAt": "2026-11-20T03:07:09.549155+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": false
     },
     "christianitytodayzh": {
       "countCheckedAt": "2026-12-06T21:40:24.316478+00:00",
@@ -304,12 +316,6 @@
       "listConflict": true,
       "reviewPending": true
     },
-    "creativemotion": {
-      "countCheckedAt": "2026-11-14T18:16:13.506759+00:00",
-      "countStale": true,
-      "listConflict": true,
-      "reviewPending": true
-    },
     "cryptomarketaggregator": {
       "countCheckedAt": "2026-11-20T03:19:48.878508+00:00",
       "countStale": true,
@@ -330,12 +336,6 @@
     },
     "dbinkbb": {
       "countCheckedAt": "2026-11-15T18:03:45.609225+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": true
-    },
-    "dbzhjs": {
-      "countCheckedAt": "2026-11-14T18:18:19.234963+00:00",
       "countStale": true,
       "listConflict": false,
       "reviewPending": true
@@ -364,12 +364,6 @@
       "listConflict": false,
       "reviewPending": true
     },
-    "durov": {
-      "countCheckedAt": "2026-11-14T18:24:38.027869+00:00",
-      "countStale": true,
-      "listConflict": true,
-      "reviewPending": true
-    },
     "duskpipe": {
       "countCheckedAt": "2026-11-19T04:00:17.469222+00:00",
       "countStale": true,
@@ -388,12 +382,6 @@
       "listConflict": false,
       "reviewPending": true
     },
-    "economist_rss": {
-      "countCheckedAt": "2026-11-14T18:27:05.911437+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": true
-    },
     "exploreclassical": {
       "countCheckedAt": "2026-11-14T18:29:33.554551+00:00",
       "countStale": true,
@@ -405,12 +393,6 @@
       "countStale": true,
       "listConflict": false,
       "reviewPending": true
-    },
-    "fakw502": {
-      "countCheckedAt": "2026-11-27T18:42:30.906989+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": false
     },
     "fanren4k": {
       "countCheckedAt": "2026-11-14T12:51:32.918111+00:00",
@@ -426,24 +408,6 @@
     },
     "fhs_publictransport_zone": {
       "countCheckedAt": "2026-11-14T18:32:43.689507+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": true
-    },
-    "financenewsdaily": {
-      "countCheckedAt": "2026-11-14T18:33:04.946309+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": true
-    },
-    "fnnew": {
-      "countCheckedAt": "2026-11-14T18:35:00.585144+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": true
-    },
-    "forwardlikehell": {
-      "countCheckedAt": "2026-11-14T18:35:42.468687+00:00",
       "countStale": true,
       "listConflict": false,
       "reviewPending": true
@@ -471,12 +435,6 @@
       "countStale": true,
       "listConflict": true,
       "reviewPending": true
-    },
-    "golden_wind_news": {
-      "countCheckedAt": "2026-11-17T20:03:34.737203+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": false
     },
     "googleplaypublic": {
       "countCheckedAt": "2026-11-14T18:41:07.598240+00:00",
@@ -544,12 +502,6 @@
       "listConflict": false,
       "reviewPending": false
     },
-    "huanqiu_news": {
-      "countCheckedAt": "2026-11-28T14:12:08.198943+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": false
-    },
     "ibeta_channel": {
       "countCheckedAt": "2026-11-14T18:48:40.205833+00:00",
       "countStale": true,
@@ -610,20 +562,8 @@
       "listConflict": false,
       "reviewPending": false
     },
-    "jike_collection": {
-      "countCheckedAt": "2026-11-14T18:53:34.762478+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": true
-    },
     "jinrishici": {
       "countCheckedAt": "2026-11-27T03:51:06.966807+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": false
-    },
-    "jinxw": {
-      "countCheckedAt": "2026-11-28T18:51:51.959832+00:00",
       "countStale": true,
       "listConflict": false,
       "reviewPending": false
@@ -670,12 +610,6 @@
       "listConflict": false,
       "reviewPending": true
     },
-    "korea_rss": {
-      "countCheckedAt": "2026-11-19T18:34:54.826653+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": false
-    },
     "ksc666": {
       "countCheckedAt": "2026-11-14T18:59:00.413038+00:00",
       "countStale": true,
@@ -693,24 +627,6 @@
       "countStale": true,
       "listConflict": false,
       "reviewPending": true
-    },
-    "leehsienloong": {
-      "countCheckedAt": "2026-11-14T19:00:24.740666+00:00",
-      "countStale": true,
-      "listConflict": true,
-      "reviewPending": true
-    },
-    "lengyanxiangyang": {
-      "countCheckedAt": "2026-11-14T19:00:56.135130+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": true
-    },
-    "letscorp": {
-      "countCheckedAt": "2026-11-29T18:37:02.236499+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": false
     },
     "lightfantasy": {
       "countCheckedAt": "2026-11-20T19:12:39.134336+00:00",
@@ -748,26 +664,8 @@
       "listConflict": false,
       "reviewPending": false
     },
-    "lover_links": {
-      "countCheckedAt": "2026-11-14T19:06:00.847763+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": true
-    },
     "lumaoshe": {
       "countCheckedAt": "2026-11-15T18:30:29.938132+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": true
-    },
-    "lychee_wood": {
-      "countCheckedAt": "2026-11-14T19:06:53.202627+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": true
-    },
-    "lymbo_chatting": {
-      "countCheckedAt": "2026-11-14T19:07:03.676974+00:00",
       "countStale": true,
       "listConflict": false,
       "reviewPending": true
@@ -796,12 +694,6 @@
       "listConflict": false,
       "reviewPending": true
     },
-    "matlab_tips": {
-      "countCheckedAt": "2026-11-14T19:09:09.318298+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": true
-    },
     "meetashare": {
       "countCheckedAt": "2026-11-14T19:10:13.071589+00:00",
       "countStale": true,
@@ -826,12 +718,6 @@
       "listConflict": false,
       "reviewPending": true
     },
-    "mikuri520": {
-      "countCheckedAt": "2026-11-14T19:13:03.466291+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": true
-    },
     "milkice_portal": {
       "countCheckedAt": "2026-11-14T19:13:13.934049+00:00",
       "countStale": true,
@@ -850,12 +736,6 @@
       "listConflict": false,
       "reviewPending": true
     },
-    "mountaintalk": {
-      "countCheckedAt": "2026-11-30T18:24:04.435703+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": false
-    },
     "movieanywhere": {
       "countCheckedAt": "2026-11-14T19:14:27.184851+00:00",
       "countStale": true,
@@ -864,12 +744,6 @@
     },
     "mtalk": {
       "countCheckedAt": "2026-11-14T19:14:58.581186+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": true
-    },
-    "mtfront": {
-      "countCheckedAt": "2026-11-14T19:15:19.554033+00:00",
       "countStale": true,
       "listConflict": false,
       "reviewPending": true
@@ -904,20 +778,8 @@
       "listConflict": false,
       "reviewPending": true
     },
-    "newlearnerchannel": {
-      "countCheckedAt": "2026-11-14T19:19:57.230492+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": true
-    },
     "newmobilelife": {
       "countCheckedAt": "2026-11-14T19:20:18.246743+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": true
-    },
-    "newsfw": {
-      "countCheckedAt": "2026-11-14T19:21:21.283819+00:00",
       "countStale": true,
       "listConflict": false,
       "reviewPending": true
@@ -939,30 +801,6 @@
       "countStale": true,
       "listConflict": false,
       "reviewPending": true
-    },
-    "niche_software": {
-      "countCheckedAt": "2026-11-14T19:25:57.328686+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": true
-    },
-    "nicktalk": {
-      "countCheckedAt": "2026-11-14T19:26:18.601784+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": true
-    },
-    "notonlyshare": {
-      "countCheckedAt": "2026-11-14T19:28:55.769260+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": true
-    },
-    "nysbsy": {
-      "countCheckedAt": "2026-12-06T21:43:54.322407+00:00",
-      "countStale": false,
-      "listConflict": false,
-      "reviewPending": false
     },
     "openwrt_flippy": {
       "countCheckedAt": "2026-11-14T19:30:20.538598+00:00",
@@ -1020,18 +858,6 @@
     },
     "peopleofscreen": {
       "countCheckedAt": "2026-11-14T19:37:11.083139+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": true
-    },
-    "pikapush": {
-      "countCheckedAt": "2026-11-14T19:39:18.064867+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": true
-    },
-    "pincongessence": {
-      "countCheckedAt": "2026-11-14T19:39:39.010357+00:00",
       "countStale": true,
       "listConflict": false,
       "reviewPending": true
@@ -1096,12 +922,6 @@
       "listConflict": true,
       "reviewPending": true
     },
-    "push_forum": {
-      "countCheckedAt": "2026-12-01T18:48:54.848956+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": false
-    },
     "pvszforquanx": {
       "countCheckedAt": "2026-11-14T19:46:40.387420+00:00",
       "countStale": true,
@@ -1164,18 +984,6 @@
     },
     "remote_job_cn": {
       "countCheckedAt": "2026-12-01T18:49:05.319359+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": false
-    },
-    "reutersworldchannel": {
-      "countCheckedAt": null,
-      "countStale": true,
-      "listConflict": true,
-      "reviewPending": true
-    },
-    "rthk_new_c": {
-      "countCheckedAt": "2026-11-29T05:22:08.005164+00:00",
       "countStale": true,
       "listConflict": false,
       "reviewPending": false
@@ -1252,32 +1060,8 @@
       "listConflict": false,
       "reviewPending": true
     },
-    "shmirziyoyev": {
-      "countCheckedAt": "2026-11-14T20:03:39.022872+00:00",
-      "countStale": true,
-      "listConflict": true,
-      "reviewPending": true
-    },
     "shortcutscn": {
       "countCheckedAt": "2026-11-14T20:03:59.988177+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": true
-    },
-    "shuangyunews_rss": {
-      "countCheckedAt": "2026-11-14T20:04:10.473279+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": true
-    },
-    "sidehustleus": {
-      "countCheckedAt": "2026-11-14T20:04:41.873742+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": true
-    },
-    "simpread": {
-      "countCheckedAt": "2026-11-14T20:04:52.338440+00:00",
       "countStale": true,
       "listConflict": false,
       "reviewPending": true
@@ -1390,12 +1174,6 @@
       "listConflict": false,
       "reviewPending": true
     },
-    "technical_with_love": {
-      "countCheckedAt": "2026-11-14T20:14:45.348623+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": true
-    },
     "telebookstall": {
       "countCheckedAt": "2026-11-14T20:15:48.408128+00:00",
       "countStale": true,
@@ -1462,20 +1240,8 @@
       "listConflict": false,
       "reviewPending": true
     },
-    "testflights": {
-      "countCheckedAt": "2026-11-14T20:20:42.642179+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": true
-    },
     "testflightx": {
       "countCheckedAt": "2026-11-14T20:21:03.565377+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": true
-    },
-    "tg_internetsecurity": {
-      "countCheckedAt": "2026-11-14T20:21:46.035332+00:00",
       "countStale": true,
       "listConflict": false,
       "reviewPending": true
@@ -1528,12 +1294,6 @@
       "listConflict": false,
       "reviewPending": true
     },
-    "themalaysianinsightcn": {
-      "countCheckedAt": "2026-11-30T18:23:53.940018+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": false
-    },
     "thespeechless": {
       "countCheckedAt": "2026-11-14T20:29:09.178708+00:00",
       "countStale": true,
@@ -1554,12 +1314,6 @@
     },
     "timehorizonx": {
       "countCheckedAt": "2026-11-15T19:00:30.338740+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": true
-    },
-    "times001": {
-      "countCheckedAt": "2026-11-14T20:31:47.366309+00:00",
       "countStale": true,
       "listConflict": false,
       "reviewPending": true
@@ -1600,44 +1354,8 @@
       "listConflict": false,
       "reviewPending": true
     },
-    "trump_ts": {
-      "countCheckedAt": "2026-11-20T21:31:40.001535+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": false
-    },
-    "trumpjr": {
-      "countCheckedAt": "2026-11-14T20:36:42.852447+00:00",
-      "countStale": true,
-      "listConflict": true,
-      "reviewPending": true
-    },
-    "tsbblog": {
-      "countCheckedAt": "2026-11-14T20:36:53.328513+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": true
-    },
     "tsecrecord": {
       "countCheckedAt": "2026-11-14T20:37:03.793489+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": true
-    },
-    "ttww_rss": {
-      "countCheckedAt": "2026-11-28T10:14:36.781044+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": false
-    },
-    "tvbox888": {
-      "countCheckedAt": "2026-11-14T20:37:35.197345+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": true
-    },
-    "tw_reporter_org": {
-      "countCheckedAt": "2026-11-14T20:37:45.666497+00:00",
       "countStale": true,
       "listConflict": false,
       "reviewPending": true
@@ -1690,18 +1408,6 @@
       "listConflict": false,
       "reviewPending": false
     },
-    "v_chat_channel": {
-      "countCheckedAt": "2026-11-27T18:43:44.369249+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": false
-    },
-    "v_zelenskiy_official": {
-      "countCheckedAt": "2026-11-14T20:43:53.430684+00:00",
-      "countStale": true,
-      "listConflict": true,
-      "reviewPending": true
-    },
     "vanillatg": {
       "countCheckedAt": "2026-11-14T20:44:14.589931+00:00",
       "countStale": true,
@@ -1710,12 +1416,6 @@
     },
     "vitamineepodcast": {
       "countCheckedAt": "2026-11-14T20:45:38.964581+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": true
-    },
-    "weekly_books": {
-      "countCheckedAt": "2026-11-14T20:48:49.282835+00:00",
       "countStale": true,
       "listConflict": false,
       "reviewPending": true
@@ -1732,20 +1432,8 @@
       "listConflict": false,
       "reviewPending": true
     },
-    "wikinews_zh_broadcast": {
-      "countCheckedAt": "2026-11-14T20:51:48.119593+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": true
-    },
     "wikipedia_zh_patrol": {
       "countCheckedAt": "2026-12-04T02:21:59.166850+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": false
-    },
-    "windseasonhk": {
-      "countCheckedAt": "2026-11-25T18:03:35.348192+00:00",
       "countStale": true,
       "listConflict": false,
       "reviewPending": false
@@ -1786,35 +1474,11 @@
       "listConflict": false,
       "reviewPending": true
     },
-    "xiaozhangdubao": {
-      "countCheckedAt": "2026-11-14T21:00:04.264556+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": true
-    },
-    "xinhanewsagency": {
-      "countCheckedAt": "2026-11-14T21:00:25.207427+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": true
-    },
     "xplus_channel": {
       "countCheckedAt": "2026-11-14T21:01:07.619670+00:00",
       "countStale": true,
       "listConflict": true,
       "reviewPending": true
-    },
-    "xuehuashe": {
-      "countCheckedAt": "2026-11-14T21:01:49.958752+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": true
-    },
-    "xymhbnb": {
-      "countCheckedAt": "2026-11-28T18:51:30.987766+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": false
     },
     "yeqingjie_gjg666": {
       "countCheckedAt": "2026-11-14T21:03:14.364108+00:00",
@@ -1840,12 +1504,6 @@
       "listConflict": false,
       "reviewPending": false
     },
-    "yuan_en": {
-      "countCheckedAt": "2026-11-14T21:04:59.012067+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": true
-    },
     "ywtrzm": {
       "countCheckedAt": null,
       "countStale": true,
@@ -1863,12 +1521,6 @@
       "countStale": true,
       "listConflict": false,
       "reviewPending": false
-    },
-    "zaobaosg": {
-      "countCheckedAt": "2026-11-14T21:07:06.030467+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": true
     },
     "zh_video": {
       "countCheckedAt": "2026-11-28T18:52:23.388323+00:00",
@@ -1902,12 +1554,6 @@
     },
     "zrj96": {
       "countCheckedAt": "2026-11-14T21:10:59.474060+00:00",
-      "countStale": true,
-      "listConflict": false,
-      "reviewPending": true
-    },
-    "zuoluotvofficial": {
-      "countCheckedAt": "2026-11-14T21:12:02.847874+00:00",
       "countStale": true,
       "listConflict": false,
       "reviewPending": true

@@ -148,29 +148,7 @@
               "desc": "互联网科技快讯，涵盖 VPS、网盘等服务动态。",
               "id": "xhqcankao",
               "countCheckedAt": "2026-11-14T20:57:36.810762+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": false
-            },
-            {
-              "title": "电报时报",
-              "url": "https://t.me/times001",
-              "countStr": "84,551",
-              "desc": "时事新闻与读者投稿。",
-              "id": "times001",
-              "countCheckedAt": "2026-11-14T20:31:47.366309+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": false
-            },
-            {
-              "title": "华尔街见闻 - 财经时讯 AI 实时互动",
-              "url": "https://t.me/financenewsdaily",
-              "countStr": "59,443",
-              "desc": "全球股市、外汇、债券和商品市场快讯。",
-              "id": "financenewsdaily",
-              "countCheckedAt": "2026-11-14T18:33:04.946309+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -181,18 +159,7 @@
               "desc": "通过 RSS 转发 Solidot 的科技报道，属非官方频道。",
               "id": "solidot",
               "countCheckedAt": "2026-11-14T20:06:37.393620+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": false
-            },
-            {
-              "title": "zaobao.sg 早报",
-              "url": "https://t.me/zaobaosg",
-              "countStr": "46,518",
-              "desc": "新加坡《联合早报》的新闻报道。",
-              "id": "zaobaosg",
-              "countCheckedAt": "2026-11-14T21:07:06.030467+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -203,7 +170,7 @@
               "desc": "cnBeta 的 IT 新闻、技术文章与评论。",
               "id": "cnbeta_com",
               "countCheckedAt": "2026-11-15T20:35:03.588416+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": false,
               "listConflict": false
             },
@@ -214,18 +181,7 @@
               "desc": "分享报纸、杂志、电子书和 PDF 资料。",
               "id": "magazinesclubnew",
               "countCheckedAt": "2026-11-14T19:07:45.546229+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": false
-            },
-            {
-              "title": "荔枝木",
-              "url": "https://t.me/lychee_wood",
-              "countStr": "17,832",
-              "desc": "这个世界很复杂。",
-              "id": "lychee_wood",
-              "countCheckedAt": "2026-11-14T19:06:53.202627+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -236,7 +192,7 @@
               "desc": "通过 RSS 阅读知乎日报全文。",
               "id": "zhihuribao_rss",
               "countCheckedAt": "2026-11-14T21:08:31.119143+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -247,7 +203,7 @@
               "desc": "区块链新闻报道与深度分析。",
               "id": "wublock",
               "countCheckedAt": "2026-11-14T20:54:48.055721+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -258,18 +214,7 @@
               "desc": "分享 Steam、Epic 等平台的游戏资讯和限时赠送消息。",
               "id": "steamsteam",
               "countCheckedAt": "2026-11-14T20:09:06.034257+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": false
-            },
-            {
-              "title": "看新闻 学英语 双语新闻",
-              "url": "https://t.me/shuangyunews_rss",
-              "countStr": "15,776",
-              "desc": "通过 RSS 订阅中英双语新闻。",
-              "id": "shuangyunews_rss",
-              "countCheckedAt": "2026-11-14T20:04:10.473279+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -280,7 +225,7 @@
               "desc": "记录每周值得分享的科技内容。",
               "id": "scitech_fans",
               "countCheckedAt": "2026-11-14T19:59:26.614910+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -291,7 +236,7 @@
               "desc": "RSSHub 项目的资讯与更新。",
               "id": "awesomersshub",
               "countCheckedAt": "2026-11-14T18:01:08.768606+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
@@ -302,29 +247,18 @@
               "desc": "汇总股市收盘信息、财经新闻和研究报告。",
               "id": "eco_cn",
               "countCheckedAt": "2026-11-14T18:26:44.809214+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": false
-            },
-            {
-              "title": "TestFlight News",
-              "url": "https://t.me/testflights",
-              "countStr": "11,080",
-              "desc": "汇总 iOS 应用的 TestFlight 申请入口与使用说明。",
-              "id": "testflights",
-              "countCheckedAt": "2026-11-14T20:20:42.642179+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
             {
               "title": "ALL About RSS",
               "url": "https://t.me/aboutrss",
-              "countStr": "9,449",
+              "countStr": "9,445",
               "desc": "RSS 工具、教程与订阅技巧。",
               "id": "aboutrss",
-              "countCheckedAt": "2026-11-14T12:38:38.524142+00:00",
-              "countStale": false,
+              "countCheckedAt": "2026-11-22T18:18:38.272215+00:00",
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -335,18 +269,7 @@
               "desc": "主要话题大概是开源业界新闻。",
               "id": "outvivid",
               "countCheckedAt": "2026-11-14T19:31:55.420975+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": false
-            },
-            {
-              "title": "突发新闻",
-              "url": "https://t.me/breakingnews_t",
-              "countStr": "8,589",
-              "desc": "突发新闻推送服务（简体中文）。",
-              "id": "breakingnews_t",
-              "countCheckedAt": "2026-11-14T18:08:09.110819+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -357,18 +280,7 @@
               "desc": "每天三分钟的科技新闻聚合阅读。",
               "id": "readhub_cn",
               "countCheckedAt": "2026-11-14T19:55:25.306342+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": false
-            },
-            {
-              "title": "财经快讯",
-              "url": "https://t.me/fnnew",
-              "countStr": "8,672",
-              "desc": "A 股、美股及全球财经快讯。",
-              "id": "fnnew",
-              "countCheckedAt": "2026-11-14T18:35:00.585144+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -379,40 +291,7 @@
               "desc": "Nintendo Switch 新闻及网络维护信息。",
               "id": "switchnewcn",
               "countCheckedAt": "2026-11-15T19:31:26.600347+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": false
-            },
-            {
-              "title": "Yuan的记事本 分享 软件 新闻 Yuan's Notepad",
-              "url": "https://t.me/yuan_en",
-              "countStr": "6,333",
-              "desc": "Yuan 整理的软件、新闻和网络趣闻。",
-              "id": "yuan_en",
-              "countCheckedAt": "2026-11-14T21:04:59.012067+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": false
-            },
-            {
-              "title": "经济学人(英文) RSS",
-              "url": "https://t.me/economist_rss",
-              "countStr": "12",
-              "desc": "通过 RSS 订阅英文版《经济学人》。",
-              "id": "economist_rss",
-              "countCheckedAt": "2026-11-14T18:27:05.911437+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": false
-            },
-            {
-              "title": "韩国 中央日报 朝鲜日报",
-              "url": "https://t.me/korea_rss",
-              "countStr": "4,418",
-              "desc": "通过 RSS 汇总韩国《中央日报》和《朝鲜日报》的报道。",
-              "id": "korea_rss",
-              "countCheckedAt": "2026-11-14T18:58:17.739993+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -423,18 +302,7 @@
               "desc": "rynco 的个人频道，分享日常见闻与兴趣内容。",
               "id": "rynif",
               "countCheckedAt": "2026-11-14T19:58:44.748569+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": false
-            },
-            {
-              "title": "7x24投资快讯",
-              "url": "https://t.me/golden_wind_news",
-              "countStr": "4,820",
-              "desc": "24 小时投资相关的快讯。",
-              "id": "golden_wind_news",
-              "countCheckedAt": "2026-11-14T18:40:46.439195+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -445,29 +313,18 @@
               "desc": "分享 Python 文章、教程和开源项目。",
               "id": "pythontrendingweekly",
               "countCheckedAt": "2026-11-14T19:47:53.829225+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
-              "listConflict": false
-            },
-            {
-              "title": "币圈快讯",
-              "url": "https://t.me/btcnewsdaily",
-              "countStr": "5,073",
-              "desc": "币圈快讯，掌握币圈动态。",
-              "id": "btcnewsdaily",
-              "countCheckedAt": "2026-11-15T18:10:46.288701+00:00",
-              "countStale": false,
-              "reviewPending": false,
               "listConflict": false
             },
             {
               "title": "一起偷偷观察 DIYgod",
               "url": "https://t.me/awesomediygod",
-              "countStr": "4,087",
+              "countStr": "4,088",
               "desc": "通过 RSSHub 汇总 DIYgod 的社交动态。",
               "id": "awesomediygod",
-              "countCheckedAt": "2026-11-14T18:00:26.653925+00:00",
-              "countStale": false,
+              "countCheckedAt": "2026-11-19T11:30:15.887205+00:00",
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -478,7 +335,7 @@
               "desc": "面向开发者的热门文章聚合。",
               "id": "cndevdaily",
               "countCheckedAt": "2026-11-15T20:43:38.890557+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": false,
               "listConflict": false
             },
@@ -489,7 +346,7 @@
               "desc": "通过 RSS 汇集文章、图片、视频、音乐和播客。",
               "id": "dailyrss",
               "countCheckedAt": "2026-11-14T18:17:37.304846+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -500,18 +357,7 @@
               "desc": "今天份的 Google 药丸。",
               "id": "googleshit",
               "countCheckedAt": "2026-11-14T18:41:28.828519+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": false
-            },
-            {
-              "title": "T 备忘录",
-              "url": "https://t.me/tsbblog",
-              "countStr": "726",
-              "desc": "影子整理的新闻与资讯。",
-              "id": "tsbblog",
-              "countCheckedAt": "2026-11-14T20:36:53.328513+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -522,8 +368,63 @@
               "desc": "公共交通相关的个人频道，涉及杭州公交和地铁。",
               "id": "fhs_publictransport_zone",
               "countCheckedAt": "2026-11-14T18:32:43.689507+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
+              "listConflict": false
+            },
+            {
+              "title": "Anyway.Now",
+              "url": "https://t.me/anwnews",
+              "countStr": "1,725",
+              "desc": "分享视觉设计案例、品牌动态和设计行业资讯。",
+              "id": "anwnews",
+              "countCheckedAt": "2026-11-23T18:07:24.805567+00:00",
+              "countStale": true,
+              "reviewPending": true,
+              "listConflict": false
+            },
+            {
+              "title": "Crypto Market Aggregator / 币圈新闻汇总",
+              "url": "https://t.me/cryptomarketaggregator",
+              "countStr": "8,794",
+              "desc": "AI自动汇总币圈新闻。",
+              "id": "cryptomarketaggregator",
+              "countCheckedAt": "2026-11-20T03:19:48.878508+00:00",
+              "countStale": true,
+              "reviewPending": false,
+              "listConflict": false
+            },
+            {
+              "title": "工劳快讯：关注当代打工人",
+              "url": "https://t.me/laborpower",
+              "countStr": "8,915",
+              "desc": "收集劳动权益、求职、工伤认定和职场话题的报道。",
+              "id": "laborpower",
+              "countCheckedAt": "2026-11-28T15:53:49.162934+00:00",
+              "countStale": true,
+              "reviewPending": false,
+              "listConflict": false
+            },
+            {
+              "title": "财经资讯7x24",
+              "url": "https://t.me/livenews_7x24",
+              "countStr": "1,923",
+              "desc": "滚动更新股市行情、上市公司动态和财经消息。",
+              "id": "livenews_7x24",
+              "countCheckedAt": "2026-12-01T18:48:33.912207+00:00",
+              "countStale": true,
+              "reviewPending": false,
+              "listConflict": false
+            },
+            {
+              "title": "Christianity Today 中文",
+              "url": "https://t.me/christianitytodayzh",
+              "countStr": "1,555",
+              "desc": "《今日基督教》的中文文章与信仰专题。",
+              "id": "christianitytodayzh",
+              "countCheckedAt": "2026-12-06T21:40:24.316478+00:00",
+              "countStale": false,
+              "reviewPending": false,
               "listConflict": false
             }
           ]
@@ -538,18 +439,7 @@
               "desc": "葡萄牙语 Telegram 功能介绍和使用技巧。",
               "id": "telegramtipsbr",
               "countCheckedAt": "2026-11-14T20:18:47.414086+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": true
-            },
-            {
-              "title": "Zelenskiy / Official",
-              "url": "https://t.me/v_zelenskiy_official",
-              "countStr": "665,572",
-              "desc": "泽连斯基的官方频道，发布乌克兰相关消息。",
-              "id": "v_zelenskiy_official",
-              "countCheckedAt": "2026-11-14T20:43:53.430684+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
@@ -560,7 +450,7 @@
               "desc": "发布 Telegram 面向开发者的编程竞赛。",
               "id": "contest",
               "countCheckedAt": "2026-11-14T18:15:31.378102+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
@@ -571,7 +461,7 @@
               "desc": "人工智能、航天、生物科技和物理学资讯。",
               "id": "science",
               "countCheckedAt": "2026-11-14T19:59:16.149788+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
@@ -582,7 +472,7 @@
               "desc": "分享程序员笑话。",
               "id": "programmerjokes",
               "countCheckedAt": "2026-11-14T19:44:55.009296+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
@@ -593,7 +483,7 @@
               "desc": "俄语 Telegram 新闻与版本动态。",
               "id": "tginfo",
               "countCheckedAt": "2026-11-14T20:25:16.890918+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
@@ -604,7 +494,7 @@
               "desc": "消费电子产品资讯与观察。",
               "id": "ce_observe",
               "countCheckedAt": "2026-11-14T18:09:53.768598+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -615,31 +505,9 @@
               "desc": "分享网络测速记录和科技生活资讯。",
               "id": "duyaoss",
               "countCheckedAt": "2026-11-14T18:25:20.215956+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": false
-            },
-            {
-              "title": "Newlearner 自留地",
-              "url": "https://t.me/newlearnerchannel",
-              "countStr": "68,318",
-              "desc": "科技周刊、数码资讯、应用推荐与 Python 开发资源。",
-              "id": "newlearnerchannel",
-              "countCheckedAt": "2026-11-14T19:19:57.230492+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": false
-            },
-            {
-              "title": "Reuters: World",
-              "url": "https://t.me/reutersworldchannel",
-              "countStr": "48,747",
-              "desc": "非官方转载路透社的国际新闻与分析。",
-              "id": "reutersworldchannel",
-              "countCheckedAt": null,
               "countStale": true,
               "reviewPending": true,
-              "listConflict": true
+              "listConflict": false
             },
             {
               "title": "Shadowrocket News",
@@ -648,7 +516,7 @@
               "desc": "Shadowrocket 在 iOS、iPadOS 和 tvOS 上的应用资讯。",
               "id": "shadowrocketnews",
               "countCheckedAt": "2026-11-14T20:00:29.572379+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
@@ -659,7 +527,7 @@
               "desc": "英语励志短句和语录。",
               "id": "thinkpositivewords",
               "countCheckedAt": "2026-11-14T20:29:30.373329+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
@@ -670,18 +538,18 @@
               "desc": "分享有价值，有趣的信息。",
               "id": "kejiqu",
               "countCheckedAt": "2026-11-14T18:56:22.261065+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
             {
               "title": " Apple Nuts",
               "url": "https://t.me/applenuts",
-              "countStr": "37,722",
+              "countStr": "37,788",
               "desc": "一个特别的 Apple 频道。",
               "id": "applenuts",
-              "countCheckedAt": "2026-11-14T12:44:38.795880+00:00",
-              "countStale": false,
+              "countCheckedAt": "2026-11-22T18:18:59.202483+00:00",
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -692,7 +560,7 @@
               "desc": "少数派的官方频道。",
               "id": "sspai",
               "countCheckedAt": "2026-11-14T20:08:02.576818+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -703,7 +571,7 @@
               "desc": "老毛子 Padavan 固件用户的自助交流群和 iOS 交流群入口。",
               "id": "pdcn1",
               "countCheckedAt": "2026-11-14T19:35:46.649834+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -714,7 +582,7 @@
               "desc": "Telegram Info 的英语版，报道 Telegram 动态。",
               "id": "tginfoen",
               "countCheckedAt": "2026-11-14T20:25:38.000587+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
@@ -725,7 +593,7 @@
               "desc": "分享工作间隙消遣的趣图。",
               "id": "goworkbitch",
               "countCheckedAt": "2026-11-14T18:42:11.402669+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -736,7 +604,7 @@
               "desc": "科技行业动态与闲谈。",
               "id": "misakatech",
               "countCheckedAt": "2026-11-15T19:02:06.032385+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -747,7 +615,7 @@
               "desc": "个人分享手机数码、服务器体验与热点资讯。",
               "id": "zrj96",
               "countCheckedAt": "2026-11-14T21:10:59.474060+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -758,7 +626,7 @@
               "desc": "Telegram 发布的涉恐内容封禁统计。",
               "id": "isiswatch",
               "countCheckedAt": "2026-11-14T18:52:21.476326+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
@@ -769,7 +637,7 @@
               "desc": "Flippy 的 OpenWrt 和 Armbian 固件发布。",
               "id": "openwrt_flippy",
               "countCheckedAt": "2026-11-14T19:30:20.538598+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -780,7 +648,7 @@
               "desc": "Telegram 发布的儿童虐待相关内容封禁统计。",
               "id": "stopca",
               "countCheckedAt": "2026-11-14T20:10:30.656819+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
@@ -791,7 +659,7 @@
               "desc": "ChatGPT 精选资源。",
               "id": "awesomechatgpt",
               "countCheckedAt": "2026-11-14T18:00:05.697990+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -802,7 +670,7 @@
               "desc": "苹果系统版本更新通知、功能变化与使用体验。",
               "id": "ibeta_channel",
               "countCheckedAt": "2026-11-14T18:48:40.205833+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -813,7 +681,7 @@
               "desc": "苹果产品消息、应用限免和使用技巧。",
               "id": "newmobilelife",
               "countCheckedAt": "2026-11-14T19:20:18.246743+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -824,7 +692,7 @@
               "desc": "For Work 系列的梗图、网络趣闻与科技段子。",
               "id": "jisfw",
               "countCheckedAt": "2026-11-14T18:54:16.623108+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -835,18 +703,18 @@
               "desc": "分享 Telegram 主题，以 Android 客户端为主。",
               "id": "beautifultgtheme",
               "countCheckedAt": "2026-11-14T18:02:54.045546+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
             {
               "title": "AI Copilot",
               "url": "https://t.me/ai_copilot_channel",
-              "countStr": "11,438",
+              "countStr": "11,724",
               "desc": "AI 产品更新、模型动态与工具使用提示。",
               "id": "ai_copilot_channel",
-              "countCheckedAt": "2026-11-14T12:40:28.597990+00:00",
-              "countStale": false,
+              "countCheckedAt": "2026-11-22T18:19:09.676005+00:00",
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -857,7 +725,7 @@
               "desc": "Windows 版 Telegram 客户端 Unigram 的更新。",
               "id": "unigram",
               "countCheckedAt": "2026-11-14T20:40:12.320929+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
@@ -868,7 +736,7 @@
               "desc": "iOS 固件查询机器人入口，提供机型、固件和系统签名相关工具的说明。",
               "id": "iosupdates",
               "countCheckedAt": "2026-11-14T18:51:39.619425+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
@@ -879,7 +747,7 @@
               "desc": "基于 Telegram Desktop 的第三方客户端 64Gram 版本发布。",
               "id": "tg_x64",
               "countCheckedAt": "2026-11-14T20:22:07.153189+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
@@ -890,18 +758,18 @@
               "desc": "分享墨问等产品的开发记录与发布消息。",
               "id": "mactalk",
               "countCheckedAt": "2026-11-14T19:07:35.063731+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
             {
               "title": "今天abc看了啥",
               "url": "https://t.me/abcthoughts",
-              "countStr": "7,149",
+              "countStr": "7,177",
               "desc": "现在我也不知道这频道发了啥了。",
               "id": "abcthoughts",
-              "countCheckedAt": "2026-11-14T12:38:18.526435+00:00",
-              "countStale": false,
+              "countCheckedAt": "2026-11-22T18:19:30.606979+00:00",
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -912,7 +780,7 @@
               "desc": "汇总 Telegram 各官方客户端的稳定版发布。",
               "id": "tgstable",
               "countCheckedAt": "2026-11-14T20:26:51.975486+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
@@ -923,7 +791,7 @@
               "desc": "本频道会不定时推送一些段子。",
               "id": "nekosc",
               "countCheckedAt": "2026-11-14T19:19:36.297626+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -934,7 +802,7 @@
               "desc": "Milkice 的个人频道，分享音游、科技与日常。",
               "id": "milkice_portal",
               "countCheckedAt": "2026-11-14T19:13:13.934049+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -945,17 +813,17 @@
               "desc": "追踪物理世界的人工智能进化。",
               "id": "tesla_share",
               "countCheckedAt": "2026-11-14T20:20:11.237807+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
             {
               "title": "蛋挞观察室",
               "url": "https://t.me/ijustseesee",
-              "countStr": "2,974",
+              "countStr": "2,980",
               "desc": "频道作者蛋挞的个人分享。",
               "id": "ijustseesee",
-              "countCheckedAt": "2026-11-14T18:48:50.663895+00:00",
+              "countCheckedAt": "2026-11-18T01:00:06.836276+00:00",
               "countStale": true,
               "reviewPending": true,
               "listConflict": false
@@ -967,18 +835,7 @@
               "desc": "Notion 使用方法、技巧和相关资讯。",
               "id": "theblockclub",
               "countCheckedAt": "2026-11-14T20:28:05.273150+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": false
-            },
-            {
-              "title": "NickTalk",
-              "url": "https://t.me/nicktalk",
-              "countStr": "2,252",
-              "desc": "格物致知，興趣相投。",
-              "id": "nicktalk",
-              "countCheckedAt": "2026-11-14T19:26:18.601784+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -989,19 +846,19 @@
               "desc": "Linghao 的个人选读和随想。",
               "id": "linghaoch",
               "countCheckedAt": "2026-11-14T19:02:51.301126+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
             {
               "title": "MrKevin博客 资讯 分享 测评",
               "url": "https://t.me/hilinuxcn",
-              "countStr": "1,242",
+              "countStr": "1,241",
               "desc": "服务器独立测评、主机优惠与互联网资讯。",
               "id": "hilinuxcn",
-              "countCheckedAt": "2026-11-14T18:46:55.496969+00:00",
-              "countStale": false,
-              "reviewPending": true,
+              "countCheckedAt": "2026-11-19T20:03:18.020924+00:00",
+              "countStale": true,
+              "reviewPending": false,
               "listConflict": false
             },
             {
@@ -1011,7 +868,7 @@
               "desc": "个人数码体验、产品设计观察与开发者生活随笔。",
               "id": "bakadog",
               "countCheckedAt": "2026-11-14T18:02:32.990370+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -1022,7 +879,7 @@
               "desc": "专业收集 bug，与信仰无关。",
               "id": "applecooked",
               "countCheckedAt": "2026-11-14T20:32:08.704534+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -1033,18 +890,18 @@
               "desc": "日常读书吐槽，博客。",
               "id": "read_or_dead",
               "countCheckedAt": "2026-11-14T19:55:04.136072+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
             {
               "title": "車車的阁楼",
               "url": "https://t.me/duskpipe",
-              "countStr": "756",
+              "countStr": "758",
               "desc": "个人旅行、生活与星空摄影记录。",
               "id": "duskpipe",
-              "countCheckedAt": "2026-11-14T18:24:59.058448+00:00",
-              "countStale": false,
+              "countCheckedAt": "2026-11-19T04:00:17.469222+00:00",
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -1055,7 +912,7 @@
               "desc": "University Alliance 的群组说明。",
               "id": "universityalliance_info",
               "countCheckedAt": "2026-11-14T20:40:33.261285+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -1066,19 +923,41 @@
               "desc": "思考碎片，博客更新。",
               "id": "kaix_in",
               "countCheckedAt": "2026-11-14T18:55:29.894565+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
             {
-              "title": "科技无意义",
-              "url": "https://t.me/technical_with_love",
-              "countStr": "326",
-              "desc": "一个简单的人。",
-              "id": "technical_with_love",
-              "countCheckedAt": "2026-11-14T20:14:45.348623+00:00",
+              "title": "CloudNAS",
+              "url": "https://t.me/cloud_nas",
+              "countStr": "11,716",
+              "desc": "CloudNAS发布频道。",
+              "id": "cloud_nas",
+              "countCheckedAt": "2026-11-26T18:39:31.581584+00:00",
+              "countStale": true,
+              "reviewPending": false,
+              "listConflict": false
+            },
+            {
+              "title": "Telegram 主题美化 (Yiove Theme)",
+              "url": "https://t.me/yiovetheme",
+              "countStr": "5,029",
+              "desc": "分享 Telegram 主题预览和安装链接。",
+              "id": "yiovetheme",
+              "countCheckedAt": "2026-12-06T21:41:38.168637+00:00",
               "countStale": false,
-              "reviewPending": true,
+              "reviewPending": false,
+              "listConflict": false
+            },
+            {
+              "title": "智能講股",
+              "url": "https://t.me/stockintelligence",
+              "countStr": "2,360",
+              "desc": "发布股指期货行情和市场即时排行。",
+              "id": "stockintelligence",
+              "countCheckedAt": "2026-12-09T21:21:40.417925+00:00",
+              "countStale": false,
+              "reviewPending": false,
               "listConflict": false
             }
           ]
@@ -1093,7 +972,7 @@
               "desc": "汇总 Hacker News 上评分超过 100 分的热门文章。",
               "id": "hacker_news_feed",
               "countCheckedAt": "2026-11-14T18:44:27.990976+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
@@ -1104,29 +983,18 @@
               "desc": "Project X 的项目公告和社区入口。",
               "id": "projectxtls",
               "countCheckedAt": "2026-11-14T19:45:16.092601+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
             {
-              "title": "BennyThink’s Blog",
-              "url": "https://t.me/mikuri520",
-              "countStr": "12,075",
-              "desc": "开发者的开源工具、技术折腾与生活随笔。",
-              "id": "mikuri520",
-              "countCheckedAt": "2026-11-14T19:13:03.466291+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": false
-            },
-            {
               "title": "Arch Linux Chinese Messages",
               "url": "https://t.me/archlinuxcn",
-              "countStr": "11,276",
+              "countStr": "11,288",
               "desc": "Arch Linux 官方新闻的中文翻译、软件包更新和使用提醒。",
               "id": "archlinuxcn",
-              "countCheckedAt": "2026-11-14T12:45:58.851052+00:00",
-              "countStale": false,
+              "countCheckedAt": "2026-11-22T18:22:07.963302+00:00",
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -1137,7 +1005,7 @@
               "desc": "GitHub 热门开源项目动态。",
               "id": "githubtrending",
               "countCheckedAt": "2026-11-14T18:39:01.446391+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
@@ -1148,18 +1016,7 @@
               "desc": "Python Telegram Network 的英文群规与 Python、Django 讨论群入口。",
               "id": "rules_for_python",
               "countCheckedAt": "2026-11-14T19:57:52.390499+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": false
-            },
-            {
-              "title": "MATLAB TIPS",
-              "url": "https://t.me/matlab_tips",
-              "countStr": "2,618",
-              "desc": "MATLAB 脚本、函数、技巧和教程。",
-              "id": "matlab_tips",
-              "countCheckedAt": "2026-11-14T19:09:09.318298+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -1170,20 +1027,9 @@
               "desc": "AI 编程、开源工具、技术会议与开发随笔。",
               "id": "dbinkbb",
               "countCheckedAt": "2026-11-15T18:03:45.609225+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
-            },
-            {
-              "title": "GitHub 开源观察",
-              "url": "https://t.me/githubtrendinghub",
-              "countStr": "352",
-              "desc": "精选 GitHub 开源项目、热门仓库与开发工具。",
-              "id": "githubtrendinghub",
-              "countCheckedAt": "2026-11-17T19:46:41.457918+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": true
             },
             {
               "title": "NextTrace",
@@ -1192,7 +1038,7 @@
               "desc": "开源网络路由追踪、链路诊断工具的版本与项目动态。",
               "id": "nexttrace",
               "countCheckedAt": "2026-11-14T19:22:45.384618+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -1203,39 +1049,28 @@
               "desc": "PWRTelegram Bot API 的官方更新与安装说明。",
               "id": "pwrtelegram",
               "countCheckedAt": "2026-11-14T19:47:01.399513+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
             {
               "title": "Arch Linux Updates",
               "url": "https://t.me/archlinuxcn_updates",
-              "countStr": "724",
+              "countStr": "726",
               "desc": "Arch Linux 官方及中文社区仓库的软件包更新。",
               "id": "archlinuxcn_updates",
-              "countCheckedAt": "2026-11-14T19:48:14.763074+00:00",
-              "countStale": false,
+              "countCheckedAt": "2026-11-22T18:22:28.919251+00:00",
+              "countStale": true,
               "reviewPending": false,
-              "listConflict": false
-            },
-            {
-              "title": "副业",
-              "url": "https://t.me/sidehustleus",
-              "countStr": "906",
-              "desc": "专注于 MVP 验证。",
-              "id": "sidehustleus",
-              "countCheckedAt": "2026-11-14T20:04:41.873742+00:00",
-              "countStale": false,
-              "reviewPending": true,
               "listConflict": false
             },
             {
               "title": "Rachel 的消息发布站点",
               "url": "https://t.me/rachelnotice",
-              "countStr": "139",
+              "countStr": "135",
               "desc": "Rachel 的个人公告。",
               "id": "rachelnotice",
-              "countCheckedAt": null,
+              "countCheckedAt": "2026-11-22T19:06:48.932293+00:00",
               "countStale": true,
               "reviewPending": true,
               "listConflict": false
@@ -1250,6 +1085,28 @@
               "countStale": true,
               "reviewPending": true,
               "listConflict": false
+            },
+            {
+              "title": "⏱高考倒计时",
+              "url": "https://t.me/gaokaocountdown",
+              "countStr": "937",
+              "desc": "每天更新距离高考的剩余天数。",
+              "id": "gaokaocountdown",
+              "countCheckedAt": "2026-12-06T02:31:56.563312+00:00",
+              "countStale": false,
+              "reviewPending": false,
+              "listConflict": false
+            },
+            {
+              "title": "开源中国",
+              "url": "https://t.me/oschina001",
+              "countStr": "867",
+              "desc": "开源中国的社区动态、开源项目和技术活动。",
+              "id": "oschina001",
+              "countCheckedAt": "2026-11-23T18:08:17.144521+00:00",
+              "countStale": true,
+              "reviewPending": false,
+              "listConflict": false
             }
           ]
         },
@@ -1263,7 +1120,7 @@
               "desc": "Telegram 功能介绍和使用技巧。",
               "id": "telegramtips",
               "countCheckedAt": "2026-11-14T20:18:36.945083+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
@@ -1274,20 +1131,9 @@
               "desc": "意大利语 Telegram 使用技巧。",
               "id": "telegramtipsit",
               "countCheckedAt": "2026-11-14T20:19:18.871147+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
-            },
-            {
-              "title": "信息安全技术频道",
-              "url": "https://t.me/tg_internetsecurity",
-              "countStr": "10,519",
-              "desc": "信息安全技术资料。",
-              "id": "tg_internetsecurity",
-              "countCheckedAt": "2026-11-14T20:21:46.035332+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": false
             },
             {
               "title": "网络安全笔记",
@@ -1296,7 +1142,7 @@
               "desc": "网络安全研究、事件响应与 AI 安全资料分享。",
               "id": "tsecrecord",
               "countCheckedAt": "2026-11-14T20:37:03.793489+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             }
@@ -1306,24 +1152,13 @@
           "fullName": "🧰 软件工具",
           "items": [
             {
-              "title": "Donald Trump Jr",
-              "url": "https://t.me/trumpjr",
-              "countStr": "344,902",
-              "desc": "小唐纳德·特朗普的个人频道。",
-              "id": "trumpjr",
-              "countCheckedAt": "2026-11-14T20:36:42.852447+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": true
-            },
-            {
               "title": "X Plus Channel",
               "url": "https://t.me/xplus_channel",
               "countStr": "260,579",
               "desc": "第三方 Telegram 客户端 X Plus Messenger 的更新。",
               "id": "xplus_channel",
               "countCheckedAt": "2026-11-14T21:01:07.619670+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
@@ -1334,7 +1169,7 @@
               "desc": "Telegram 官方发布的 Android 安装包。",
               "id": "tandroidapk",
               "countCheckedAt": "2026-11-14T20:12:59.167487+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
@@ -1345,7 +1180,7 @@
               "desc": "第三方客户端 Nekogram 的官方 Android 安装包。",
               "id": "nekogramapks",
               "countCheckedAt": "2026-11-14T19:19:15.311699+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -1356,40 +1191,29 @@
               "desc": "椒盐音乐等播放器的版本更新、功能介绍与开发动态。",
               "id": "saltplayerupdate",
               "countCheckedAt": "2026-11-14T19:58:55.216757+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
             {
               "title": "404 KIDS SEE GHOSTS",
               "url": "https://t.me/isaiahsystem",
-              "countStr": "13,574",
+              "countStr": "13,578",
               "desc": "AI 工作流、笔记工具、开源应用与个人效率经验。",
               "id": "isaiahsystem",
-              "countCheckedAt": "2026-11-14T18:52:11.004626+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": false
-            },
-            {
-              "title": "Leeco-雪花社",
-              "url": "https://t.me/xuehuashe",
-              "countStr": "12,033",
-              "desc": "分享实用快捷指令与脚本。",
-              "id": "xuehuashe",
-              "countCheckedAt": "2026-11-14T21:01:49.958752+00:00",
-              "countStale": false,
+              "countCheckedAt": "2026-11-19T11:40:16.121971+00:00",
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
             {
               "title": "AdClose",
               "url": "https://t.me/adclose",
-              "countStr": "12,463",
+              "countStr": "12,500",
               "desc": "Android 广告拦截工具的版本发布、修复与功能更新。",
               "id": "adclose",
-              "countCheckedAt": "2026-11-14T12:39:28.554847+00:00",
-              "countStale": false,
+              "countCheckedAt": "2026-11-22T18:24:03.110475+00:00",
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -1400,7 +1224,7 @@
               "desc": "翻译并分享推特上的内容。",
               "id": "twitter_translate",
               "countCheckedAt": "2026-11-14T20:38:48.577371+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -1411,40 +1235,29 @@
               "desc": "订阅 Fragment 用户名拍卖的新增出价等动态。",
               "id": "fragment_monitor",
               "countCheckedAt": "2026-11-14T18:35:52.930349+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": false
-            },
-            {
-              "title": "简悦 - SimpRead",
-              "url": "https://t.me/simpread",
-              "countStr": "5,635",
-              "desc": "简悦的发布通道。",
-              "id": "simpread",
-              "countCheckedAt": "2026-11-14T20:04:52.338440+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
             {
               "title": "App Store 应用推荐",
               "url": "https://t.me/app_store",
-              "countStr": "5,044",
+              "countStr": "5,057",
               "desc": "苹果应用商店的应用推荐、限免与降价信息。",
               "id": "app_store",
-              "countCheckedAt": "2026-11-14T12:43:28.740854+00:00",
-              "countStale": false,
-              "reviewPending": true,
+              "countCheckedAt": "2026-11-22T18:24:24.034327+00:00",
+              "countStale": true,
+              "reviewPending": false,
               "listConflict": false
             },
             {
               "title": "AppPie",
               "url": "https://t.me/apppie",
-              "countStr": "3,530",
+              "countStr": "3,536",
               "desc": "Apple 产品动态与应用推荐。",
               "id": "apppie",
-              "countCheckedAt": "2026-11-14T12:45:18.824551+00:00",
-              "countStale": false,
+              "countCheckedAt": "2026-11-22T18:24:44.957182+00:00",
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -1455,17 +1268,17 @@
               "desc": "GBox 的应用签名与 IPA 安装工具更新。",
               "id": "gboxtgc",
               "countCheckedAt": "2026-11-14T18:37:16.683607+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
             {
               "title": "無逸齋隨筆",
               "url": "https://t.me/todayread",
-              "countStr": "2,490",
+              "countStr": "2,487",
               "desc": "分享工作、阅读和写作随笔。",
               "id": "todayread",
-              "countCheckedAt": "2026-11-14T20:35:29.593626+00:00",
+              "countCheckedAt": "2026-11-18T01:00:49.617273+00:00",
               "countStale": true,
               "reviewPending": true,
               "listConflict": false
@@ -1477,19 +1290,19 @@
               "desc": "Mtalk 媒说墙外交流群的入口。",
               "id": "mtalk",
               "countCheckedAt": "2026-11-14T19:14:58.581186+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
             {
-              "title": "小众软件",
-              "url": "https://t.me/niche_software",
-              "countStr": "406",
-              "desc": "介绍解决日常问题的软件和效率工具，附平台与使用限制。",
-              "id": "niche_software",
-              "countCheckedAt": "2026-11-14T19:25:57.328686+00:00",
-              "countStale": false,
-              "reviewPending": true,
+              "title": "地心引力",
+              "url": "https://t.me/bigwalnut",
+              "countStr": "3,162",
+              "desc": "这是我公开的inbox。",
+              "id": "bigwalnut",
+              "countCheckedAt": "2026-11-26T18:40:03.031142+00:00",
+              "countStale": true,
+              "reviewPending": false,
               "listConflict": false
             }
           ]
@@ -1504,18 +1317,18 @@
               "desc": "阿里云盘资源分享与交流。",
               "id": "sharealiyun",
               "countCheckedAt": "2026-11-14T20:00:50.838861+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
             {
               "title": "Alist资源频道",
               "url": "https://t.me/alistshare",
-              "countStr": "22,377",
+              "countStr": "22,367",
               "desc": "收集使用 AList 等工具搭建的网盘资源站点。",
               "id": "alistshare",
-              "countCheckedAt": "2026-11-14T12:41:38.656731+00:00",
-              "countStale": false,
+              "countCheckedAt": "2026-11-22T18:24:55.418168+00:00",
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -1526,7 +1339,7 @@
               "desc": "分享适用于 QuanX、Loon、Surge 和 Scriptable 等工具的脚本。",
               "id": "cool_scripts",
               "countCheckedAt": "2026-11-14T18:15:52.338949+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
@@ -1537,7 +1350,7 @@
               "desc": "Chavy 的脚本发布频道。",
               "id": "chavyscripts",
               "countCheckedAt": "2026-11-14T18:10:14.697825+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -1548,7 +1361,7 @@
               "desc": "纯纯写作的版本发布与更新日志。",
               "id": "purewriter",
               "countCheckedAt": "2026-11-14T19:45:58.302247+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
@@ -1559,8 +1372,19 @@
               "desc": "RuaYiii 的个人频道，分享日常兴趣和见闻。",
               "id": "justaboringchannel",
               "countCheckedAt": "2026-11-14T18:54:58.502453+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
+              "listConflict": false
+            },
+            {
+              "title": "Postgrad Offer （Description 有填資料連結）",
+              "url": "https://t.me/postgraduate_offer",
+              "countStr": "7,286",
+              "desc": "汇集香港院校研究生及教师培训项目的申请、面试和录取进度。",
+              "id": "postgraduate_offer",
+              "countCheckedAt": "2026-12-09T21:21:29.951709+00:00",
+              "countStale": false,
+              "reviewPending": false,
               "listConflict": false
             }
           ]
@@ -1575,29 +1399,7 @@
               "desc": "每周六更新凡人修仙传4K。",
               "id": "fanren4k",
               "countCheckedAt": "2026-11-14T12:51:32.918111+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": false
-            },
-            {
-              "title": "Shavkat Mirziyoyev_press-service",
-              "url": "https://t.me/shmirziyoyev",
-              "countStr": "255,551",
-              "desc": "乌兹别克斯坦总统米尔济约耶夫新闻办公室的消息。",
-              "id": "shmirziyoyev",
-              "countCheckedAt": "2026-11-14T20:03:39.022872+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": true
-            },
-            {
-              "title": "TVBox",
-              "url": "https://t.me/tvbox888",
-              "countStr": "29,034",
-              "desc": "汇总 TVBox、猫影视 TV 的配置与接口信息。",
-              "id": "tvbox888",
-              "countCheckedAt": "2026-11-14T20:37:35.197345+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -1608,7 +1410,7 @@
               "desc": "电影爱好者讨论群入口，供影迷交流电影。",
               "id": "movieanywhere",
               "countCheckedAt": "2026-11-14T19:14:27.184851+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -1619,52 +1421,19 @@
               "desc": "《国家地理》杂志中文版的内容更新。",
               "id": "natgeomedia",
               "countCheckedAt": "2026-11-14T19:18:54.320033+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": false
-            },
-            {
-              "title": "新蛤社",
-              "url": "https://t.me/xinhanewsagency",
-              "countStr": "7,922",
-              "desc": "以江泽民相关网络文化为主题的内容。",
-              "id": "xinhanewsagency",
-              "countCheckedAt": "2026-11-14T21:00:25.207427+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
             {
               "title": "人人影视字幕文件",
               "url": "https://t.me/yyets_subtitles",
-              "countStr": "7,292",
+              "countStr": "7,298",
               "desc": "分享人人影视字幕文件。",
               "id": "yyets_subtitles",
-              "countCheckedAt": "2026-11-14T21:05:40.899693+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": false
-            },
-            {
-              "title": "啰哩啰嗦分享频道",
-              "url": "https://t.me/notonlyshare",
-              "countStr": "4,442",
-              "desc": "分享互联网科技、人文、美食与电影。",
-              "id": "notonlyshare",
-              "countCheckedAt": "2026-11-14T19:28:55.769260+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": false
-            },
-            {
-              "title": "ZUOLUOTV",
-              "url": "https://t.me/zuoluotvofficial",
-              "countStr": "2,898",
-              "desc": "ZUOLUOTV 的官方频道与视频更新。",
-              "id": "zuoluotvofficial",
-              "countCheckedAt": "2026-11-14T21:12:02.847874+00:00",
-              "countStale": false,
-              "reviewPending": true,
+              "countCheckedAt": "2026-11-20T10:35:16.760421+00:00",
+              "countStale": true,
+              "reviewPending": false,
               "listConflict": false
             },
             {
@@ -1685,8 +1454,19 @@
               "desc": "随意发发，随便看看，不定时更。",
               "id": "litterpanda",
               "countCheckedAt": "2026-11-14T19:05:18.863479+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
+              "listConflict": false
+            },
+            {
+              "title": "热门短剧影视分享",
+              "url": "https://t.me/zh_video",
+              "countStr": "5,433",
+              "desc": "分享短剧片名和网盘资源。",
+              "id": "zh_video",
+              "countCheckedAt": "2026-11-28T18:52:23.388323+00:00",
+              "countStale": true,
+              "reviewPending": false,
               "listConflict": false
             }
           ]
@@ -1701,18 +1481,7 @@
               "desc": "关于经济学、哲学与精神分析的播客。",
               "id": "vitamineepodcast",
               "countCheckedAt": "2026-11-14T20:45:38.964581+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": false
-            },
-            {
-              "title": "小破不入渠",
-              "url": "https://t.me/forwardlikehell",
-              "countStr": "6,749",
-              "desc": "个人随笔与原创作品。",
-              "id": "forwardlikehell",
-              "countCheckedAt": "2026-11-14T18:35:42.468687+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -1723,7 +1492,7 @@
               "desc": "Billchan 分享的个人歌单等内容。",
               "id": "billchenla",
               "countCheckedAt": "2026-11-14T18:05:21.227196+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -1734,18 +1503,18 @@
               "desc": "一起来听古典音乐吧～～。",
               "id": "exploreclassical",
               "countCheckedAt": "2026-11-14T18:29:33.554551+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
             {
               "title": "浅影随想",
               "url": "https://t.me/lightfantasy",
-              "countStr": "1,443",
+              "countStr": "1,444",
               "desc": "一位计算机专业研究生的日常随想。",
               "id": "lightfantasy",
-              "countCheckedAt": "2026-11-14T19:01:48.484089+00:00",
-              "countStale": false,
+              "countCheckedAt": "2026-11-20T19:12:39.134336+00:00",
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -1756,7 +1525,7 @@
               "desc": "古典音乐欣赏、演奏分享与乐理随笔。",
               "id": "paulsnote",
               "countCheckedAt": "2026-11-14T19:34:43.664627+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             }
@@ -1772,7 +1541,7 @@
               "desc": "分享怀旧动画作品。",
               "id": "yeqingjie_gjg666",
               "countCheckedAt": "2026-11-14T21:03:14.364108+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -1783,7 +1552,7 @@
               "desc": "收集动漫作品的高画质蓝光转制版本。",
               "id": "yxhmd",
               "countCheckedAt": "2026-11-14T21:05:19.928928+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -1794,7 +1563,7 @@
               "desc": "分享来自 Pixiv 的插画和壁纸。",
               "id": "pixivshare",
               "countCheckedAt": "2026-11-14T19:40:41.890254+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -1805,18 +1574,18 @@
               "desc": "作者分享漫画阅读工具、电子书资源与 AI 工具的使用心得。",
               "id": "jumpto22222",
               "countCheckedAt": "2026-11-14T18:54:48.037703+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
             {
               "title": "ACG Stickers",
               "url": "https://t.me/acgstickers",
-              "countStr": "8,286",
+              "countStr": "8,299",
               "desc": "分享动漫贴纸与 GIF 动图。",
               "id": "acgstickers",
-              "countCheckedAt": "2026-11-14T12:38:48.521508+00:00",
-              "countStale": false,
+              "countCheckedAt": "2026-11-22T18:25:37.326396+00:00",
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
@@ -1827,7 +1596,7 @@
               "desc": "作者的素描写生、水彩、插画和彩铅作品。",
               "id": "drawing1024",
               "countCheckedAt": "2026-11-14T18:24:16.977063+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -1854,7 +1623,7 @@
               "desc": "分享开放申请的 TestFlight 应用测试链接。",
               "id": "testflightx",
               "countCheckedAt": "2026-11-14T20:21:03.565377+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -1865,7 +1634,7 @@
               "desc": "游戏折扣与优惠资讯。",
               "id": "steamny",
               "countCheckedAt": "2026-11-14T20:08:45.117017+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -1876,18 +1645,18 @@
               "desc": "聚焦 PC / 主机游戏。",
               "id": "blindgamer",
               "countCheckedAt": "2026-11-14T18:06:34.841449+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
             {
               "title": "PlayStation 游戏资讯",
               "url": "https://t.me/playstationnewssss",
-              "countStr": "3,218",
+              "countStr": "3,243",
               "desc": "PlayStation 游戏发售、版本更新与会员资讯转载。",
               "id": "playstationnewssss",
-              "countCheckedAt": "2026-11-14T19:41:23.798215+00:00",
-              "countStale": false,
+              "countCheckedAt": "2026-11-19T10:00:16.169224+00:00",
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -1898,7 +1667,7 @@
               "desc": "Epic Games 正版游戏赠送活动与领取时间提醒。",
               "id": "weeklyfreeepicgames",
               "countCheckedAt": "2026-11-14T20:49:10.503221+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -1909,7 +1678,7 @@
               "desc": "CS 电竞赛事、战队变动与赛程资讯，含外语转载。",
               "id": "hanacs2",
               "countCheckedAt": "2026-11-14T18:44:49.078389+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             }
@@ -1925,18 +1694,7 @@
               "desc": "Quantumult 和 Quantumult X 的发布消息。",
               "id": "quanxnews",
               "countCheckedAt": "2026-11-14T19:49:49.372903+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": true
-            },
-            {
-              "title": "Lee Hsien Loong",
-              "url": "https://t.me/leehsienloong",
-              "countStr": "16,744",
-              "desc": "李显龙的官方 Telegram 频道。",
-              "id": "leehsienloong",
-              "countCheckedAt": "2026-11-14T19:00:24.740666+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
@@ -1947,7 +1705,7 @@
               "desc": "永久免费分享节点，维护频道订阅。",
               "id": "baipiaozy",
               "countCheckedAt": "2026-11-14T18:01:51.003635+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             }
@@ -1963,8 +1721,19 @@
               "desc": "BlockBeats 的区块链研究与行业资讯。",
               "id": "theblockbeats",
               "countCheckedAt": "2026-11-14T20:27:44.310046+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
+              "listConflict": false
+            },
+            {
+              "title": "提阿非羅TIABTC",
+              "url": "https://t.me/tiaalert",
+              "countStr": "19,759",
+              "desc": "YouTube日更。",
+              "id": "tiaalert",
+              "countCheckedAt": "2026-11-25T18:03:56.352695+00:00",
+              "countStale": true,
+              "reviewPending": false,
               "listConflict": false
             }
           ]
@@ -1973,35 +1742,13 @@
           "fullName": "📚 学习阅读",
           "items": [
             {
-              "title": "小声读书",
-              "url": "https://t.me/weekly_books",
-              "countStr": "38,224",
-              "desc": "分享阅读与思考，关注 AI 时代的个人成长。",
-              "id": "weekly_books",
-              "countCheckedAt": "2026-11-14T20:48:49.282835+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": false
-            },
-            {
               "title": "宇宙自然博物馆",
               "url": "https://t.me/manhuadao04",
               "countStr": "32,583",
               "desc": "天文、地理与自然影像分享，更新节奏较慢。",
               "id": "manhuadao04",
               "countCheckedAt": "2026-11-14T19:08:16.995271+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": false
-            },
-            {
-              "title": "校长读报",
-              "url": "https://t.me/xiaozhangdubao",
-              "countStr": "9,495",
-              "desc": "读书和读报分享。",
-              "id": "xiaozhangdubao",
-              "countCheckedAt": "2026-11-14T21:00:04.264556+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2012,52 +1759,30 @@
               "desc": "zread 读书会与阅读机器人入口，旧书讯推送已结束。",
               "id": "zreadpush",
               "countCheckedAt": "2026-11-14T21:10:38.379846+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
             {
               "title": "一天世界 博客",
               "url": "https://t.me/yitianshijie",
-              "countStr": "6,082",
+              "countStr": "6,073",
               "desc": "新文章上线提醒及其它。",
               "id": "yitianshijie",
-              "countCheckedAt": "2026-11-14T21:03:56.232769+00:00",
-              "countStale": false,
-              "reviewPending": true,
+              "countCheckedAt": "2026-11-19T20:00:29.205427+00:00",
+              "countStale": true,
+              "reviewPending": false,
               "listConflict": false
             },
             {
               "title": "APOD 每日天文图片（中文转载）",
               "url": "https://t.me/apod_hans",
-              "countStr": "5,086",
+              "countStr": "5,087",
               "desc": "NASA APOD 天文图片与中文科普转载，非 NASA 官方频道。",
               "id": "apod_hans",
-              "countCheckedAt": "2026-11-14T18:04:28.669067+00:00",
-              "countStale": false,
+              "countCheckedAt": "2026-11-22T18:25:58.257312+00:00",
+              "countStale": true,
               "reviewPending": false,
-              "listConflict": false
-            },
-            {
-              "title": "椒盐豆豉剪报",
-              "url": "https://t.me/mtfront",
-              "countStr": "4,940",
-              "desc": "个人博客、旅行、阅读与科技剪报，偶有理财话题。",
-              "id": "mtfront",
-              "countCheckedAt": "2026-11-14T19:15:19.554033+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": false
-            },
-            {
-              "title": "豆瓣知乎简书微信公众号",
-              "url": "https://t.me/dbzhjs",
-              "countStr": "2,274",
-              "desc": "阅读，爱上书。",
-              "id": "dbzhjs",
-              "countCheckedAt": "2026-11-14T18:18:19.234963+00:00",
-              "countStale": false,
-              "reviewPending": true,
               "listConflict": false
             },
             {
@@ -2067,7 +1792,7 @@
               "desc": "MiaoTony 的个人频道与博客更新。",
               "id": "miaotonychannel",
               "countCheckedAt": "2026-11-14T19:12:32.067232+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2078,7 +1803,7 @@
               "desc": "心留一方天地。",
               "id": "world2us",
               "countCheckedAt": "2026-11-14T20:53:02.179978+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2089,7 +1814,7 @@
               "desc": "Never 的个人博客与社交动态。",
               "id": "butnothinghappened",
               "countCheckedAt": "2026-11-15T19:04:13.718520+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2100,18 +1825,7 @@
               "desc": "Hexo 博客交流群入口，群邀请链接在频道的入群说明中更新。",
               "id": "hexozh",
               "countCheckedAt": "2026-11-14T18:46:45.025352+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": false
-            },
-            {
-              "title": "冷眼向洋",
-              "url": "https://t.me/lengyanxiangyang",
-              "countStr": "604",
-              "desc": "「冷眼向洋」的博客更新。",
-              "id": "lengyanxiangyang",
-              "countCheckedAt": "2026-11-14T19:00:56.135130+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2122,18 +1836,7 @@
               "desc": "读书，生活，互联网。",
               "id": "hearrain",
               "countCheckedAt": "2026-11-14T18:46:13.454899+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": false
-            },
-            {
-              "title": "pikapush",
-              "url": "https://t.me/pikapush",
-              "countStr": "399",
-              "desc": "分享艺术、设计、技术与社会议题。",
-              "id": "pikapush",
-              "countCheckedAt": "2026-11-14T19:39:18.064867+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2144,8 +1847,30 @@
               "desc": "中文维基人编撰的刊物，关注维基百科政策和社区议题。",
               "id": "the_wikipedian",
               "countCheckedAt": "2026-11-14T20:27:33.848014+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
+              "listConflict": false
+            },
+            {
+              "title": "wikipedia-zh patrol",
+              "url": "https://t.me/wikipedia_zh_patrol",
+              "countStr": "779",
+              "desc": "发布中文维基百科社群巡查的词条链接。",
+              "id": "wikipedia_zh_patrol",
+              "countCheckedAt": "2026-12-04T02:21:59.166850+00:00",
+              "countStale": true,
+              "reviewPending": false,
+              "listConflict": false
+            },
+            {
+              "title": "知乎大巴扎",
+              "url": "https://t.me/zhihu_bazaar",
+              "countStr": "21,849",
+              "desc": "搬运和备份一些知乎上的内容。",
+              "id": "zhihu_bazaar",
+              "countCheckedAt": "2026-11-21T21:57:04.458571+00:00",
+              "countStale": true,
+              "reviewPending": false,
               "listConflict": false
             }
           ]
@@ -2160,29 +1885,18 @@
               "desc": "汇集各地设计师为 Telegram 提交的功能和界面构想。",
               "id": "designers",
               "countCheckedAt": "2026-11-14T18:18:40.181479+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": true
-            },
-            {
-              "title": "Creative Motion",
-              "url": "https://t.me/creativemotion",
-              "countStr": "21,147",
-              "desc": "俄语动态图形设计频道，分享动画案例。",
-              "id": "creativemotion",
-              "countCheckedAt": "2026-11-14T18:16:13.506759+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
             {
               "title": "R探长",
               "url": "https://t.me/agentone_r",
-              "countStr": "11,220",
+              "countStr": "11,242",
               "desc": "面向多云服务器管理的 Web SSH 终端。",
               "id": "agentone_r",
-              "countCheckedAt": "2026-11-14T12:40:18.593347+00:00",
-              "countStale": false,
+              "countCheckedAt": "2026-11-22T18:26:08.716661+00:00",
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2193,7 +1907,7 @@
               "desc": "这里是秋水逸冰的个人频道。",
               "id": "qiushuiyibing",
               "countCheckedAt": "2026-11-14T19:48:46.221148+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2204,7 +1918,7 @@
               "desc": "南国微雪的个人随笔。",
               "id": "tinysnow4yi",
               "countCheckedAt": "2026-11-14T20:34:04.779605+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2215,7 +1929,7 @@
               "desc": "记录 Suzy 和 Sansa 两只猫的日常。",
               "id": "sweet_kartoshka",
               "countCheckedAt": "2026-11-14T20:12:16.771460+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             }
@@ -2225,24 +1939,13 @@
           "fullName": "📡 社媒搬运",
           "items": [
             {
-              "title": "即刻精选",
-              "url": "https://t.me/jike_collection",
-              "countStr": "35,920",
-              "desc": "转载即刻社区的内容选读。",
-              "id": "jike_collection",
-              "countCheckedAt": "2026-11-14T18:53:34.762478+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": false
-            },
-            {
               "title": "Time经济观察",
               "url": "https://t.me/timehorizonx",
               "countStr": "21,104",
               "desc": "宏观经济/公共政策/金融市场。",
               "id": "timehorizonx",
               "countCheckedAt": "2026-11-15T19:00:30.338740+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2253,18 +1956,18 @@
               "desc": "Laosb 的个人想法及社交平台动态。",
               "id": "laoself",
               "countCheckedAt": "2026-11-14T19:00:03.812155+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
             {
               "title": "微博热搜",
               "url": "https://t.me/weiboresou",
-              "countStr": "1,574",
+              "countStr": "1,570",
               "desc": "通过第三方 RSS 订阅微博热搜。",
               "id": "weiboresou",
-              "countCheckedAt": "2026-11-14T20:50:13.942780+00:00",
-              "countStale": false,
+              "countCheckedAt": "2026-11-19T13:00:15.849275+00:00",
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             }
@@ -2276,10 +1979,10 @@
             {
               "title": "鸭鸭｜远程工作与招聘",
               "url": "https://t.me/reejob",
-              "countStr": "2",
+              "countStr": "8",
               "desc": "远程工作与招聘，交流求职和面试。",
               "id": "reejob",
-              "countCheckedAt": null,
+              "countCheckedAt": "2026-11-22T19:09:15.545097+00:00",
               "countStale": true,
               "reviewPending": true,
               "listConflict": false
@@ -2291,7 +1994,7 @@
               "desc": "悟空的博客更新与资源索引。",
               "id": "daily5kong",
               "countCheckedAt": "2026-11-16T18:03:32.468148+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2302,7 +2005,7 @@
               "desc": "rvalue 的个人频道与日常记录。",
               "id": "rvalue_daily",
               "countCheckedAt": "2026-11-14T19:58:34.267616+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2313,7 +2016,7 @@
               "desc": "Lin 的文字随笔、网络见闻与生活记录。",
               "id": "linsbooka",
               "countCheckedAt": "2026-11-14T19:03:33.250215+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2324,29 +2027,18 @@
               "desc": "摄影作品与个人观察。",
               "id": "cnphotog_collect",
               "countCheckedAt": "2026-11-14T18:14:49.249938+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": false
-            },
-            {
-              "title": "免費資源網路社群 Free Group",
-              "url": "https://t.me/free_group",
-              "countStr": "5,330",
-              "desc": "免费网络资源和应用限免消息。",
-              "id": "free_group",
-              "countCheckedAt": "2026-11-15T18:00:35.368216+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
             {
               "title": "Soha 的日常",
               "url": "https://t.me/sohadays",
-              "countStr": "4,830",
+              "countStr": "4,832",
               "desc": "Sohajin 的日常分享。",
               "id": "sohadays",
-              "countCheckedAt": "2026-11-14T20:06:16.235529+00:00",
-              "countStale": false,
+              "countCheckedAt": "2026-11-18T10:00:15.681913+00:00",
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2357,18 +2049,18 @@
               "desc": "mokeyjay 关于 IT 和日常生活的见闻。",
               "id": "mokeyjay_channel",
               "countCheckedAt": "2026-11-14T19:14:06.269049+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
             {
               "title": "可爱小狗",
               "url": "https://t.me/keaixiaogou",
-              "countStr": "2,511",
+              "countStr": "2,514",
               "desc": "猫狗及其他动物的趣味图片与日常分享。",
               "id": "keaixiaogou",
-              "countCheckedAt": "2026-11-14T18:56:01.297787+00:00",
-              "countStale": false,
+              "countCheckedAt": "2026-11-19T10:00:58.753230+00:00",
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2379,7 +2071,7 @@
               "desc": "汇集中国地震台网和美国地质调查局的地震测定消息。",
               "id": "dizhen",
               "countCheckedAt": "2026-11-16T18:07:54.437055+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": false,
               "listConflict": false
             },
@@ -2390,7 +2082,7 @@
               "desc": "以自家猫咪为主的日常记录与萌宠影像。",
               "id": "mastemeow",
               "countCheckedAt": "2026-11-14T19:08:27.460211+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2401,7 +2093,7 @@
               "desc": "柯基犬的日常讨论群入口，入群说明附有邀请链接。",
               "id": "untitledgroup",
               "countCheckedAt": "2026-11-14T20:40:43.736226+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2412,7 +2104,7 @@
               "desc": "记录馒头和雪糕两只猫的日常。",
               "id": "xiao_man_tou",
               "countCheckedAt": "2026-11-14T20:58:40.192662+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             }
@@ -2428,7 +2120,7 @@
               "desc": "广西聊天交友群的加入入口。",
               "id": "nanningtg",
               "countCheckedAt": "2026-11-14T19:18:32.741415+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2439,8 +2131,19 @@
               "desc": "广州天气预报、雷雨提醒与气象预警转载。",
               "id": "cantonweather",
               "countCheckedAt": "2026-11-15T18:32:04.888785+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
+              "listConflict": false
+            },
+            {
+              "title": "川陀大学图书馆档案室",
+              "url": "https://t.me/trantor_archive",
+              "countStr": "941",
+              "desc": "川陀大学图书馆的归档编号和资料索引。",
+              "id": "trantor_archive",
+              "countCheckedAt": "2026-11-23T19:17:54.593707+00:00",
+              "countStale": true,
+              "reviewPending": false,
               "listConflict": false
             }
           ]
@@ -2455,7 +2158,7 @@
               "desc": "分享树洞群友的匿名提问与投稿。",
               "id": "shortcutscn",
               "countCheckedAt": "2026-11-14T20:03:59.988177+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2466,7 +2169,7 @@
               "desc": "Telegram 热门贴纸。",
               "id": "trendingstickers",
               "countCheckedAt": "2026-11-14T20:36:32.383213+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2477,7 +2180,7 @@
               "desc": "搞笑内容与读者投稿。",
               "id": "ruheyushadiaoxiangchu",
               "countCheckedAt": "2026-11-14T19:57:41.928284+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2488,7 +2191,7 @@
               "desc": "收集读者投稿的猫咪图片。",
               "id": "miaowu",
               "countCheckedAt": "2026-11-14T19:12:42.534976+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2499,7 +2202,7 @@
               "desc": "分享一点有趣的事情，有用的东西。",
               "id": "peekfun",
               "countCheckedAt": "2026-11-14T19:36:49.998933+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2510,7 +2213,7 @@
               "desc": "爱猫人士云吸猫特供。",
               "id": "lumaoshe",
               "countCheckedAt": "2026-11-15T18:30:29.938132+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2521,7 +2224,7 @@
               "desc": "音乐游戏圈的趣事与梗图。",
               "id": "yingyoushadiao",
               "countCheckedAt": "2026-11-14T21:03:45.765154+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2532,7 +2235,7 @@
               "desc": "polyhedron 的个人内容备份。",
               "id": "polyhedron",
               "countCheckedAt": "2026-11-14T19:42:48.800300+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2543,7 +2246,7 @@
               "desc": "Rachel 的个人随笔和社交动态。",
               "id": "rachelblahblah",
               "countCheckedAt": "2026-11-15T18:02:10.557345+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2554,18 +2257,7 @@
               "desc": "「坐和放宽」的生活随笔，常聊汽车和数码产品。",
               "id": "sitandrelaxw",
               "countCheckedAt": "2026-11-14T20:05:23.739545+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": false
-            },
-            {
-              "title": "Lymbo@碎碎念",
-              "url": "https://t.me/lymbo_chatting",
-              "countStr": "548",
-              "desc": "沉默亦是一种态度。",
-              "id": "lymbo_chatting",
-              "countCheckedAt": "2026-11-14T19:07:03.676974+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             }
@@ -2575,24 +2267,13 @@
           "fullName": "🌐 综合其他",
           "items": [
             {
-              "title": "Pavel Durov",
-              "url": "https://t.me/durov",
-              "countStr": "9,996,920",
-              "desc": "Telegram 创始人帕维尔·杜罗夫的个人频道。",
-              "id": "durov",
-              "countCheckedAt": "2026-11-14T18:24:38.027869+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": true
-            },
-            {
               "title": "Telegram News",
               "url": "https://t.me/telegram",
               "countStr": "9,119,691",
               "desc": "Telegram 官方新闻与功能更新。",
               "id": "telegram",
               "countCheckedAt": "2026-11-14T20:16:09.369143+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
@@ -2603,7 +2284,7 @@
               "desc": "西班牙语 Telegram 使用技巧。",
               "id": "telegramtipses",
               "countCheckedAt": "2026-11-14T20:18:57.945802+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
@@ -2614,7 +2295,7 @@
               "desc": "Plus Messenger 的官方消息与版本更新。",
               "id": "plusmsgr",
               "countCheckedAt": "2026-11-14T19:42:06.127197+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
@@ -2625,18 +2306,7 @@
               "desc": "印度尼西亚语 Telegram 使用技巧。",
               "id": "telegramtipsid",
               "countCheckedAt": "2026-11-14T20:19:08.407368+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": true
-            },
-            {
-              "title": "Abiy Ahmed Ali",
-              "url": "https://t.me/abiyahmedaliofficial",
-              "countStr": "188,204",
-              "desc": "阿比·艾哈迈德·阿里的个人频道。",
-              "id": "abiyahmedaliofficial",
-              "countCheckedAt": "2026-11-14T12:38:28.505431+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
@@ -2647,7 +2317,7 @@
               "desc": "Telegram 官方新闻的西班牙语版。",
               "id": "telegrames",
               "countCheckedAt": "2026-11-14T20:17:12.523362+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
@@ -2658,7 +2328,7 @@
               "desc": "Telegram Bot API 的官方更新通知。",
               "id": "botnews",
               "countCheckedAt": "2026-11-14T18:07:37.714306+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
@@ -2669,7 +2339,7 @@
               "desc": "Telegram 面向巴西用户的葡萄牙语官方资讯。",
               "id": "telegrambr",
               "countCheckedAt": "2026-11-14T20:16:30.335668+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
@@ -2680,7 +2350,7 @@
               "desc": "DiscussBot 评论按钮的演示频道，附机器人启动入口。",
               "id": "discussthis",
               "countCheckedAt": "2026-11-14T18:21:28.540859+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
@@ -2691,7 +2361,7 @@
               "desc": "Surfboard 的更新消息。",
               "id": "surfboardnews",
               "countCheckedAt": "2026-11-14T20:11:34.345225+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2702,7 +2372,7 @@
               "desc": "开发者的群管理机器人入口，可查看清理系统消息等工具的说明。",
               "id": "groupownerbots",
               "countCheckedAt": "2026-11-14T18:43:35.680312+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
@@ -2713,18 +2383,7 @@
               "desc": "转发互联网上有趣的内容。",
               "id": "titan_pain",
               "countCheckedAt": "2026-11-14T20:34:25.980149+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": false
-            },
-            {
-              "title": "扫地僧º笔记",
-              "url": "https://t.me/lover_links",
-              "countStr": "19,710",
-              "desc": "一种简洁观点。",
-              "id": "lover_links",
-              "countCheckedAt": "2026-11-14T19:06:00.847763+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2735,7 +2394,7 @@
               "desc": "Ingress 游戏的官方 Telegram 频道。",
               "id": "nianticofficial",
               "countCheckedAt": "2026-11-14T19:23:49.185134+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
@@ -2746,7 +2405,7 @@
               "desc": "Android 软件分享。",
               "id": "ksc666",
               "countCheckedAt": "2026-11-14T18:59:00.413038+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2757,7 +2416,7 @@
               "desc": "Telegram 官方新闻的意大利语版。",
               "id": "telegramit",
               "countCheckedAt": "2026-11-14T20:17:54.744186+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
@@ -2768,7 +2427,7 @@
               "desc": "Nano 的个人频道。",
               "id": "illusory_world",
               "countCheckedAt": "2026-11-14T18:49:01.124765+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2779,7 +2438,7 @@
               "desc": "分享网络见闻、无人机等话题。",
               "id": "bunte_welt",
               "countCheckedAt": "2026-11-14T18:08:40.511013+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2790,18 +2449,7 @@
               "desc": "Office Tool Plus 的官方频道。",
               "id": "otp_channel",
               "countCheckedAt": "2026-11-14T19:31:13.243820+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": false
-            },
-            {
-              "title": "NFW",
-              "url": "https://t.me/newsfw",
-              "countStr": "6,818",
-              "desc": "For Work 系列的新闻与投稿频道。",
-              "id": "newsfw",
-              "countCheckedAt": "2026-11-14T19:21:21.283819+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2812,7 +2460,7 @@
               "desc": "分享自制 Telegram 主题。",
               "id": "vanillatg",
               "countCheckedAt": "2026-11-14T20:44:14.589931+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
@@ -2823,20 +2471,9 @@
               "desc": "Sukka 的个人笔记。",
               "id": "sukkachannel",
               "countCheckedAt": "2026-11-14T20:11:13.143911+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
-            },
-            {
-              "title": "蛋挞报",
-              "url": "https://t.me/pincongessence",
-              "countStr": "5,483",
-              "desc": "分享阅读体验。",
-              "id": "pincongessence",
-              "countCheckedAt": "2026-11-14T19:39:39.010357+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": false
             },
             {
               "title": "中外美文語錄",
@@ -2845,7 +2482,7 @@
               "desc": "摘錄名人，名著，電影等語錄。",
               "id": "nicequotes123",
               "countCheckedAt": "2026-11-14T19:25:25.286957+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2856,31 +2493,9 @@
               "desc": "Unigram 的镜像与问题反馈入口。",
               "id": "unigramappx",
               "countCheckedAt": "2026-11-14T20:40:22.782801+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
-            },
-            {
-              "title": "中文維基新聞廣播頻道",
-              "url": "https://t.me/wikinews_zh_broadcast",
-              "countStr": "4,886",
-              "desc": "維基新聞，自由的新聞源。",
-              "id": "wikinews_zh_broadcast",
-              "countCheckedAt": "2026-11-14T20:51:48.119593+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": false
-            },
-            {
-              "title": "報導者 The Reporter",
-              "url": "https://t.me/tw_reporter_org",
-              "countStr": "5,096",
-              "desc": "台湾非营利媒体《报道者》的公共议题调查报道。",
-              "id": "tw_reporter_org",
-              "countCheckedAt": "2026-11-14T20:37:45.666497+00:00",
-              "countStale": false,
-              "reviewPending": true,
-              "listConflict": false
             },
             {
               "title": "电书摊",
@@ -2889,7 +2504,7 @@
               "desc": "愿客观主义照亮你的世界。",
               "id": "telebookstall",
               "countCheckedAt": "2026-11-14T20:15:48.408128+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2900,7 +2515,7 @@
               "desc": "动漫、虚拟主播与 Dollfie Dream 娃娃相关内容。",
               "id": "timmychannel",
               "countCheckedAt": "2026-11-14T20:32:19.156476+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
@@ -2911,7 +2526,7 @@
               "desc": "峰哥分享技术交流群的入群指引。",
               "id": "fengsharegroup",
               "countCheckedAt": "2026-11-14T18:32:01.166287+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2922,7 +2537,7 @@
               "desc": "Ingress 游戏的中文交流频道。",
               "id": "ingresschinese",
               "countCheckedAt": "2026-11-14T18:50:57.440884+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2933,7 +2548,7 @@
               "desc": "螺莉莉的个人公告。",
               "id": "im_roriri",
               "countCheckedAt": "2026-11-14T18:49:11.587271+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2944,7 +2559,7 @@
               "desc": "iBytebox 的内容分享频道。",
               "id": "meetashare",
               "countCheckedAt": "2026-11-14T19:10:13.071589+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2955,7 +2570,7 @@
               "desc": "收集读者投稿的狗狗图片。",
               "id": "wushuwang",
               "countCheckedAt": "2026-11-14T20:55:30.181582+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2966,7 +2581,7 @@
               "desc": "自欺欺人，情感用事。",
               "id": "bpsheel",
               "countCheckedAt": "2026-11-14T18:07:58.650929+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2977,7 +2592,7 @@
               "desc": "分享音乐、音响及相关随笔。",
               "id": "listentotheworld",
               "countCheckedAt": "2026-11-14T19:04:57.635880+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2988,7 +2603,7 @@
               "desc": "你的清晨灵感库。",
               "id": "uselessideas",
               "countCheckedAt": "2026-11-14T20:42:07.953255+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -2999,7 +2614,7 @@
               "desc": "BDD@Tech 技术讨论群的入口。",
               "id": "bigdongdongchannel",
               "countCheckedAt": "2026-11-14T18:05:00.190107+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -3010,7 +2625,7 @@
               "desc": "Google Play 应用分享与讨论。",
               "id": "googleplaypublic",
               "countCheckedAt": "2026-11-14T18:41:07.598240+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -3021,7 +2636,7 @@
               "desc": "Justf 发布的个人原创消息。",
               "id": "justfnew",
               "countCheckedAt": "2026-11-14T18:55:08.969201+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -3032,7 +2647,7 @@
               "desc": "大喵喵和小喵喵转发的内容选集。",
               "id": "meowminimeow",
               "countCheckedAt": "2026-11-14T19:11:50.117000+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -3043,7 +2658,7 @@
               "desc": "「坐和放宽」社群里的汽车话题、科技见闻与日常闲聊。",
               "id": "sitandrelaxlabs",
               "countCheckedAt": "2026-11-14T20:05:13.268217+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -3054,7 +2669,7 @@
               "desc": "Typecho 博客程序的开发动态。",
               "id": "typechodev",
               "countCheckedAt": "2026-11-14T20:39:09.522914+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
@@ -3065,7 +2680,7 @@
               "desc": "汇集各类投票和问卷，接受读者投稿。",
               "id": "polls_channel",
               "countCheckedAt": "2026-11-14T19:42:27.530837+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -3076,7 +2691,7 @@
               "desc": "探讨隐喻、语言、情绪与屏幕媒介对人的影响。",
               "id": "peopleofscreen",
               "countCheckedAt": "2026-11-14T19:37:11.083139+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -3087,7 +2702,7 @@
               "desc": "分享英语语录。",
               "id": "thespeechless",
               "countCheckedAt": "2026-11-14T20:29:09.178708+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
@@ -3098,7 +2713,7 @@
               "desc": "HEMC 分享的科技资讯、汽车见闻与校园动态。",
               "id": "sitandrelaxlab",
               "countCheckedAt": "2026-11-14T20:05:02.808731+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": true
             },
@@ -3109,7 +2724,7 @@
               "desc": "摇滚与重金属乐队、乐手的音乐随笔。",
               "id": "pankt",
               "countCheckedAt": "2026-11-14T19:33:40.557406+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -3120,7 +2735,7 @@
               "desc": "记录 Niantic 游戏中的故障和运营问题。",
               "id": "shitofniantic",
               "countCheckedAt": "2026-11-14T20:03:18.040896+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -3131,7 +2746,7 @@
               "desc": "汇集读者投稿的 Telegram 故障与异常表现。",
               "id": "tgpill",
               "countCheckedAt": "2026-11-14T20:25:59.125324+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -3142,7 +2757,7 @@
               "desc": "Spotify Addict 爱好者讨论群的邀请入口。",
               "id": "spotifynews",
               "countCheckedAt": "2026-11-14T20:07:41.320615+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -3153,7 +2768,7 @@
               "desc": "Wolley 社区助手入口，机器人主页有账号绑定与评论通知的说明。",
               "id": "wolleynews",
               "countCheckedAt": "2026-11-14T20:52:19.747683+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -3164,7 +2779,7 @@
               "desc": "PVSZ for QuanX 图标项目的社区讨论入口。",
               "id": "pvszforquanx",
               "countCheckedAt": "2026-11-14T19:46:40.387420+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -3175,7 +2790,7 @@
               "desc": "频道原创内容采用 CC BY-SA 4.0 授权。",
               "id": "seedless_channel",
               "countCheckedAt": "2026-11-14T19:59:47.538345+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -3186,7 +2801,7 @@
               "desc": "分享故障排查、性能优化和架构取舍的工程实践。",
               "id": "tech_scavenger",
               "countCheckedAt": "2026-11-14T20:14:02.856747+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -3208,7 +2823,7 @@
               "desc": "Tbo 框架用户讨论群的加入入口。",
               "id": "tbojianggroup",
               "countCheckedAt": "2026-11-14T20:13:41.650043+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
               "listConflict": false
             },
@@ -3219,8 +2834,118 @@
               "desc": "",
               "id": "oz_sensei",
               "countCheckedAt": "2026-11-14T19:32:58.619155+00:00",
-              "countStale": false,
+              "countStale": true,
               "reviewPending": true,
+              "listConflict": false
+            },
+            {
+              "title": "全港交通消息",
+              "url": "https://t.me/hk_traffic_news",
+              "countStr": "43,487",
+              "desc": "香港道路施工、交通管制和公共交通即时消息。",
+              "id": "hk_traffic_news",
+              "countCheckedAt": "2026-11-28T07:13:06.902737+00:00",
+              "countStale": true,
+              "reviewPending": false,
+              "listConflict": false
+            },
+            {
+              "title": "アニメ新番組 Ch",
+              "url": "https://t.me/bangumi_online_ch",
+              "countStr": "5,093",
+              "desc": "发布番剧应用的 Android 客户端更新公告。",
+              "id": "bangumi_online_ch",
+              "countCheckedAt": "2026-11-23T18:07:03.873297+00:00",
+              "countStale": true,
+              "reviewPending": true,
+              "listConflict": false
+            },
+            {
+              "title": "好软分享·列表频道",
+              "url": "https://t.me/haoruanfenxianglist",
+              "countStr": "4,492",
+              "desc": "按名称索引电脑和电视应用，发布清单更新。",
+              "id": "haoruanfenxianglist",
+              "countCheckedAt": "2026-11-23T18:07:56.225526+00:00",
+              "countStale": true,
+              "reviewPending": false,
+              "listConflict": false
+            },
+            {
+              "title": "今日诗词",
+              "url": "https://t.me/jinrishici",
+              "countStr": "1,185",
+              "desc": "利用今日诗词API。",
+              "id": "jinrishici",
+              "countCheckedAt": "2026-11-27T03:51:06.966807+00:00",
+              "countStale": true,
+              "reviewPending": false,
+              "listConflict": false
+            },
+            {
+              "title": "北美跳槽面经",
+              "url": "https://t.me/usinterview",
+              "countStr": "546",
+              "desc": "汇集北美科技公司的求职面试经历和技术面试题。",
+              "id": "usinterview",
+              "countCheckedAt": "2026-11-24T19:15:42.924312+00:00",
+              "countStale": true,
+              "reviewPending": false,
+              "listConflict": false
+            },
+            {
+              "title": "春都早桜风曼暖",
+              "url": "https://t.me/sakurato",
+              "countStr": "13,454",
+              "desc": "桜都字幕组的动画字幕和剧集更新。",
+              "id": "sakurato",
+              "countCheckedAt": "2026-11-26T18:39:10.459202+00:00",
+              "countStale": true,
+              "reviewPending": false,
+              "listConflict": false
+            },
+            {
+              "title": "9Marks 健康教会九标志",
+              "url": "https://t.me/ixmarkscn",
+              "countStr": "2,403",
+              "desc": "分享教会事工、圣经研读和敬拜相关的文章。",
+              "id": "ixmarkscn",
+              "countCheckedAt": "2026-11-26T18:39:42.054021+00:00",
+              "countStale": true,
+              "reviewPending": false,
+              "listConflict": false
+            },
+            {
+              "title": "远程工作Hub",
+              "url": "https://t.me/remote_job_cn",
+              "countStr": "609",
+              "desc": "分享全球远程工作相关的文章。",
+              "id": "remote_job_cn",
+              "countCheckedAt": "2026-12-01T18:49:05.319359+00:00",
+              "countStale": true,
+              "reviewPending": false,
+              "listConflict": false
+            },
+            {
+              "title": "張嘉軒分析師",
+              "url": "https://t.me/jia17888",
+              "countStr": "858",
+              "desc": "汇总美股行情、半导体行业新闻和市场分析视频。",
+              "id": "jia17888",
+              "countCheckedAt": "2026-12-05T20:04:47.810283+00:00",
+              "countStale": false,
+              "reviewPending": false,
+              "listConflict": false
+            },
+            {
+              "title": "PKM - 个人知识管理频道",
+              "url": "https://t.me/pkm_channel",
+              "countStr": "802",
+              "desc": "分享个人知识管理、笔记工具和学习方法。",
+              "id": "pkm_channel",
+              "countCheckedAt": "2026-12-06T21:42:09.577075+00:00",
+              "countStale": false,
+              "reviewPending": false,
               "listConflict": false
             }
           ]

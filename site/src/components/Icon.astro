@@ -2,18 +2,20 @@
 interface Props { name: string; size?: number; class?: string }
 const { name, size = 20, class: className } = Astro.props;
 const paths: Record<string, string> = {
+  copy: 'M9 9h12v12H9z M5 15H3V3h12v2',
+  link: 'M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7L12 5 M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7L12 19',
+  down: 'm6 9 6 6 6-6',
   search: 'm21 21-4.5-4.5 M19 11a8 8 0 1 1-16 0 8 8 0 0 1 16 0',
   close: 'm6 6 12 12 M6 18 18 6',
-  menu: 'M4 6h16 M4 12h16 M4 18h16',
   arrow: 'M5 12h14 m-6-6 6 6-6 6',
   external: 'M7 17 17 7 M7 7h10v10',
   chevron: 'm9 5 7 7-7 7',
   plus: 'M12 5v14 M5 12h14',
-  copy: 'M9 9h12v12H9z M5 15H3V3h12v2',
   bookmark: 'M6 3h12v18l-6-4-6 4Z',
   grid: 'M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z',
-  list: 'M8 5h13 M8 12h13 M8 19h13 M3 5h.01 M3 12h.01 M3 19h.01',
+  menu: 'M3 5h18M3 12h18M3 19h18',
   compass: 'M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0 M16 8l-3 5-5 3 3-5Z',
+  list: 'M8 5h13 M8 12h13 M8 19h13 M3 5h.01 M3 12h.01 M3 19h.01',
   moon: 'M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z',
   sun: 'M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0 M12 2v2 M12 20v2 M2 12h2 M20 12h2 M5 5l1.5 1.5 M17.5 17.5 19 19 M5 19l1.5-1.5 M17.5 6.5 19 5',
   telegram: 'm21 3-6 18-4-8-8-4Z M11 13 21 3',

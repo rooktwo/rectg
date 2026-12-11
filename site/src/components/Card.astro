@@ -1,32 +1,36 @@
 ---
 import Icon from './Icon.astro';
-import { capturedDate } from '../scripts/captured-date.js';
-import { getAvatarColorClass, getTelegramUsername, itemPath } from '../utils/data';
-export interface Props { id: string; title: string; desc: string; url: string; typeName: string; countStr: string; category: string; countCheckedAt?: string | null; countStale?: boolean; reviewPending?: boolean }
-const { id, title, desc, url, typeName, countStr, category, countCheckedAt, countStale, reviewPending = true } = Astro.props;
-const username = getTelegramUsername(url);
-const firstLetter = Array.from(title || '?')[0].toUpperCase();
-const countLabel = typeName === '群组' ? '成员' : typeName === '机器人' ? '月活' : '订阅';
+import Portrait from './Portrait.astro';
+import { captureSummary } from '../scripts/captured-date.js';
+import { telegramLabel } from '../scripts/identity.js';
+import { itemPath, type DirectoryItem } from '../utils/data';
+
+type Props = Pick<DirectoryItem, 'id' | 'title' | 'desc' | 'url' | 'typeName' | 'countStr' | 'categoryName' | 'countCheckedAt' | 'countStale' | 'reviewPending'>;
+const item = Astro.props;
+const { id, title, desc, url, typeName, countStr, categoryName } = item;
 ---
 <article class="card" data-id={id} data-type={typeName}>
-  <div class="card-header">
-    <div class={`card-icon ${getAvatarColorClass(firstLetter)}`} aria-hidden="true">
-      <span class="avatar-letter">{firstLetter}</span>
-      {username && <img src={`https://unavatar.io/telegram/${username}`} width="42" height="42" loading="lazy" decoding="async" alt="" onerror="this.hidden=true" />}
-    </div>
-    <div class="card-title-wrap">
+  <Portrait item={item} />
+  <div class="card-text">
+    <div class="card-header">
       <a href={itemPath(id)} class="card-title" title={title}>{title}</a>
-      <div class="card-meta"><span class="card-type">{typeName}</span><span aria-hidden="true">·</span><span class="card-category">{category}</span></div>
+      <button class="card-copy-btn" type="button" aria-label={`复制 ${title} 的链接`} title="复制链接" data-copy-url={url}>
+        <span class="username">{telegramLabel(url)}</span>
+        <Icon name="copy" size={14} />
+        <span class="copy-label">复制链接</span>
+      </button>
     </div>
-    <button class="icon-button bookmark-button" type="button" data-bookmark={id} aria-label={`收藏 ${title}`} aria-pressed="false" title="收藏"><Icon name="bookmark" size={17} /></button>
+    <p class="card-desc">{desc || '暂无简介，前往 Telegram 了解更多。'}</p>
   </div>
-  <p class="card-desc">{desc || '暂无简介，前往 Telegram 了解更多。'}</p>
-  <p class="resource-freshness"><time class="count-date" datetime={countCheckedAt || undefined}>{capturedDate(countCheckedAt) ? `${countStale ? '人数未刷新，上次采集' : '人数采集'}：${capturedDate(countCheckedAt)}` : '人数未刷新'}</time><span class="review-status">{reviewPending ? ' · 内容待复核' : ' · 文本样本已审核'}</span></p>
-  <div class="card-footer">
-    <span class="resource-count"><strong>{countStr || '—'}</strong><span>{countLabel}</span></span>
-    <div class="card-actions">
-      <button class="icon-button card-copy-btn" type="button" aria-label={`复制 ${title} 的链接`} title="复制链接" data-copy-url={url}><Icon name="copy" size={15} /><span class="copy-label sr-only">复制链接</span></button>
-      <a class="card-action-primary" href={url} target="_blank" rel="noopener noreferrer" aria-label={`在 Telegram 打开 ${title}`}>打开 Telegram <Icon name="external" size={15} /></a>
-    </div>
+  <div class="card-meta">
+    <span class="card-category">{categoryName}</span>
+    <button class="resource-count" type="button" aria-describedby={`info-${id}`} aria-expanded="false">
+      <span>{countStr || '—'}</span> 人
+    </button>
+    <span role="tooltip" id={`info-${id}`} class="freshness">{captureSummary(item)}</span>
+  </div>
+  <div class="card-actions">
+    <button class="icon-button bookmark-button" type="button" data-bookmark={id} aria-label={`收藏 ${title}`} aria-pressed="false" title="收藏"><Icon name="bookmark" size={18} /></button>
+    <a class="icon-button card-open" href={url} target="_blank" rel="noopener noreferrer" title="在 Telegram 打开" aria-label={`在 Telegram 打开 ${title}`}><span>打开</span><Icon name="external" size={17} /></a>
   </div>
 </article>

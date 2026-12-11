@@ -1,9 +1,9 @@
-const CACHE_NAME = 'rectg-cache-v10';
+const CACHE_NAME = 'rectg-cache-v12';
 const PRECACHE_URLS = [
     '/',
     '/manifest.json',
-    '/favicon.svg?v=10',
-    '/favicon.png?v=10',
+    '/favicon.svg?v=12',
+    '/favicon.png?v=12',
     '/favicon-maskable.png'
 ];
 

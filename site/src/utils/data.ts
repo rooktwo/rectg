@@ -75,6 +75,7 @@ export interface DirectoryData {
 export interface DetailLinkItem {
   id: string;
   title: string;
+  url: string;
   typeName: string;
   countStr: string;
   categoryName: string;
@@ -186,6 +187,7 @@ export function getItemPaths(data = loadSiteData()) {
       return {
         id: candidate.id,
         title: candidate.title,
+        url: candidate.url,
         typeName: candidate.typeName,
         countStr: candidate.countStr,
         categoryName: candidate.categoryName,
@@ -227,15 +229,4 @@ export function getCategoryPaths(data = loadSiteData()) {
       groupCount: section.items.filter((item) => item.typeName === '群组').length,
     },
   }));
-}
-
-export function getTelegramUsername(url?: string): string {
-  if (!url || !url.includes('t.me/')) return '';
-  const parts = url.split('t.me/');
-  return parts[1]?.split('/')[0]?.split('?')[0] || '';
-}
-
-export function getAvatarColorClass(value?: string): string {
-  const source = value || '?';
-  return `avatar-color-${hashText(source) % 6}`;
 }

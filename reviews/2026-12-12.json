@@ -1,0 +1,1291 @@
+{
+  "reviewed_at": "2026-12-12",
+  "scope": "仅调整 README 和网站目录。移出固定涉及政治、政务、选举或国际冲突评论的频道，以及直接导购、推广返佣、成人导流和重复刷屏内容。行业背景中的零星提及、群规、风险提醒及商务联系方式不单独作为移出依据。",
+  "limitations": "按原目录及公开简介、当次公开预览可见文字、链接和投票标题抽查。每个频道最多取一页，长文截取首尾。未全面核查历史、图片、视频、评论及外部链接。历史目录判断另列来源。只记录本轮移出项，不变更数据库名单、处理器审核结论或推送资格。",
+  "counts": {
+    "before": 318,
+    "removed": 71,
+    "after": 247,
+    "description_cleanup": 20,
+    "retained_pending": 16
+  },
+  "records": [
+    {
+      "username": "times001",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "持续转载时政访谈、政治案件和国际新闻。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "times001 #833296",
+          "times001 #833302",
+          "times001 #833304"
+        ],
+        "post_dates_utc": [
+          "2026-12-11",
+          "2026-12-11",
+          "2026-12-11"
+        ]
+      }
+    },
+    {
+      "username": "FinanceNewsDaily",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "金融动态之外多次推送国际政局和政治人物表态的报道。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "FinanceNewsDaily #497774",
+          "FinanceNewsDaily #497778"
+        ],
+        "post_dates_utc": [
+          "2026-12-11",
+          "2026-12-11"
+        ]
+      }
+    },
+    {
+      "username": "zaobaosg",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "综合新闻中持续单独发布外国政局及国家领导人外交会晤消息。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "zaobaosg #57563",
+          "zaobaosg #57564",
+          "zaobaosg #57570"
+        ],
+        "post_dates_utc": [
+          "2026-12-11",
+          "2026-12-11",
+          "2026-12-11"
+        ]
+      }
+    },
+    {
+      "username": "lychee_wood",
+      "status": "excluded",
+      "reason_type": "promotion",
+      "reason": "公开简介明确声明购物链接采用联盟分成，并以购买支持频道创作。",
+      "evidence": {
+        "kind": "public_telegram_profile",
+        "references": [
+          "@lychee_wood"
+        ]
+      }
+    },
+    {
+      "username": "shuangyunews_rss",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "双语推送中反复出现美国政府人事、立法及政治分歧报道。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "shuangyunews_rss #16467",
+          "shuangyunews_rss #16471",
+          "shuangyunews_rss #16474"
+        ],
+        "post_dates_utc": [
+          "2026-12-10",
+          "2026-12-10",
+          "2026-12-10"
+        ]
+      }
+    },
+    {
+      "username": "testflights",
+      "status": "excluded",
+      "reason_type": "promotion",
+      "reason": "多次以免费额度为卖点，发布同一带邀请参数的机器人推广和推荐码。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "testflights #1305",
+          "testflights #1308",
+          "testflights #1310",
+          "testflights #1311"
+        ],
+        "post_dates_utc": [
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-02"
+        ]
+      }
+    },
+    {
+      "username": "breakingnews_t",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "快讯中多次单独推送国际领导人更替、政局与官员调查。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "breakingnews_t #782",
+          "breakingnews_t #788",
+          "breakingnews_t #797"
+        ],
+        "post_dates_utc": [
+          "2026-03-01",
+          "2026-06-22",
+          "2026-10-13"
+        ]
+      }
+    },
+    {
+      "username": "fnnew",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "财经快讯中密集推送独立的元首通话、停火谈判和外交邀请消息。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "fnnew #1770164",
+          "fnnew #1770172",
+          "fnnew #1770173"
+        ],
+        "post_dates_utc": [
+          "2026-12-11",
+          "2026-12-11",
+          "2026-12-11"
+        ]
+      }
+    },
+    {
+      "username": "Yuan_En",
+      "status": "excluded",
+      "reason_type": "promotion",
+      "reason": "多次发布限时福利口令、电商红包搜索口令与购物跳转链接。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "Yuan_En #26902",
+          "Yuan_En #26903",
+          "Yuan_En #26909"
+        ],
+        "post_dates_utc": [
+          "2026-12-05",
+          "2026-12-09",
+          "2026-12-11"
+        ]
+      }
+    },
+    {
+      "username": "economist_rss",
+      "status": "excluded",
+      "reason_type": "adult_promotion",
+      "reason": "原杂志订阅入口已变为中转页，连续发布成人频道及机器人导流。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "economist_rss #7",
+          "economist_rss #8",
+          "economist_rss #9",
+          "economist_rss #10"
+        ],
+        "post_dates_utc": [
+          "2025-04-01",
+          "2025-07-27",
+          "2025-07-27",
+          "2025-07-27"
+        ]
+      }
+    },
+    {
+      "username": "korea_rss",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "持续转发国际军事、弹劾和总统支持率报道。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "korea_rss #28413",
+          "korea_rss #28414",
+          "korea_rss #28415"
+        ],
+        "post_dates_utc": [
+          "2026-12-11",
+          "2026-12-11",
+          "2026-12-11"
+        ]
+      }
+    },
+    {
+      "username": "golden_wind_news",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "投资快讯多次单独推送总统备忘录、战事谈判及政府声明。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "golden_wind_news #595407",
+          "golden_wind_news #595409",
+          "golden_wind_news #595420"
+        ],
+        "post_dates_utc": [
+          "2026-12-11",
+          "2026-12-11",
+          "2026-12-11"
+        ]
+      }
+    },
+    {
+      "username": "btcnewsdaily",
+      "status": "excluded",
+      "reason_type": "promotion",
+      "reason": "多条行情消息反复附带同一交易平台推荐链接及邀请码。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "btcnewsdaily #324559",
+          "btcnewsdaily #324566",
+          "btcnewsdaily #324567"
+        ],
+        "post_dates_utc": [
+          "2026-12-11",
+          "2026-12-11",
+          "2026-12-11"
+        ]
+      }
+    },
+    {
+      "username": "tsbblog",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "发布军事介入评论和关于领土主张、北约关系的政治表态。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "tsbblog #1043",
+          "tsbblog #1044"
+        ],
+        "post_dates_utc": [
+          "2026-01-04",
+          "2026-01-19"
+        ]
+      }
+    },
+    {
+      "username": "huanqiu_news",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "多个独立的国际军事和政府信任投票报道。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "huanqiu_news #367743",
+          "huanqiu_news #367744",
+          "huanqiu_news #367745"
+        ],
+        "post_dates_utc": [
+          "2026-12-11",
+          "2026-12-11",
+          "2026-12-11"
+        ]
+      }
+    },
+    {
+      "username": "ttww_rss",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "连续聚合国际峰会、冲突和防务会晤新闻。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "ttww_rss #164077",
+          "ttww_rss #164079",
+          "ttww_rss #164081"
+        ],
+        "post_dates_utc": [
+          "2026-12-11",
+          "2026-12-11",
+          "2026-12-11"
+        ]
+      }
+    },
+    {
+      "username": "caixin_news",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "财经频道也持续独立发布政府更替、元首出访及外交新闻。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "caixin_news #95382",
+          "caixin_news #95387",
+          "caixin_news #95389"
+        ],
+        "post_dates_utc": [
+          "2026-12-11",
+          "2026-12-11",
+          "2026-12-11"
+        ]
+      }
+    },
+    {
+      "username": "chinesecaixin",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "财经转载中直接推送组阁投票、国家领导人通话及外交议程。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "chinesecaixin #6673",
+          "chinesecaixin #6683",
+          "chinesecaixin #6684"
+        ],
+        "post_dates_utc": [
+          "2026-12-11",
+          "2026-12-11",
+          "2026-12-11"
+        ]
+      }
+    },
+    {
+      "username": "cctv_news_official",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "以时政联播、政府会议和党政活动通稿为主。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "cctv_news_official #33148",
+          "cctv_news_official #33149",
+          "cctv_news_official #33150"
+        ],
+        "post_dates_utc": [
+          "2026-12-11",
+          "2026-12-11",
+          "2026-12-11"
+        ]
+      }
+    },
+    {
+      "username": "jinxw",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "多篇国际政局及中国高层政治评论。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "jinxw #814787",
+          "jinxw #814790",
+          "jinxw #814792"
+        ],
+        "post_dates_utc": [
+          "2026-12-03",
+          "2026-12-03",
+          "2026-12-03"
+        ]
+      }
+    },
+    {
+      "username": "astock233",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "股市信息流中连续转载党政机关学习会议及政治宣传通稿。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "astock233 #85413",
+          "astock233 #85414"
+        ],
+        "post_dates_utc": [
+          "2026-12-11",
+          "2026-12-11"
+        ]
+      }
+    },
+    {
+      "username": "letscorp",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "持续转载政治体制与网络管控评论。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "letscorp #24640",
+          "letscorp #24644"
+        ],
+        "post_dates_utc": [
+          "2026-12-09",
+          "2026-12-10"
+        ]
+      }
+    },
+    {
+      "username": "themalaysianinsightcn",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "频道简介明确覆盖政治，近期多次报道党选和竞选活动。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "themalaysianinsightcn #31401",
+          "themalaysianinsightcn #31403",
+          "themalaysianinsightcn #31404"
+        ],
+        "post_dates_utc": [
+          "2026-12-11",
+          "2026-12-11",
+          "2026-12-11"
+        ]
+      }
+    },
+    {
+      "username": "bloombergzh",
+      "status": "excluded",
+      "reason_type": "promotion",
+      "reason": "财经快讯中独立插入无关的搜索机器人广告，带推广启动参数。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "bloombergzh #23309"
+        ],
+        "post_dates_utc": [
+          "2026-12-11"
+        ]
+      }
+    },
+    {
+      "username": "nysbsy",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "实际推送包含政府人事变动、立法和政坛分歧报道。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "nysbsy #6530",
+          "nysbsy #6533",
+          "nysbsy #6537"
+        ],
+        "post_dates_utc": [
+          "2026-12-10",
+          "2026-12-10",
+          "2026-12-11"
+        ]
+      }
+    },
+    {
+      "username": "V_Zelenskiy_official",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "乌克兰总统政务频道，连续发布外交会谈和战事声明。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "V_Zelenskiy_official #22193",
+          "V_Zelenskiy_official #22196",
+          "V_Zelenskiy_official #22199"
+        ],
+        "post_dates_utc": [
+          "2026-12-11",
+          "2026-12-11",
+          "2026-12-11"
+        ]
+      }
+    },
+    {
+      "username": "NewlearnerChannel",
+      "status": "excluded",
+      "reason_type": "promotion",
+      "reason": "日历选购帖集中推荐多款商品，介绍礼盒和赠品，并附多个直达电商商品页的购买链接。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "NewlearnerChannel #16223"
+        ],
+        "post_dates_utc": [
+          "2026-12-08"
+        ]
+      }
+    },
+    {
+      "username": "ReutersWorldChannel",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "原目录为国际新闻转载，历史公开资料显示涉及国际政局与冲突。本次入口只显示联系页，按原收录主题移出，不对现账号作判断。",
+      "evidence": {
+        "kind": "historical_directory_scope",
+        "references": [
+          "README.md@a3bd7c4",
+          "https://telagon.io/c/@reutersworldchannel"
+        ],
+        "current_status": "公开联系页，未取得本期帖子"
+      }
+    },
+    {
+      "username": "nicktalk",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "频道公开简介将政治与科技、人文并列为固定选题。",
+      "evidence": {
+        "kind": "public_telegram_profile",
+        "references": [
+          "@nicktalk"
+        ]
+      }
+    },
+    {
+      "username": "technical_with_love",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "虽列于科技分类，最近多期节目涉及政治体制、国际格局和选举评论。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "technical_with_love #574",
+          "technical_with_love #587",
+          "technical_with_love #592"
+        ],
+        "post_dates_utc": [
+          "2024-02-25",
+          "2026-09-29",
+          "2026-10-05"
+        ]
+      }
+    },
+    {
+      "username": "mikuri520",
+      "status": "excluded",
+      "reason_type": "promotion",
+      "reason": "服务器套餐推荐列出价格与库存，附带有推广编号的购买链接。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "mikuri520 #3656"
+        ],
+        "post_dates_utc": [
+          "2026-12-02"
+        ]
+      }
+    },
+    {
+      "username": "MATLAB_tips",
+      "status": "excluded",
+      "reason_type": "promotion",
+      "reason": "在技术文章末尾反复附与 MATLAB 无关、带推广参数的机器人入口。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "MATLAB_tips #19164",
+          "MATLAB_tips #19166"
+        ],
+        "post_dates_utc": [
+          "2026-11-18",
+          "2026-11-19"
+        ]
+      }
+    },
+    {
+      "username": "sidehustleus",
+      "status": "excluded",
+      "reason_type": "promotion",
+      "reason": "公开推送的文章明确标注为与商业平台合作的推广内容，按目录规则移出。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "sidehustleus #1978"
+        ],
+        "post_dates_utc": [
+          "2026-12-11"
+        ]
+      }
+    },
+    {
+      "username": "tg_InternetSecurity",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "以信息安全为名的频道连续转载党派及政治制度评论。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "tg_InternetSecurity #11031",
+          "tg_InternetSecurity #11051",
+          "tg_InternetSecurity #11052"
+        ],
+        "post_dates_utc": [
+          "2026-12-08",
+          "2026-12-08",
+          "2026-12-08"
+        ]
+      }
+    },
+    {
+      "username": "TrumpJr",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "多次发布选举动员和党派政治评论节目。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "TrumpJr #10737",
+          "TrumpJr #10739",
+          "TrumpJr #10745"
+        ],
+        "post_dates_utc": [
+          "2026-10-26",
+          "2026-11-02",
+          "2026-11-23"
+        ]
+      }
+    },
+    {
+      "username": "xuehuashe",
+      "status": "excluded",
+      "reason_type": "promotion",
+      "reason": "发布代币空投邀请链接、存入奖励及注册邀请码推广。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "xuehuashe #345",
+          "xuehuashe #346",
+          "xuehuashe #357"
+        ],
+        "post_dates_utc": [
+          "2024-04-22",
+          "2024-05-13",
+          "2026-11-10"
+        ]
+      }
+    },
+    {
+      "username": "simpread",
+      "status": "excluded",
+      "reason_type": "promotion",
+      "reason": "通过抽奖要求订阅频道并在应用商店给出五星评价。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "simpread #668",
+          "simpread #669"
+        ],
+        "post_dates_utc": [
+          "2026-09-25",
+          "2026-09-27"
+        ]
+      }
+    },
+    {
+      "username": "niche_software",
+      "status": "excluded",
+      "reason_type": "promotion",
+      "reason": "多次推送云存储与服务器套餐特价，包含促销价格和下单引导。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "niche_software #2135",
+          "niche_software #2142"
+        ],
+        "post_dates_utc": [
+          "2026-11-26",
+          "2026-12-03"
+        ]
+      }
+    },
+    {
+      "username": "shmirziyoyev",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "乌兹别克斯坦总统新闻办公室发布的政务及外交动态。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "shmirziyoyev #37892",
+          "shmirziyoyev #37904",
+          "shmirziyoyev #37905"
+        ],
+        "post_dates_utc": [
+          "2026-12-10",
+          "2026-12-11",
+          "2026-12-11"
+        ]
+      }
+    },
+    {
+      "username": "TVbox888",
+      "status": "excluded",
+      "reason_type": "promotion",
+      "reason": "多条电视软件帖子末尾重复附网盘及网络代理推广和带码注册链接。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "TVbox888 #105",
+          "TVbox888 #106",
+          "TVbox888 #107",
+          "TVbox888 #108"
+        ],
+        "post_dates_utc": [
+          "2026-03-10",
+          "2026-10-15",
+          "2026-10-16",
+          "2026-10-28"
+        ]
+      }
+    },
+    {
+      "username": "XinHaNewsAgency",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "围绕政治人物及相关网络文化发布纪念和评论内容。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "XinHaNewsAgency #11201",
+          "XinHaNewsAgency #11203",
+          "XinHaNewsAgency #11204"
+        ],
+        "post_dates_utc": [
+          "2026-09-09",
+          "2026-11-29",
+          "2026-11-29"
+        ]
+      }
+    },
+    {
+      "username": "notonlyshare",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "多条独立推送涉及政治权利公约、政治运动及政界动态。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "notonlyshare #1958",
+          "notonlyshare #1962",
+          "notonlyshare #1966"
+        ],
+        "post_dates_utc": [
+          "2026-11-08",
+          "2026-11-16",
+          "2026-11-26"
+        ]
+      }
+    },
+    {
+      "username": "zuoluotvofficial",
+      "status": "excluded",
+      "reason_type": "promotion",
+      "reason": "在月付套餐价格和新人优惠介绍中提供带推荐码的注册链接。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "zuoluotvofficial #627"
+        ],
+        "post_dates_utc": [
+          "2026-03-04"
+        ]
+      }
+    },
+    {
+      "username": "bbc_chinese_news",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "多次报道政权更迭、议会信任投票及党派动态。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "bbc_chinese_news #37740",
+          "bbc_chinese_news #37741",
+          "bbc_chinese_news #37756"
+        ],
+        "post_dates_utc": [
+          "2026-12-11",
+          "2026-12-11",
+          "2026-12-11"
+        ]
+      }
+    },
+    {
+      "username": "forwardlikehell",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "连续发表政治思潮、政党组织和意识形态评论。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "forwardlikehell #2928",
+          "forwardlikehell #2930",
+          "forwardlikehell #2931"
+        ],
+        "post_dates_utc": [
+          "2026-05-01",
+          "2026-07-08",
+          "2026-09-05"
+        ]
+      }
+    },
+    {
+      "username": "leehsienloong",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "新加坡政治人物官方频道，发布外交活动和会晤消息。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "leehsienloong #1313",
+          "leehsienloong #1323"
+        ],
+        "post_dates_utc": [
+          "2026-11-07",
+          "2026-11-23"
+        ]
+      }
+    },
+    {
+      "username": "weekly_books",
+      "status": "excluded",
+      "reason_type": "promotion",
+      "reason": "文章直接引导购买同款路由器并附京东商品推广短链。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "weekly_books #2645"
+        ],
+        "post_dates_utc": [
+          "2026-11-28"
+        ]
+      }
+    },
+    {
+      "username": "XiaoZhangDuBao",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "多日新闻汇编持续收录政治局会议、政府首脑表态和防务争议。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "XiaoZhangDuBao #2283",
+          "XiaoZhangDuBao #2284",
+          "XiaoZhangDuBao #2286"
+        ],
+        "post_dates_utc": [
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-11"
+        ]
+      }
+    },
+    {
+      "username": "mtfront",
+      "status": "excluded",
+      "reason_type": "promotion",
+      "reason": "月记将记账工具链接指向个人推荐邀请地址。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "mtfront #4398"
+        ],
+        "post_dates_utc": [
+          "2026-11-01"
+        ]
+      }
+    },
+    {
+      "username": "dbzhjs",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "阅读聚合中直接转发政党活动及国际军事外交争议报道。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "dbzhjs #495895",
+          "dbzhjs #495898"
+        ],
+        "post_dates_utc": [
+          "2026-12-11",
+          "2026-12-11"
+        ]
+      }
+    },
+    {
+      "username": "lengyanxiangyang",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "多篇国际军政动态、政治思潮与外交评论。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "lengyanxiangyang #1777",
+          "lengyanxiangyang #1782",
+          "lengyanxiangyang #1787"
+        ],
+        "post_dates_utc": [
+          "2026-06-17",
+          "2026-08-09",
+          "2026-11-29"
+        ]
+      }
+    },
+    {
+      "username": "pikapush",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "频道公开简介将政治列为推送主题，按其自述的内容范围移出。",
+      "evidence": {
+        "kind": "public_telegram_profile",
+        "references": [
+          "@pikapush"
+        ]
+      }
+    },
+    {
+      "username": "creativemotion",
+      "status": "excluded",
+      "reason_type": "promotion",
+      "reason": "设计频道刊登带广告标识、广告主信息及订阅引导的商业推广。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "creativemotion #16263"
+        ],
+        "post_dates_utc": [
+          "2026-12-10"
+        ]
+      }
+    },
+    {
+      "username": "jike_collection",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "多个日期的资讯汇编固定穿插领导人访问、外交回应及政府人事动态。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "jike_collection #12079",
+          "jike_collection #12082",
+          "jike_collection #12089"
+        ],
+        "post_dates_utc": [
+          "2026-12-01",
+          "2026-12-01",
+          "2026-12-06"
+        ]
+      }
+    },
+    {
+      "username": "windseasonhk",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "天气频道实际多次推送政治声明、地区政治争议及制度民调。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "windseasonhk #72022",
+          "windseasonhk #72025",
+          "windseasonhk #72031"
+        ],
+        "post_dates_utc": [
+          "2026-12-04",
+          "2026-12-04",
+          "2026-12-06"
+        ]
+      }
+    },
+    {
+      "username": "lymbo_chatting",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "多次转发元首会晤、地方选举及议会法案进展。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "lymbo_chatting #6329",
+          "lymbo_chatting #6336",
+          "lymbo_chatting #6340"
+        ],
+        "post_dates_utc": [
+          "2026-11-20",
+          "2026-11-29",
+          "2026-12-04"
+        ]
+      }
+    },
+    {
+      "username": "durov",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "个人频道多次发布关于外国政府、政治人物和政治言论审查的评论。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "durov #565",
+          "durov #578",
+          "durov #579"
+        ],
+        "post_dates_utc": [
+          "2026-11-18",
+          "2026-11-29",
+          "2026-11-30"
+        ]
+      }
+    },
+    {
+      "username": "AbiyAhmedAliofficial",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "埃塞俄比亚政府首脑的出访及双边合作公报。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "AbiyAhmedAliofficial #11512",
+          "AbiyAhmedAliofficial #11528",
+          "AbiyAhmedAliofficial #11529"
+        ],
+        "post_dates_utc": [
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10"
+        ]
+      }
+    },
+    {
+      "username": "lover_links",
+      "status": "excluded",
+      "reason_type": "promotion",
+      "reason": "引导订阅者进入邮箱账号商店，并提供含个人推荐码的付费服务注册链接。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "lover_links #10022",
+          "lover_links #10025"
+        ],
+        "post_dates_utc": [
+          "2026-12-09",
+          "2026-12-09"
+        ]
+      }
+    },
+    {
+      "username": "NewsFW",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "多次全文转载党政机关公文、政治会议公报及外交声明。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "NewsFW #12050",
+          "NewsFW #12056",
+          "NewsFW #12058"
+        ],
+        "post_dates_utc": [
+          "2026-09-22",
+          "2026-10-29",
+          "2026-11-19"
+        ]
+      }
+    },
+    {
+      "username": "pincongessence",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "选读中有政治纪念、相关访谈及美国政坛动态。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "pincongessence #2689",
+          "pincongessence #2690",
+          "pincongessence #2691"
+        ],
+        "post_dates_utc": [
+          "2025-06-04",
+          "2025-06-05",
+          "2025-06-06"
+        ]
+      }
+    },
+    {
+      "username": "wikinews_zh_broadcast",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "连续报道政治人物、领导人纪念日及选举结果。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "wikinews_zh_broadcast #7352",
+          "wikinews_zh_broadcast #7353",
+          "wikinews_zh_broadcast #7354"
+        ],
+        "post_dates_utc": [
+          "2026-09-08",
+          "2026-09-08",
+          "2026-11-07"
+        ]
+      }
+    },
+    {
+      "username": "tw_reporter_org",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "连续发布选举观察、党派得票分析和选举结果专题。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "tw_reporter_org #3236",
+          "tw_reporter_org #3238",
+          "tw_reporter_org #3240"
+        ],
+        "post_dates_utc": [
+          "2026-11-29",
+          "2026-11-29",
+          "2026-11-29"
+        ]
+      }
+    },
+    {
+      "username": "cankaoxiaoxi_news",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "反复转发国际军事、领导人言论和党政消息。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "cankaoxiaoxi_news #53318",
+          "cankaoxiaoxi_news #53322",
+          "cankaoxiaoxi_news #53335"
+        ],
+        "post_dates_utc": [
+          "2026-12-11",
+          "2026-12-11",
+          "2026-12-11"
+        ]
+      }
+    },
+    {
+      "username": "rthk_new_c",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "滚动发布政府政治声明、双边会晤和国际冲突动态。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "rthk_new_c #404251",
+          "rthk_new_c #404257",
+          "rthk_new_c #404259"
+        ],
+        "post_dates_utc": [
+          "2026-12-11",
+          "2026-12-11",
+          "2026-12-11"
+        ]
+      }
+    },
+    {
+      "username": "trump_ts",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "持续翻译和解读美国总统的外交及立法表态。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "trump_ts #15691",
+          "trump_ts #15692",
+          "trump_ts #15695"
+        ],
+        "post_dates_utc": [
+          "2026-12-11",
+          "2026-12-11",
+          "2026-12-11"
+        ]
+      }
+    },
+    {
+      "username": "fakw502",
+      "status": "excluded",
+      "reason_type": "low_signal_feed",
+      "reason": "连续发布同一模板的商户提现结算通知，主要面向商户对账。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "fakw502 #8893",
+          "fakw502 #8895",
+          "fakw502 #8897"
+        ],
+        "post_dates_utc": [
+          "2026-12-07",
+          "2026-12-09",
+          "2026-12-11"
+        ]
+      }
+    },
+    {
+      "username": "v_chat_channel",
+      "status": "excluded",
+      "reason_type": "low_signal_feed",
+      "reason": "样本持续重复发布用户成功开机的系统通知，未见其他实质交流内容。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "v_chat_channel #1604",
+          "v_chat_channel #1618",
+          "v_chat_channel #1623"
+        ],
+        "post_dates_utc": [
+          "2026-12-06",
+          "2026-12-11",
+          "2026-12-11"
+        ]
+      }
+    },
+    {
+      "username": "xymhbnb",
+      "status": "excluded",
+      "reason_type": "promotion",
+      "reason": "最新两条内容重复使用同一广告文案，引导至同一代理服务入口。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "xymhbnb #1846",
+          "xymhbnb #1847"
+        ],
+        "post_dates_utc": [
+          "2026-09-04",
+          "2026-09-04"
+        ]
+      }
+    },
+    {
+      "username": "mountaintalk",
+      "status": "excluded",
+      "reason_type": "political_content",
+      "reason": "反复发布国际军事冲突及台海局势评论。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "mountaintalk #787",
+          "mountaintalk #799",
+          "mountaintalk #800"
+        ],
+        "post_dates_utc": [
+          "2026-10-01",
+          "2026-11-12",
+          "2026-11-15"
+        ]
+      }
+    },
+    {
+      "username": "push_forum",
+      "status": "excluded",
+      "reason_type": "low_signal_feed",
+      "reason": "短时密集转发未经筛选的论坛帖子，混杂成人内容渠道求购及主机交易信息。",
+      "evidence": {
+        "kind": "public_telegram_preview",
+        "references": [
+          "push_forum #1515264",
+          "push_forum #1515265",
+          "push_forum #1515269",
+          "push_forum #1515271"
+        ],
+        "post_dates_utc": [
+          "2026-12-11",
+          "2026-12-11",
+          "2026-12-11",
+          "2026-12-11"
+        ]
+      }
+    }
+  ]
+}

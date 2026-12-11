@@ -37,7 +37,7 @@ export function syncBookmarks() {
     const label = button.querySelector('.bookmark-label');
     if (label) label.textContent = selected ? '已收藏' : '收藏';
   });
-  document.querySelectorAll('[data-saved-count]').forEach(el => { el.textContent = String(saved.size); });
+  document.querySelectorAll('[data-saved-count]').forEach(el => { el.textContent = String(saved.size); el.hidden = !saved.size; });
 }
 
 async function copyText(value) {
@@ -61,7 +61,7 @@ function init() {
   const toggle = document.getElementById('theme-toggle');
   const syncTheme = () => {
     const dark = document.body.classList.contains('dark');
-    document.getElementById('theme-color-meta')?.setAttribute('content', dark ? '#1c1a17' : '#ffffff');
+    document.getElementById('theme-color-meta')?.setAttribute('content', dark ? '#161819' : '#ffffff');
     const label = dark ? '切换到浅色主题' : '切换到深色主题';
     toggle?.setAttribute('aria-pressed', String(dark));
     toggle?.setAttribute('aria-label', label);

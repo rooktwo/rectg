@@ -1,0 +1,14 @@
+---
+import { portrait } from '../scripts/identity.js';
+import type { DirectoryItem } from '../utils/data';
+
+interface Props {
+  item: Pick<DirectoryItem, 'id' | 'title' | 'url'>;
+}
+
+const { style, letter, src } = portrait(Astro.props.item);
+---
+<span class="portrait" aria-hidden="true" style={style}>
+  {letter}
+  {src && <img src={src} alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()" />}
+</span>
