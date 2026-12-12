@@ -25,17 +25,16 @@ const { directory = false } = Astro.props;
         </summary>
         <section class="business-offer" aria-labelledby="offer-title">
           <h2 id="offer-title">首期推广套餐</h2>
-          <p class="offer-price">20 USDT <small>转账手续费另付</small></p>
+          <p class="offer-price">20 USDT</p>
           <ul>
-            <li>RecTG 首页展示 7 天，同期只展示一家</li>
+            <li>RecTG 首页展示 7 天</li>
             <li>Telegram 频道推广 1 条，不含置顶</li>
-            <li>投放结束后提供 1 份效果报告</li>
           </ul>
           <p class="offer-note">推广内容需审核并标注「广告」，不影响免费收录和自然排序。</p>
           <a class="business-link button primary" href="https://t.me/tgtuijian?direct" target="_blank" rel="noopener noreferrer">
             私信频道，咨询档期 <Icon name="external" size={15} />
           </a>
-          <p class="offer-hint">请发产品链接、目标用户、卖点和期望日期。</p>
+          <p class="offer-hint">请发来推广链接和希望上线的日期，再用一句话介绍产品适合谁、有什么用。</p>
         </section>
       </details>
       <a class="saved-link" href="/?c=saved" data-section={directory ? 'saved' : undefined} aria-label="我的收藏">
@@ -69,7 +68,6 @@ const { directory = false } = Astro.props;
   }
   .business-offer h2 { font-size: 16px; }
   .offer-price { font-size: 25px; font-weight: 650; margin-top: 3px; }
-  .offer-price small { margin-left: 6px; font-size: 12px; color: var(--text); font-weight: 400; }
   .business-offer ul { margin: 10px 0; padding: 12px 0 12px 18px; border-block: 1px solid var(--line); }
   .business-offer li + li { margin-top: 5px; }
   .business-offer li::marker { color: var(--accent); }

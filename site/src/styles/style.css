@@ -395,7 +395,3 @@ body:has(#topics[open]) { overflow: hidden; }
 .guide-topic,.guide-notice { font-size: 14px; }
 .guide-notice { color: var(--muted); }
 
-.site-footer .metrics-notice { font-size: 13px; }
-.site-footer .metrics-notice summary { cursor: pointer; white-space: nowrap; }
-.site-footer .metrics-notice[open] { max-width: 46ch; }
-.site-footer .metrics-notice p { margin-block: 8px; line-height: 1.75; }
