@@ -2,11 +2,52 @@
   "name": "rectg",
   "compatibility_date": "2026-10-03",
   "routes": [
-    { "pattern": "www.rectg.com", "custom_domain": true },
-    { "pattern": "rectg.com", "custom_domain": true }
+    {
+      "pattern": "www.rectg.com",
+      "custom_domain": true
+    },
+    {
+      "pattern": "rectg.com",
+      "custom_domain": true
+    }
   ],
   "assets": {
     "directory": "./dist",
-    "not_found_handling": "404-page"
-  }
+    "not_found_handling": "404-page",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/_rec/*"
+    ]
+  },
+  "main": "worker.js",
+  "vars": {
+    "EVENTS_ENABLED": "1"
+  },
+  "analytics_engine_datasets": [
+    {
+      "binding": "CLICKS",
+      "dataset": "rectg_clicks_v1"
+    }
+  ],
+  "analytics": {
+    "binding": "REPORTS"
+  },
+  "ratelimits": [
+    {
+      "name": "EVENT_LIMIT",
+      "namespace_id": "27130701",
+      "simple": {
+        "limit": 30,
+        "period": 60
+      }
+    },
+    {
+      "name": "REPORT_LIMIT",
+      "namespace_id": "27130702",
+      "simple": {
+        "limit": 4,
+        "period": 60
+      }
+    }
+  ]
 }

@@ -52,7 +52,12 @@ npm run preview
 
 在 Workers Builds 中连接 `rooktwo/rectg` 的 `main` 分支，根目录设置为 `site`，构建命令为 `npm run build && npm run check`，部署命令为 `npx wrangler deploy`，构建变量 `NODE_VERSION=22.19.0`。两个正式域名由 Wrangler 的 `routes` 管理；正式网址保持 `https://www.rectg.com`。Cloudflare Redirect Rules 中的 `rectg apex to www` 规则将裸域名永久跳转到 www，并保留路径和查询参数。
 
-访问量与页面性能使用 Cloudflare Web Analytics，在账号中选择手动安装 JS Snippet，脚本由公共布局统一加载。页面中的 token 是公开的站点统计标识，不是 API 密钥。原 Vercel Analytics、Speed Insights 和自定义事件上报已移除；Cloudflare Web Analytics 不提供搜索、复制或 Telegram 点击的自定义事件统计，历史 Vercel 数据不会迁入。
+访问量与页面性能由 Cloudflare Web Analytics 汇总。公开的站点标识不能用于读取数据。RecTG 的自定义统计使用独立的 Workers Analytics Engine 数据集 `rectg_clicks_v1`。前端直接打开 Telegram，不等待统计响应。浏览器开启 GPC 或 DNT 时跳过新增上报。资源编号由公开目录校验，搜索词、外链、邀请令牌、用户标识及 IP 不写入事件。
+
+- `POST /_rec/event` 只接收白名单内的动作、入口和目录编号。一次页面加载最多发送 24 条，2 秒内相同事件去重，失败暂停 60 秒。服务端按 Cloudflare 节点每分钟约 30 条限流，不提供跨节点精确封顶。
+- `view` 代表首页精选列表、分类或详情浏览，`details` 代表点击资源标题，`open` 代表打开 Telegram，`copy` 代表复制成功。事件数会受抽样、隐私设置和限流影响，无法等同于实际加入人数或独立访客。统计与自然推荐无关。
+- `POST /_rec/report` 只接受 Oracle 签名，固定查询近 31 天的按日汇总（UTC+7），不支持外部 SQL。诊断行 `probe` 在业务报表中排除。私钥只放在 Oracle，不能写入仓库或构建变量。Analytics Engine 保留约三个月。
+- 继续使用 Workers Free。关闭新增写入可将 `wrangler.jsonc` 中的 `EVENTS_ENABLED` 改为 `"0"` 并部署，同时停止前端初始化可去除统计请求。该开关不改变账号套餐。站点静态文件优先直出，免费请求限额由账号共享。
 
 ## 界面与交互
 

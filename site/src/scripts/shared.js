@@ -1,3 +1,5 @@
+import { initMetrics, trackCopy } from './metrics.js';
+
 const SAVED_KEY = 'rectg:saved';
 let toastTimer;
 const copyTimers = new WeakMap();
@@ -58,6 +60,7 @@ async function copyText(value) {
 }
 
 function init() {
+  initMetrics();
   const toggle = document.getElementById('theme-toggle');
   const syncTheme = () => {
     const dark = document.body.classList.contains('dark');
@@ -106,6 +109,7 @@ function init() {
     if (copy) {
       try {
         if (!await copyText(copy.dataset.copyUrl)) throw new Error('Copy failed');
+        if (event.isTrusted) trackCopy(copy);
         copy.classList.add('copied');
         copy.title = '已复制';
         clearTimeout(copyTimers.get(copy));

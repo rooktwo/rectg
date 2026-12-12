@@ -114,7 +114,7 @@ const detailJsonLd = [
       <a href={categoryHref}>{resolvedCategoryName}</a><Icon name="chevron" size={14} />
       <span aria-current="page">资源详情</span>
     </nav>
-    <article class="profile">
+    <article class="profile" data-resource={item.id}>
       <div class="profile-main">
         <div class="profile-title">
           <Portrait item={item} />

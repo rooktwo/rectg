@@ -1,3 +1,4 @@
+import { trackCategory } from './metrics.js';
 import { directorySchema } from '../utils/directory-schema.js';
 import { portrait, telegramLabel } from './identity.js';
 import { captureSummary } from './captured-date.js';
@@ -158,8 +159,12 @@ new ResizeObserver(() => {
   if (!narrow.matches && !topics.open) revealSelectedTopic();
 }).observe(sidebar);
 
+let lastCategory;
 function render() {
   const section = sections.find(section => section.id === state.section);
+  const current = state.q ? null : section?.id || (state.section === 'featured' ? 'featured' : null);
+  if (current && current !== lastCategory) trackCategory(current);
+  lastCategory = current;
   const saved = getSavedIds();
   const source = section?.items || (state.section === 'saved' ? allItems.filter(item => saved.has(item.id)) : state.section === 'all' || state.q ? allItems : featured);
   matchesById = new Map();
