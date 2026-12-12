@@ -29,17 +29,21 @@ function dimensions(data) {
 // An expired, missing or changed free-use statement must stop both reads and writes.
 let checkedUntil = 0;
 let allowed = false;
+let state = 'unavailable';
 async function freeUsage() {
   if (Date.now() < checkedUntil) return allowed;
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), 3500);
   let ok = false;
+  let reason = 'unavailable';
   try {
-    const response = await fetch('https://developers.cloudflare.com/analytics/analytics-engine/pricing/index.md', {
-      headers: { Accept: 'text/markdown' }, signal: controller.signal, redirect: 'error',
+    const response = await fetch('https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/analytics/analytics-engine/pricing.mdx', {
+      headers: { Accept: 'text/plain', 'User-Agent': 'RecTG-pricing-check/1.0' }, signal: controller.signal, redirect: 'error',
       cf: { cacheTtl: 300 },
     });
+    reason = 'status-' + response.status;
     if (response.ok) {
+      reason = 'notice-changed';
       const text = await response.text();
       ok = text.includes('Currently, you will not be billed for your use of Workers Analytics Engine.') &&
         text.includes('Workers Free') && text.includes('100,000 included per day') &&
@@ -47,6 +51,7 @@ async function freeUsage() {
     }
   } catch { /* Fail closed for telemetry only. */ }
   finally { clearTimeout(timer); }
+  state = ok ? 'eligible' : reason;
   allowed = ok;
   checkedUntil = Date.now() + (ok ? 600000 : 60000);
   return allowed;
@@ -97,7 +102,7 @@ async function report(request, env) {
   const msg = new TextEncoder().encode((probe ? 'rectg-probe-v1:' : 'rectg-report-v1:') + stamp);
   if (!await crypto.subtle.verify({ name: 'ECDSA', hash: 'SHA-256' }, key, bytes(signature), msg)) return reply(403);
   if (!(await env.REPORT_LIMIT.limit({ key: 'summary' })).success) return reply(429);
-  if (!await freeUsage()) return reply(503);
+  if (!await freeUsage()) return Response.json({ paused: state }, { status: 503, headers });
   if (probe) {
     if (env.EVENTS_ENABLED !== '1') return reply(404);
     env.CLICKS.writeDataPoint({ indexes: ['diagnostic'], blobs: ['probe', 'oracle', '', ''], doubles: [1] });
