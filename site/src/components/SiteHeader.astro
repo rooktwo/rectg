@@ -17,6 +17,9 @@ const { directory = false } = Astro.props;
       <a class="submit-link" href="https://github.com/rooktwo/rectg/issues/new?template=channel-submission.md" target="_blank" rel="noopener noreferrer">
         提交收录<Icon name="external" size={14} />
       </a>
+      <a class="business-link" href="https://t.me/tgtuijian?direct" target="_blank" rel="noopener noreferrer" aria-label="商务合作，私信 Telegram 频道" title="私信频道咨询商务合作">
+        商务合作<Icon name="external" size={14} />
+      </a>
       <a class="saved-link" href="/?c=saved" data-section={directory ? 'saved' : undefined} aria-label="我的收藏">
         <Icon name="bookmark" size={17} /><span>我的收藏</span><small hidden data-saved-count>0</small>
       </a>
@@ -24,3 +27,23 @@ const { directory = false } = Astro.props;
     </nav>
   </div>
 </header>
+
+<style>
+  .masthead nav a { white-space: nowrap; }
+  @media (max-width: 699px) {
+    .masthead nav { gap: 10px; font-size: 13px; }
+    .masthead .official-channel :global(svg),
+    .masthead .submit-link :global(svg),
+    .masthead .business-link :global(svg),
+    .masthead .saved-link::before, .masthead .saved-link span, .masthead .saved-link small { display: none; }
+  }
+  @media (max-width: 419px) {
+    .masthead nav { gap: 7px; }
+    .masthead .brand { font-size: 18px; gap: 5px; }
+    .masthead .brand img { width: 22px; height: 22px; }
+  }
+  @media (max-width: 359px) {
+    .masthead .brand img { display: none; }
+    .masthead nav { gap: 6px; font-size: 12px; }
+  }
+</style>
