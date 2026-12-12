@@ -17,9 +17,27 @@ const { directory = false } = Astro.props;
       <a class="submit-link" href="https://github.com/rooktwo/rectg/issues/new?template=channel-submission.md" target="_blank" rel="noopener noreferrer">
         提交收录<Icon name="external" size={14} />
       </a>
-      <a class="business-link" href="https://t.me/tgtuijian?direct" target="_blank" rel="noopener noreferrer" aria-label="商务合作，私信 Telegram 频道" title="私信频道咨询商务合作">
-        商务合作<Icon name="external" size={14} />
-      </a>
+      <details class="business-menu">
+        <summary>
+          <span>商务合作</span>
+          <strong>20 USDT</strong>
+          <Icon name="down" size={14} />
+        </summary>
+        <section class="business-offer" aria-labelledby="offer-title">
+          <h2 id="offer-title">首期推广套餐</h2>
+          <p class="offer-price">20 USDT <small>转账手续费另付</small></p>
+          <ul>
+            <li>RecTG 首页展示 7 天，同期只展示一家</li>
+            <li>Telegram 频道推广 1 条，不含置顶</li>
+            <li>投放结束后提供 1 份效果报告</li>
+          </ul>
+          <p class="offer-note">推广内容需审核并标注「广告」，不影响免费收录和自然排序。</p>
+          <a class="business-link button primary" href="https://t.me/tgtuijian?direct" target="_blank" rel="noopener noreferrer">
+            私信频道，咨询档期 <Icon name="external" size={15} />
+          </a>
+          <p class="offer-hint">请发产品链接、目标用户、卖点和期望日期。</p>
+        </section>
+      </details>
       <a class="saved-link" href="/?c=saved" data-section={directory ? 'saved' : undefined} aria-label="我的收藏">
         <Icon name="bookmark" size={17} /><span>我的收藏</span><small hidden data-saved-count>0</small>
       </a>
@@ -30,11 +48,42 @@ const { directory = false } = Astro.props;
 
 <style>
   .masthead nav a { white-space: nowrap; }
+  .business-menu summary {
+    min-height: 42px; display: flex; gap: 6px; align-items: center;
+    list-style: none; white-space: nowrap; line-height: 1.3;
+  }
+  .business-menu summary::-webkit-details-marker { display: none; }
+  .business-menu summary strong {
+    font-size: 12px; color: var(--ink); background: var(--selection);
+    font-weight: 600; padding: 3px 6px; border-radius: 5px;
+  }
+  .business-menu[open] summary { color: var(--accent); }
+  .business-menu[open] summary :global(svg) { transform: rotate(180deg); }
+  .business-offer {
+    position: absolute; top: calc(100% + 6px); right: max(var(--gutter), (100% - var(--width)) / 2);
+    width: min(356px, 100% - 2 * var(--gutter)); padding: 20px; overflow-y: auto;
+    max-height: calc(100vh - var(--header-height) - 20px);
+    max-height: calc(100dvh - var(--header-height) - 20px);
+    border: 1px solid var(--line); background: var(--paper); color: var(--ink); border-radius: 14px;
+    box-shadow: 0 10px 35px rgb(0 0 0 / .14); font-size: 14px; line-height: 1.65;
+  }
+  .business-offer h2 { font-size: 16px; }
+  .offer-price { font-size: 25px; font-weight: 650; margin-top: 3px; }
+  .offer-price small { margin-left: 6px; font-size: 12px; color: var(--text); font-weight: 400; }
+  .business-offer ul { margin: 10px 0; padding: 12px 0 12px 18px; border-block: 1px solid var(--line); }
+  .business-offer li + li { margin-top: 5px; }
+  .business-offer li::marker { color: var(--accent); }
+  .offer-note, .offer-hint { font-size: 13px; color: var(--text); }
+  .masthead nav .business-link { width: 100%; margin: 15px 0 8px; justify-content: center; min-height: 42px; gap: 6px; }
+  @media (max-width: 959px) {
+    .business-menu summary { flex-direction: column; justify-content: center; gap: 1px; }
+    .business-menu summary strong { font-size: 11px; padding: 1px 4px; }
+    .business-menu summary :global(svg) { display: none; }
+  }
   @media (max-width: 699px) {
     .masthead nav { gap: 10px; font-size: 13px; }
     .masthead .official-channel :global(svg),
     .masthead .submit-link :global(svg),
-    .masthead .business-link :global(svg),
     .masthead .saved-link::before, .masthead .saved-link span, .masthead .saved-link small { display: none; }
   }
   @media (max-width: 419px) {
@@ -47,3 +96,20 @@ const { directory = false } = Astro.props;
     .masthead nav { gap: 6px; font-size: 12px; }
   }
 </style>
+
+<script>
+  const menu = document.querySelector<HTMLDetailsElement>('.business-menu');
+  if (menu) {
+    const closeOutside = (event: Event) => {
+      if (menu.open && event.target instanceof Node && !menu.contains(event.target)) menu.open = false;
+    };
+    document.addEventListener('click', closeOutside);
+    document.addEventListener('focusin', closeOutside);
+    menu.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && menu.open) {
+        menu.open = false;
+        menu.querySelector('summary')?.focus();
+      }
+    });
+  }
+</script>
