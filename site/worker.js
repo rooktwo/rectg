@@ -25,17 +25,62 @@ function dimensions(data) {
   }
 }
 
+// Only contact the published price sheet, never send visitor data.
+// An expired, missing or changed free-use statement must stop both reads and writes.
+let checkedUntil = 0;
+let allowed = false;
+async function freeUsage() {
+  if (Date.now() < checkedUntil) return allowed;
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 3500);
+  let ok = false;
+  try {
+    const response = await fetch('https://developers.cloudflare.com/analytics/analytics-engine/pricing/index.md', {
+      headers: { Accept: 'text/markdown' }, signal: controller.signal, redirect: 'error',
+      cf: { cacheTtl: 300 },
+    });
+    if (response.ok) {
+      const text = await response.text();
+      ok = text.includes('Currently, you will not be billed for your use of Workers Analytics Engine.') &&
+        text.includes('Workers Free') && text.includes('100,000 included per day') &&
+        text.includes('10,000 included per day');
+    }
+  } catch { /* Fail closed for telemetry only. */ }
+  finally { clearTimeout(timer); }
+  allowed = ok;
+  checkedUntil = Date.now() + (ok ? 600000 : 60000);
+  return allowed;
+}
+
+async function readEvent(request) {
+  const reader = request.body?.getReader();
+  if (!reader) return null;
+  const bytes = new Uint8Array(256);
+  let length = 0;
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) return dimensions(JSON.parse(new TextDecoder().decode(bytes.subarray(0, length))));
+    if (length + value.length > bytes.length) {
+      await reader.cancel();
+      return null;
+    }
+    bytes.set(value, length);
+    length += value.length;
+  }
+}
+
 async function ingest(request, env) {
   const h = request.headers;
   if (h.get('Origin') !== site || (h.has('Sec-Fetch-Site') && h.get('Sec-Fetch-Site') !== 'same-origin')) return reply(403);
   if (h.get('DNT') === '1' || h.get('Sec-GPC') === '1') return reply(204);
   if (h.get('Content-Type')?.split(';')[0] !== 'application/json') return reply(415);
   const len = Number(h.get('Content-Length'));
-  if (!Number.isInteger(len) || len < 1 || len > 256 || h.has('Content-Encoding')) return reply(413);
+  if ((h.has('Content-Length') && (!Number.isInteger(len) || len < 1 || len > 256)) || h.has('Content-Encoding')) return reply(413);
   let data;
-  try { data = dimensions(await request.json()); } catch { return reply(400); }
+  try { data = await readEvent(request); } catch { return reply(400); }
   if (!data) return reply(400);
   if (!(await env.EVENT_LIMIT.limit({ key: 'rectg-v1' })).success) return reply(429);
+  if (!await freeUsage()) return reply(503);
   const [action, source, id, category] = data;
   env.CLICKS.writeDataPoint({ indexes: [id || category], blobs: [action, source, id, category], doubles: [1] });
   return reply(204);
@@ -52,6 +97,7 @@ async function report(request, env) {
   const msg = new TextEncoder().encode((probe ? 'rectg-probe-v1:' : 'rectg-report-v1:') + stamp);
   if (!await crypto.subtle.verify({ name: 'ECDSA', hash: 'SHA-256' }, key, bytes(signature), msg)) return reply(403);
   if (!(await env.REPORT_LIMIT.limit({ key: 'summary' })).success) return reply(429);
+  if (!await freeUsage()) return reply(503);
   if (probe) {
     if (env.EVENTS_ENABLED !== '1') return reply(404);
     env.CLICKS.writeDataPoint({ indexes: ['diagnostic'], blobs: ['probe', 'oracle', '', ''], doubles: [1] });
