@@ -31,7 +31,7 @@ const defaultJsonLd = {
 const structuredData = jsonLd
   ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd])
   : [defaultJsonLd];
-const jsonLdContent = JSON.stringify(structuredData.length === 1 ? structuredData[0] : structuredData);
+const jsonLdContent = JSON.stringify(structuredData.length === 1 ? structuredData[0] : structuredData).replace(/</g, '\\u003c');
 ---
 
 <!DOCTYPE html>
@@ -44,7 +44,6 @@ const jsonLdContent = JSON.stringify(structuredData.length === 1 ? structuredDat
   <title>{title}</title>
   <meta name="title" content={title} />
   <meta name="description" content={description} />
-  <meta name="keywords" content="Telegram, TG群组, TG频道, 电报群, 电报导航, telegram中文, telegram频道, telegram群组" />
   <meta name="author" content="rectg" />
   <link rel="canonical" href={canonicalUrl} />
   <meta name="robots" content={robots} />
@@ -52,7 +51,7 @@ const jsonLdContent = JSON.stringify(structuredData.length === 1 ? structuredDat
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content={ogType} />
   <meta property="og:url" content={canonicalUrl} />
-  <meta property="og:site_name" content="rectg" />
+  <meta property="og:site_name" content="RecTG" />
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
   <meta property="og:locale" content="zh_CN" />

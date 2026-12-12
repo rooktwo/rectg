@@ -6,10 +6,16 @@ rectg 是一个中文 Telegram 频道、群组和机器人资源索引站，整�
 
 - 首页: https://www.rectg.com/
 - 分类目录: https://www.rectg.com/ 和各分类静态页面
-- 提交收录: https://github.com/jackvale/rectg/issues/new?template=channel-submission.md
-- GitHub: https://github.com/jackvale/rectg
+- 提交收录: https://github.com/rooktwo/rectg/issues/new?template=channel-submission.md
+- GitHub: https://github.com/rooktwo/rectg
 - 数据文件: https://www.rectg.com/data.json
 - Sitemap: https://www.rectg.com/sitemap.xml
+
+## 使用指南
+
+- 如何用 Telegram 跟踪开源项目、开发资讯和 Linux 更新 https://www.rectg.com/guides/open-source/
+- 在 Telegram 找远程工作，如何筛选岗位、准备技术面试 https://www.rectg.com/guides/remote-work/
+- Telegram 软件工具频道怎么选？从 App Store 限免到效率工具 https://www.rectg.com/guides/app-deals/
 
 ## 分类目录
 

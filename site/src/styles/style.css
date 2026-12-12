@@ -381,3 +381,16 @@ body:has(#topics[open]) { overflow: hidden; }
   #category-nav { display: flex; overflow-x: auto; }
   #category-nav h2,#category-nav svg,#category-nav small,#menu-btn { display: none; }
 }
+
+.guide-links { display: flex; flex-wrap: wrap; gap: 10px 22px; align-items: center; margin-top: 28px; padding-block: 18px; border-block: 1px solid var(--line); font-size: 14px; }
+.guide-links a,.guide article a { color: var(--accent); }
+.guide-links a:hover,.guide article a:hover { text-decoration: underline; }
+.wrap.guide { max-width: 780px; padding-block: 24px; overflow-wrap: anywhere; }
+.guide h1 { margin-block: 24px 12px; font-size: clamp(24px, 4vw, 32px); line-height: 1.4; }
+.guide p { line-height: 1.8; margin-block: 8px; }
+.guide-section { margin-top: 30px; }
+.guide-section h2 { font-size: 20px; margin-bottom: 12px; }
+.guide-section article { padding-block: 16px; border-top: 1px solid var(--line); }
+.guide-section h3 { margin: 0; font-size: 17px; }
+.guide-topic,.guide-notice { font-size: 14px; }
+.guide-notice { color: var(--muted); }

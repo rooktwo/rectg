@@ -1,3 +1,4 @@
+import { buildGuides, guidePath } from './src/utils/guides.js';
 import fs from 'fs';
 import path from 'path';
 
@@ -35,7 +36,8 @@ const sitemap = fs.readFileSync(sitemapPath, 'utf-8');
 const sitemapUrls = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map((match) => match[1]);
 const categoryUrls = (data.categories || []).map((category) => `${SITE_URL}/category/${encodeURIComponent(category.id)}/`);
 const detailUrls = items.map((item) => `${SITE_URL}/p/${encodeURIComponent(item.id)}/`);
-const expectedSitemapUrls = [`${SITE_URL}/`, ...categoryUrls, ...detailUrls];
+const guidePaths = buildGuides(items).map(guide => guidePath(guide.slug));
+const expectedSitemapUrls = [`${SITE_URL}/`, ...categoryUrls, ...guidePaths.map(path => SITE_URL + path), ...detailUrls];
 const missingSitemapUrls = expectedSitemapUrls.filter((url) => !sitemapUrls.includes(url));
 const llmsPath = path.resolve('public/llms.txt');
 const llms = fs.existsSync(llmsPath) ? fs.readFileSync(llmsPath, 'utf-8') : '';
@@ -70,6 +72,7 @@ function parseJsonLdFromHtml(filePath) {
 
 const jsonLdFailures = [
   existingHtmlPath('dist/index.html'),
+  ...guidePaths.map(path => existingHtmlPath('dist' + path + 'index.html')),
   ...(data.categories || []).map((category) => existingHtmlPath(
     `dist/category/${category.id}/index.html`,
     `dist/category/${encodeURIComponent(category.id)}/index.html`,

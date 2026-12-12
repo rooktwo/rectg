@@ -1,75 +1,20 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import Directory from '../../components/Directory.astro';
-import {
-  absoluteUrl,
-  categoryPath,
-  getCategoryPaths,
-  itemPath,
-  SITE_URL,
-} from '../../utils/data';
+import { categoryPath, getCategoryPaths, SITE_URL } from '../../utils/data';
+import { categoryMeta } from '../../utils/seo';
+import { directorySchema } from '../../utils/directory-schema.js';
 
 export async function getStaticPaths() {
   return getCategoryPaths();
 }
 
-const {
-  section,
-  totalItems,
-} = Astro.props;
-
+const { section } = Astro.props;
 const categoryUrl = categoryPath(section.meta.id);
-const pageTitle = `${section.meta.name} Telegram 频道和群组 - rectg`;
-const pageDescription = `rectg 收录 ${totalItems} 个${section.meta.name}相关 Telegram 中文频道和群组，包含人数、简介、详情页和 Telegram 链接。${section.meta.keywords ? `主题关键词：${section.meta.keywords}。` : ''}`;
-const categoryJsonLd = [
-  {
-    '@context': 'https://schema.org',
-    '@type': 'CollectionPage',
-    '@id': absoluteUrl(categoryUrl),
-    url: absoluteUrl(categoryUrl),
-    name: pageTitle,
-    description: pageDescription,
-    inLanguage: 'zh-CN',
-    isPartOf: { '@id': `${SITE_URL}/#website` },
-    about: {
-      '@type': 'Thing',
-      name: `${section.meta.name} Telegram 资源`,
-    },
-  },
-  {
-    '@context': 'https://schema.org',
-    '@type': 'BreadcrumbList',
-    itemListElement: [
-      {
-        '@type': 'ListItem',
-        position: 1,
-        name: '首页',
-        item: `${SITE_URL}/`,
-      },
-      {
-        '@type': 'ListItem',
-        position: 2,
-        name: section.meta.name,
-        item: absoluteUrl(categoryUrl),
-      },
-    ],
-  },
-  {
-    '@context': 'https://schema.org',
-    '@type': 'ItemList',
-    '@id': `${absoluteUrl(categoryUrl)}#items`,
-    name: `${section.meta.name} Telegram 资源列表`,
-    numberOfItems: section.items.length,
-    itemListElement: section.items.map((item, index) => ({
-      '@type': 'ListItem',
-      position: index + 1,
-      url: absoluteUrl(itemPath(item.id)),
-      name: item.title,
-    })),
-  },
-];
+const seo = categoryMeta(section);
+const categoryJsonLd = directorySchema(SITE_URL, section.meta, seo, section.items);
 ---
 
-<Layout title={pageTitle} description={pageDescription} canonicalPath={categoryUrl} jsonLd={categoryJsonLd}>
+<Layout title={seo.title} description={seo.description} canonicalPath={categoryUrl} jsonLd={categoryJsonLd}>
   <Directory activeId={section.meta.id} />
 </Layout>

@@ -1,0 +1,67 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import SiteHeader from '../../components/SiteHeader.astro';
+import SiteFooter from '../../components/SiteFooter.astro';
+import { buildDirectoryData, absoluteUrl, itemPath, categoryPath, SITE_URL } from '../../utils/data';
+import { buildGuides, guidePath } from '../../utils/guides.js';
+
+export function getStaticPaths() {
+  const guides = buildGuides(buildDirectoryData().allItems);
+  return guides.map(guide => ({
+    params: { slug: guide.slug },
+    props: { guide, others: guides.filter(other => other.slug !== guide.slug) },
+  }));
+}
+
+const { guide, others } = Astro.props;
+const path = guidePath(guide.slug);
+const url = absoluteUrl(path);
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    '@id': url,
+    url, name: guide.title, description: guide.intro, inLanguage: 'zh-CN',
+    isPartOf: { '@id': SITE_URL + '/#website' },
+    headline: guide.title,
+    articleSection: guide.sections.map(section => section.heading),
+    author: { '@type': 'Organization', name: 'RecTG', url: SITE_URL + '/' },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: '首页', item: SITE_URL + '/' },
+      { '@type': 'ListItem', position: 2, name: guide.label, item: url },
+    ],
+  },
+];
+---
+<Layout title={guide.title + ' | RecTG'} description={guide.intro} canonicalPath={path} jsonLd={jsonLd}>
+  <SiteHeader />
+  <main id="main-content" class="wrap guide">
+    <nav class="breadcrumb" aria-label="面包屑">
+      <a href="/">返回目录</a> / <span aria-current="page">{guide.label}</span>
+    </nav>
+    <h1>{guide.title}</h1>
+    <p class="description">{guide.intro}</p>
+    {guide.sections.map(section => (
+      <section class="guide-section">
+        <h2>{section.heading}</h2>
+        <p>{section.text}</p>
+        {section.links.map(({ item, note }) => (
+          <article>
+            <h3><a href={itemPath(item.id)}>{item.title}</a></h3>
+            <p>{note}</p>
+            <a class="guide-topic" href={categoryPath(item.categoryId)}>查看{item.categoryName}分类</a>
+          </article>
+        ))}
+      </section>
+    ))}
+    <p class="guide-notice">资源示例仅核对过部分文字内容。请以原始发布方的信息为准。</p>
+    {others.length > 0 && <nav class="guide-links" aria-label="其他指南">
+      {others.map(other => <a href={guidePath(other.slug)}>{other.label}</a>)}
+    </nav>}
+    <SiteFooter />
+  </main>
+</Layout>

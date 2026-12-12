@@ -38,10 +38,10 @@ const pickText = (...values) =>
 const resolvedCategoryName = pickText(categoryName, categoryFullName, '未分类');
 const categoryId = item.categoryId || resolvedCategoryName;
 const categoryHref = categoryPath(categoryId);
-const pageTitle = `${item.title} - rectg`;
-const pageDescription = item.desc
-  ? item.desc.slice(0, 120)
-  : `${item.title} 的基本信息、所属分类和 Telegram 入口。`;
+const pageTitle = item.title + ' | Telegram ' + typeName + ' · RecTG';
+const pageDescription = item.title + (username ? '（' + username + '）' : '') +
+  ' · ' + resolvedCategoryName + ' Telegram ' + typeName + '。' +
+  (item.desc?.slice(0, 110) || '查看人数、Telegram 入口和同类推荐。');
 const detailPath = itemPath(item.id);
 const detailUrl = absoluteUrl(detailPath);
 const detailJsonLd = [
@@ -53,6 +53,7 @@ const detailJsonLd = [
     name: pageTitle,
     description: pageDescription,
     inLanguage: 'zh-CN',
+    mainEntity: { '@id': detailUrl + '#resource' },
     isPartOf: { '@id': `${SITE_URL}/#website` },
   },
   {
@@ -88,11 +89,6 @@ const detailJsonLd = [
     url: item.url,
     sameAs: item.url,
     mainEntityOfPage: detailUrl,
-    additionalProperty: [
-      { '@type': 'PropertyValue', name: '类型', value: typeName },
-      { '@type': 'PropertyValue', name: '分类', value: resolvedCategoryName },
-      { '@type': 'PropertyValue', name: '人数', value: subscriberCount },
-    ],
   },
   {
     '@context': 'https://schema.org',

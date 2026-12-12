@@ -1,3 +1,4 @@
+import { directorySchema } from '../utils/directory-schema.js';
 import { portrait, telegramLabel } from './identity.js';
 import { captureSummary } from './captured-date.js';
 import PinyinMatchModule from 'pinyin-match';
@@ -176,7 +177,10 @@ function render() {
   const searchScope = section?.name || (state.section === 'saved' ? '我的收藏' : '全部收录');
   $('#active-section-title').textContent = state.q ? '搜索结果' : name;
   $('#active-section-meta').textContent = filteredItems.length;
-  $('#active-section-desc').hidden = state.section !== 'saved' || Boolean(state.q);
+  const seo = section?.seo || payload.home;
+  const intro = $('#active-section-desc');
+  intro.textContent = state.section === 'saved' ? '收藏仅保存在当前浏览器中' : seo.intro;
+  intro.hidden = Boolean(state.q);
   $('.count-hint').hidden = !filteredItems.length;
   $('#browse-all').hidden = state.section !== 'featured' || Boolean(state.q);
   $('#directory-about').hidden = state.section !== 'featured' || Boolean(state.q);
@@ -185,9 +189,22 @@ function render() {
   search.placeholder = section ? `在${section.name}中搜索…` : state.section === 'saved' ? '在收藏中搜索…' : '搜索频道、关键词或 @用户名';
   $('#clear-search-btn').hidden = !search.value;
   $('#search-shortcut').hidden = Boolean(search.value);
-  document.title = state.q ? `搜索 ${state.q} - rectg` : `${section ? `${section.name} Telegram 频道和群组` : state.section === 'featured' ? 'Telegram 中文目录' : name} - rectg`;
+  document.title = state.q ? '搜索 ' + state.q + ' | RecTG'
+    : (section || state.section === 'featured') ? seo.title : name + ' | RecTG';
   const canonical = document.querySelector('link[rel="canonical"]');
-  if (canonical) canonical.href = `https://www.rectg.com${section ? `/category/${encodeURIComponent(section.id)}/` : '/'}`;
+  const url = section ? '/category/' + encodeURIComponent(section.id) + '/' : '/';
+  if (canonical && new URL(canonical.href).pathname !== url) {
+    const site = new URL(canonical.href).origin;
+    canonical.href = site + url;
+    document.querySelectorAll('meta[name="description"],meta[property="og:description"],meta[property="twitter:description"]')
+      .forEach(tag => { tag.content = seo.description; });
+    document.querySelectorAll('meta[property="og:title"],meta[property="twitter:title"]')
+      .forEach(tag => { tag.content = seo.title; });
+    document.querySelectorAll('meta[property="og:url"],meta[property="twitter:url"]')
+      .forEach(tag => { tag.content = canonical.href; });
+    const structured = $('script[type="application/ld+json"]');
+    if (structured) structured.textContent = JSON.stringify(directorySchema(site, section, seo, section?.items || featured));
+  }
   document.querySelectorAll('[data-section]').forEach(link => {
     const selected = link.dataset.section === (state.q && state.section === 'featured' ? 'all' : state.section);
     link.classList.toggle('active', selected);
@@ -210,6 +227,8 @@ function render() {
   $('#empty-state h2').textContent = noSaved ? '还没有收藏' : '没有找到相关资源';
   $('#empty-state p').textContent = noSaved ? '点击频道旁的书签，即可在这里找到它。' : state.q ? '试试更短的关键词、拼音或 t.me 用户名。' : '这个分类暂无该类型的资源，试试其他筛选。';
   $('#empty-reset').textContent = noSaved ? '去发现频道' : '清除筛选';
+  // Preserve all server-rendered detail links on each unfiltered category page.
+  if (section && !state.q && state.type === 'all') visibleCount = Math.max(pageSize, filteredItems.length);
   renderCards();
 }
 

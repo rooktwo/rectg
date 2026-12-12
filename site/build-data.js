@@ -1,3 +1,4 @@
+import { buildGuides, guidePath } from './src/utils/guides.js';
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -292,40 +293,16 @@ function main() {
         console.log(`ℹ️ Removed ${duplicateCount} duplicate Telegram resources.`);
     }
 
-    const sourceLastmod = fs.statSync(README_PATH).mtime.toISOString().slice(0, 10);
+    // A checkout timestamp does not represent an individual page update.
+    const catalog = data.types.flatMap(type => type.categories.flatMap(category => category.items));
+    const guides = buildGuides(catalog);
     const sitemapEntries = [
-        {
-            loc: siteUrl('/'),
-            changefreq: 'daily',
-            priority: '1.0',
-        },
-        ...data.categories.map(category => ({
-            loc: categoryUrl(category.id),
-            changefreq: 'weekly',
-            priority: '0.9',
-        })),
+        siteUrl('/'),
+        ...data.categories.map(category => categoryUrl(category.id)),
+        ...guides.map(guide => siteUrl(guidePath(guide.slug))),
+        ...catalog.filter(item => item.id).map(item => itemUrl(item.id)),
     ];
-
-    data.types.forEach(t => {
-        t.categories.forEach(c => {
-            c.items.forEach(item => {
-                if (item.id) {
-                    sitemapEntries.push({
-                        loc: itemUrl(item.id),
-                        changefreq: 'weekly',
-                        priority: '0.8',
-                    });
-                }
-            });
-        });
-    });
-
-    const sitemapUrls = sitemapEntries.map(entry => `  <url>
-    <loc>${escapeXml(entry.loc)}</loc>
-    <lastmod>${sourceLastmod}</lastmod>
-    <changefreq>${entry.changefreq}</changefreq>
-    <priority>${entry.priority}</priority>
-  </url>`).join('\n');
+    const sitemapUrls = sitemapEntries.map(url => '  <url><loc>' + escapeXml(url) + '</loc></url>').join('\n');
 
     const sitemapContent = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -372,10 +349,14 @@ rectg 是一个中文 Telegram 频道、群组和机器人资源索引站，整�
 
 - 首页: ${siteUrl('/')}
 - 分类目录: ${siteUrl('/')} 和各分类静态页面
-- 提交收录: https://github.com/jackvale/rectg/issues/new?template=channel-submission.md
-- GitHub: https://github.com/jackvale/rectg
+- 提交收录: https://github.com/rooktwo/rectg/issues/new?template=channel-submission.md
+- GitHub: https://github.com/rooktwo/rectg
 - 数据文件: ${siteUrl('/data.json')}
 - Sitemap: ${siteUrl('/sitemap.xml')}
+
+## 使用指南
+
+${guides.map(guide => '- ' + guide.title + ' ' + siteUrl(guidePath(guide.slug))).join('\n')}
 
 ## 分类目录
 

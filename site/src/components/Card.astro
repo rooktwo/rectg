@@ -13,7 +13,7 @@ const { id, title, desc, url, typeName, countStr, categoryName } = item;
   <Portrait item={item} />
   <div class="card-text">
     <div class="card-header">
-      <a href={itemPath(id)} class="card-title" title={title}>{title}</a>
+      <a href={id ? itemPath(id) : undefined} class="card-title" title={title}>{title}</a>
       <button class="card-copy-btn" type="button" aria-label={`复制 ${title} 的链接`} title="复制链接" data-copy-url={url}>
         <span class="username">{telegramLabel(url)}</span>
         <Icon name="copy" size={14} />
@@ -31,6 +31,6 @@ const { id, title, desc, url, typeName, countStr, categoryName } = item;
   </div>
   <div class="card-actions">
     <button class="icon-button bookmark-button" type="button" data-bookmark={id} aria-label={`收藏 ${title}`} aria-pressed="false" title="收藏"><Icon name="bookmark" size={18} /></button>
-    <a class="icon-button card-open" href={url} target="_blank" rel="noopener noreferrer" title="在 Telegram 打开" aria-label={`在 Telegram 打开 ${title}`}><span>打开</span><Icon name="external" size={17} /></a>
+    <a class="icon-button card-open" href={url || undefined} target="_blank" rel="noopener noreferrer" title="在 Telegram 打开" aria-label={`在 Telegram 打开 ${title}`}><span>打开</span><Icon name="external" size={17} /></a>
   </div>
 </article>

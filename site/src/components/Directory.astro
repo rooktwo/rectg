@@ -1,4 +1,6 @@
 ---
+import { categoryMeta, homeMeta } from '../utils/seo';
+import { buildGuides, guidePath } from '../utils/guides.js';
 import Card from './Card.astro';
 import Icon from './Icon.astro';
 import SiteHeader from './SiteHeader.astro';
@@ -6,11 +8,13 @@ import SiteFooter from './SiteFooter.astro';
 import { buildDirectoryData, categoryPath } from '../utils/data';
 
 const { activeId = 'featured' } = Astro.props;
-const { validSections, featuredItems, totalItems, typeStats } = buildDirectoryData();
-const sections = validSections.map(({ meta, items }) => ({ ...meta, items }));
+const { allItems, validSections, featuredItems, totalItems, typeStats } = buildDirectoryData();
+const home = homeMeta(totalItems, validSections.length);
+const guides = buildGuides(allItems);
+const sections = validSections.map(group => ({ ...group.meta, items: group.items, seo: categoryMeta(group) }));
 const active = sections.find(section => section.id === activeId);
 const initialItems = active?.items || featuredItems;
-const payload = JSON.stringify({ sections, featuredIds: featuredItems.map(item => item.id) }).replace(/</g, '\\u003c');
+const payload = JSON.stringify({ home, sections, featuredIds: featuredItems.map(item => item.id) }).replace(/</g, '\\u003c');
 ---
 <SiteHeader directory />
 <div id="app" class="wrap">
@@ -70,7 +74,7 @@ const payload = JSON.stringify({ sections, featuredIds: featuredItems.map(item =
         <select id="type-select"><option value="all">全部类型</option>{typeStats.map(({ name }) => <option value={name}>{name}</option>)}</select>
         <Icon name="down" size={14} />
       </label>
-      <p id="active-section-desc" class="category-description" hidden>收藏仅保存在当前浏览器中</p>
+      <p id="active-section-desc" class="category-description">{(active?.seo || home).intro}</p>
       <div id="result-status" class="result-status" hidden>
         <span id="result-status-text"></span>
         <button id="result-clear-btn" class="text-link" type="button">清除条件</button>
@@ -90,6 +94,10 @@ const payload = JSON.stringify({ sections, featuredIds: featuredItems.map(item =
       <p class="count-hint">人数为采集时记录，点击人数可查看采集时间和审核状态。</p>
       <a id="browse-all" class="button secondary" data-section="all" href="/?c=all" hidden={Boolean(active)}>浏览全部 {totalItems} 个资源<Icon name="arrow" size={16} /></a>
     </section>
+    {guides.length > 0 && <nav class="guide-links" aria-label="使用指南">
+      <strong>使用指南</strong>
+      {guides.map(guide => <a href={guidePath(guide.slug)}>{guide.label}</a>)}
+    </nav>}
     <section class="directory-about" id="directory-about" hidden={Boolean(active)}>
       <details>
         <summary>关于 RecTG<Icon name="plus" size={16} /></summary>
