@@ -1,29 +1,26 @@
-# rectg · Telegram 中文资源目录
+# RecTG · Telegram 中文导航
 
-按主题查找公开频道与群组。网页版可搜索名称、拼音和 Telegram 地址，也可以收藏感兴趣的资源。
+**[打开网页版搜索](https://www.rectg.com/)**　·　[订阅推荐频道](https://t.me/+7S2CONxzko4yMWQx)　·　[免费提交收录](https://github.com/rooktwo/rectg/issues/new?template=channel-submission.md)　·　[反馈问题](https://github.com/rooktwo/rectg/issues)
 
-**[打开网页版](https://www.rectg.com/)**　·　[提交收录](https://github.com/rooktwo/rectg/issues/new?template=channel-submission.md)　·　[反馈问题](https://github.com/rooktwo/rectg/issues)
+按主题浏览下方目录。想找某个频道或群组？网页版支持按名称、拼音或 Telegram 链接搜索，也可以收藏常用资源。
 
-> **官方频道**　[Telegram 频道群组推荐 · @tgtuijian](https://t.me/+7S2CONxzko4yMWQx)<br>
-> 持续发现值得加入的频道与群组，附推荐理由、内容方向和活跃情况。
+**按需求找资源**　[找远程工作](https://www.rectg.com/guides/remote-work/) · [关注开源项目](https://www.rectg.com/guides/open-source/) · [找限免软件](https://www.rectg.com/guides/app-deals/)
 
-📢 **商务合作 · 20 USDT**
-
-- RecTG 首页展示 7 天
-- Telegram 频道推广 1 条（不含置顶）
-
-[💬 私信频道，咨询档期](https://t.me/tgtuijian?direct)
-
+<a id="topic-index"></a>
 ## 主题索引
 
-| 类型 | 跳到主题 |
-| --- | --- |
-| [频道](#section-channel) | [新闻快讯](#section-channel-1)　[数码科技](#section-channel-2)　[开发运维](#section-channel-3)　[信息安全](#section-channel-4)　[软件工具](#section-channel-5)<br>[网盘资源](#section-channel-6)　[影视剧集](#section-channel-7)　[音乐音频](#section-channel-8)　[动漫次元](#section-channel-9)　[游戏娱乐](#section-channel-10)<br>[科学上网](#section-channel-11)　[加密货币](#section-channel-12)　[学习阅读](#section-channel-13)　[创意设计](#section-channel-14)　[社媒搬运](#section-channel-15)<br>[生活消费](#section-channel-16)　[地区社群](#section-channel-17)　[闲聊交友](#section-channel-18)　[综合其他](#section-channel-20) |
+- **技术与工具**　[数码科技](#section-channel-2) · [开发运维](#section-channel-3) · [信息安全](#section-channel-4) · [软件工具](#section-channel-5) · [科学上网](#section-channel-11)
+- **资讯与学习**　[新闻快讯](#section-channel-1) · [学习阅读](#section-channel-13) · [创意设计](#section-channel-14) · [加密货币](#section-channel-12)
+- **资源与娱乐**　[网盘资源](#section-channel-6) · [影视剧集](#section-channel-7) · [音乐音频](#section-channel-8) · [动漫次元](#section-channel-9) · [游戏娱乐](#section-channel-10)
+- **生活与社群**　[生活消费](#section-channel-16) · [地区社群](#section-channel-17) · [闲聊交友](#section-channel-18) · [社媒搬运](#section-channel-15) · [综合其他](#section-channel-20)
 
-表中人数为采集时记录，点击用户名可在 Telegram 打开资源。
+> **商务合作 · 20 USDT**　RecTG 首页展示 7 天，Telegram 频道推广 1 条（不含置顶）。[私信频道咨询档期](https://t.me/tgtuijian?direct)  
+> 付费推广会标注「广告」，不影响免费收录和自然排序。
 
 <a id="section-channel"></a>
 ## 频道
+
+点击用户名即可在 Telegram 中打开。人数为采集时的记录，可能已变化，请以 Telegram 当前显示为准。
 
 <a id="section-channel-1"></a>
 ### 📰 新闻快讯
