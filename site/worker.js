@@ -38,7 +38,7 @@ async function freeUsage() {
   let reason = 'unavailable';
   try {
     const response = await fetch('https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/analytics/analytics-engine/pricing.mdx', {
-      headers: { Accept: 'text/plain', 'User-Agent': 'RecTG-pricing-check/1.0' }, signal: controller.signal, redirect: 'error',
+      headers: { Accept: 'text/plain', 'User-Agent': 'RecTG-pricing-check/1.0' }, signal: controller.signal, redirect: 'manual',
       cf: { cacheTtl: 300 },
     });
     reason = 'status-' + response.status;
@@ -49,7 +49,7 @@ async function freeUsage() {
         text.includes('Workers Free') && text.includes('100,000 included per day') &&
         text.includes('10,000 included per day');
     }
-  } catch { /* Fail closed for telemetry only. */ }
+  } catch (error) { reason = error.name === 'AbortError' ? 'timeout' : 'request-failed'; }
   finally { clearTimeout(timer); }
   state = ok ? 'eligible' : reason;
   allowed = ok;
