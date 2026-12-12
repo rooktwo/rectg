@@ -7,6 +7,13 @@
 > **官方频道**　[Telegram 频道群组推荐 · @tgtuijian](https://t.me/+7S2CONxzko4yMWQx)<br>
 > 持续发现值得加入的频道与群组，附推荐理由、内容方向和活跃情况。
 
+📢 **商务合作 · 20 USDT**
+
+- RecTG 首页展示 7 天
+- Telegram 频道推广 1 条（不含置顶）
+
+[💬 私信频道，咨询档期](https://t.me/tgtuijian?direct)
+
 ## 主题索引
 
 | 类型 | 跳到主题 |
