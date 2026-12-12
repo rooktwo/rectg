@@ -4,7 +4,7 @@
 
 **[打开网页版](https://www.rectg.com/)**　·　[提交收录](https://github.com/rooktwo/rectg/issues/new?template=channel-submission.md)　·　[反馈问题](https://github.com/rooktwo/rectg/issues)
 
-> **官方频道**　[Telegram 频道群组推荐 · @tgtuijian](https://t.me/tgtuijian)<br>
+> **官方频道**　[Telegram 频道群组推荐 · @tgtuijian](https://t.me/+7S2CONxzko4yMWQx)<br>
 > 持续发现值得加入的频道与群组，附推荐理由、内容方向和活跃情况。
 
 ## 主题索引

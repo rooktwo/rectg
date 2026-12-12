@@ -193,7 +193,7 @@ def render_readme(rows) -> str:
         )
 
     lines = [
-        "> 📣 **Telegram 频道群组推荐**：[关注 @tgtuijian](https://t.me/tgtuijian)<br>",
+        "> 📣 **Telegram 频道群组推荐**：[关注 @tgtuijian](https://t.me/+7S2CONxzko4yMWQx)<br>",
         "> 持续发现值得加入的频道与群组，附推荐理由、内容方向和活跃情况。",
         "",
     ]
