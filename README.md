@@ -55,9 +55,9 @@
 | Christianity Today 中文 | [@christianitytodayzh](https://t.me/christianitytodayzh) | 1,555 | 《今日基督教》的中文文章与信仰专题。 |
 
 <a id="section-channel-2"></a>
-| 中国股市财经新闻阅读 A股票 | [@astock233](https://t.me/astock233) | 7,478 | 市面上的快讯频道充斥着大量冗余。 |
+| 中国股市财经新闻阅读 A股票 | [@astock233](https://t.me/astock233) | 7,510 | 市面上的快讯频道充斥着大量冗余。 |
 
-| 彭博中文 股票财经新闻 | [@bloombergzh](https://t.me/bloombergzh) | 12,721 | 彭博新闻社（Bloomberg。 |
+| 彭博中文 股票财经新闻 | [@bloombergzh](https://t.me/bloombergzh) | 12,769 | 彭博新闻社（Bloomberg。 |
 
 | 币圈快讯 | [@btcnewsdaily](https://t.me/btcnewsdaily) | 5,073 | 币圈快讯，掌握币圈动态	。 |
 
@@ -75,9 +75,9 @@
 
 | 中国数字时代(非官方) | [@letscorp](https://t.me/letscorp) | 1,125 | 中国数字时代 (China D。 |
 
-| 纽约时报 股票财经新闻 | [@nysbsy](https://t.me/nysbsy) | 2,350 | 《纽约时报》（英文：The N。 |
+| 纽约时报 股票财经新闻 | [@nysbsy](https://t.me/nysbsy) | 2,348 | 《纽约时报》（英文：The N。 |
 
-| 透视大马 | [@themalaysianinsightcn](https://t.me/themalaysianinsightcn) | 1,809 | 《透视大马》对马来西亚政治。 |
+| 透视大马 | [@themalaysianinsightcn](https://t.me/themalaysianinsightcn) | 1,812 | 《透视大马》对马来西亚政治。 |
 
 | 台湾 中央社 香港 苹果日报 | [@ttww_rss](https://t.me/ttww_rss) | 7,125 | \[RSS全文订阅 实时更新\]	。 |
 
@@ -328,7 +328,7 @@
 | 川陀大学图书馆档案室 | [@trantor_archive](https://t.me/trantor_archive) | 941 | 川陀大学图书馆的归档编号和资料索引。 |
 
 <a id="section-channel-18"></a>
-| 2026香港天氣及風暴追擊 (Since 2017) 天佑香港。 | [@windseasonhk](https://t.me/windseasonhk) | 10,615 | #Admin專欄 會有大量主觀。 |
+| 2026香港天氣及風暴追擊 (Since 2017) 天佑香港。 | [@windseasonhk](https://t.me/windseasonhk) | 10,614 | #Admin專欄 會有大量主觀。 |
 
 ### 💬 闲聊交友
 
@@ -413,14 +413,14 @@
 | 張嘉軒分析師 | [@jia17888](https://t.me/jia17888) | 858 | 汇总美股行情、半导体行业新闻和市场分析视频。 |
 | PKM - 个人知识管理频道 | [@pkm_channel](https://t.me/pkm_channel) | 802 | 分享个人知识管理、笔记工具和学习方法。 |
 | 参考消息 | [@cankaoxiaoxi_news](https://t.me/cankaoxiaoxi_news) | 844 | 参考消息非官方发布频道。 |
-| 502云寄售 | [@fakw502](https://t.me/fakw502) | 9,228 | 负责人 - @fakw502k。 |
+| 502云寄售 | [@fakw502](https://t.me/fakw502) | 9,225 | 负责人 - @fakw502k。 |
 | 说真话的徐某人 | [@mountaintalk](https://t.me/mountaintalk) | 1,966 | 欢迎订阅油管主频道。 |
-| 信息推送 | [@push_forum](https://t.me/push_forum) | 1,660 | 聚合订阅推送	消息太多。 |
+| 信息推送 | [@push_forum](https://t.me/push_forum) | 1,658 | 聚合订阅推送	消息太多。 |
 | RTHK即時新聞 | [@rthk_new_c](https://t.me/rthk_new_c) | 48,724 | RTHK即時新聞 	RTHK。 |
-| SSONE内卷报告 | [@ssoneio](https://t.me/ssoneio) | 5,267 | You can view an。 |
+| SSONE内卷报告 | [@ssoneio](https://t.me/ssoneio) | 5,294 | You can view an。 |
 | Trump.truthsocial_中文 | [@trump_ts](https://t.me/trump_ts) | 4,287 | You can view an。 |
 | vchat闲谈 | [@v_chat_channel](https://t.me/v_chat_channel) | 1,210 | 目前发布开机通知。 |
-| 小夜美目美化 | [@xymhbnb](https://t.me/xymhbnb) | 1,729 | You can view an。 |
+| 小夜美目美化 | [@xymhbnb](https://t.me/xymhbnb) | 1,724 | You can view an。 |
 
 
 
