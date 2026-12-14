@@ -1,6 +1,6 @@
 {
   "added": [],
-  "generated_at": "2026-12-13T22:30:31.164099+00:00",
+  "generated_at": "2026-12-14T22:30:32.881519+00:00",
   "readme_sha256": "cf8fdc4be519d3727541f335b3a3e2c16de19e7c7dfeee87e3c1dc0f9c2e0511",
   "removed": [],
   "resources": {
@@ -56,13 +56,13 @@
       "countCheckedAt": "2026-11-22T18:25:58.257312+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "app_store": {
       "countCheckedAt": "2026-11-22T18:24:24.034327+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "applecooked": {
       "countCheckedAt": "2026-11-14T20:32:08.704534+00:00",
@@ -92,7 +92,7 @@
       "countCheckedAt": "2026-11-22T18:22:28.919251+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "astock233": {
       "countCheckedAt": "2026-11-29T18:36:51.764945+00:00",
@@ -1631,15 +1631,5 @@
       "reviewPending": true
     }
   },
-  "updated_counts": [
-    "astock233",
-    "bloombergzh",
-    "nysbsy",
-    "themalaysianinsightcn",
-    "windseasonhk",
-    "fakw502",
-    "push_forum",
-    "ssoneio",
-    "xymhbnb"
-  ]
+  "updated_counts": []
 }
