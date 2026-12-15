@@ -57,7 +57,7 @@
 <a id="section-channel-2"></a>
 | 中国股市财经新闻阅读 A股票 | [@astock233](https://t.me/astock233) | 7,510 | 市面上的快讯频道充斥着大量冗余。 |
 
-| 彭博中文 股票财经新闻 | [@bloombergzh](https://t.me/bloombergzh) | 12,769 | 彭博新闻社（Bloomberg。 |
+| 彭博中文 股票财经新闻 | [@bloombergzh](https://t.me/bloombergzh) | 12,839 | 彭博新闻社（Bloomberg。 |
 
 | 币圈快讯 | [@btcnewsdaily](https://t.me/btcnewsdaily) | 5,073 | 币圈快讯，掌握币圈动态	。 |
 
@@ -135,6 +135,8 @@
 | 智能講股 | [@stockintelligence](https://t.me/stockintelligence) | 2,360 | 发布股指期货行情和市场即时排行。 |
 
 <a id="section-channel-3"></a>
+| 降溫大會 | [@hktemperature](https://t.me/hktemperature) | 771 | 當香港出現酷熱或寒冷天氣。 |
+
 ### 👨‍💻 开发运维
 
 | 名称 | 链接 | 人数 | 简介 |

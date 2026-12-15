@@ -1,7 +1,9 @@
 {
-  "added": [],
-  "generated_at": "2026-12-14T22:30:32.881519+00:00",
-  "readme_sha256": "cf8fdc4be519d3727541f335b3a3e2c16de19e7c7dfeee87e3c1dc0f9c2e0511",
+  "added": [
+    "hktemperature"
+  ],
+  "generated_at": "2026-12-15T22:30:28.938618+00:00",
+  "readme_sha256": "07c71f00cb3eb701134f991f96540d66d2d63ab1ab0b1c1996b6fc42990e9988",
   "removed": [],
   "resources": {
     "abcthoughts": {
@@ -173,10 +175,10 @@
       "reviewPending": true
     },
     "bloombergzh": {
-      "countCheckedAt": "2026-12-04T21:19:51.326214+00:00",
-      "countStale": true,
+      "countCheckedAt": "2026-12-13T21:06:01.127944+00:00",
+      "countStale": false,
       "listConflict": false,
-      "reviewPending": true
+      "reviewPending": false
     },
     "botnews": {
       "countCheckedAt": "2026-11-14T18:07:37.714306+00:00",
@@ -194,7 +196,7 @@
       "countCheckedAt": "2026-11-15T18:10:46.288701+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "bunte_welt": {
       "countCheckedAt": "2026-11-14T18:08:40.511013+00:00",
@@ -260,13 +262,13 @@
       "countCheckedAt": "2026-11-15T20:35:03.588416+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "cndevdaily": {
       "countCheckedAt": "2026-11-15T20:43:38.890557+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "cnphotog_collect": {
       "countCheckedAt": "2026-11-14T18:14:49.249938+00:00",
@@ -482,6 +484,11 @@
       "countCheckedAt": "2026-11-28T07:13:06.902737+00:00",
       "countStale": true,
       "listConflict": false,
+      "reviewPending": false
+    },
+    "hktemperature": {
+      "countCheckedAt": "2026-12-14T13:12:32.822814+00:00",
+      "countStale": false,
       "reviewPending": false
     },
     "huanqiu_news": {
@@ -1631,5 +1638,7 @@
       "reviewPending": true
     }
   },
-  "updated_counts": []
+  "updated_counts": [
+    "bloombergzh"
+  ]
 }
