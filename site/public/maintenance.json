@@ -1,9 +1,11 @@
 {
   "added": [
-    "hktemperature"
+    "chinesedora",
+    "icable_news",
+    "siforex"
   ],
-  "generated_at": "2026-12-15T22:30:28.938618+00:00",
-  "readme_sha256": "07c71f00cb3eb701134f991f96540d66d2d63ab1ab0b1c1996b6fc42990e9988",
+  "generated_at": "2026-12-16T22:30:28.967808+00:00",
+  "readme_sha256": "ee5dd1966b45830d87208e1d87c64d7fa8da6f93aeada83237999bd34059b2d7",
   "removed": [],
   "resources": {
     "abcthoughts": {
@@ -246,6 +248,11 @@
       "listConflict": false,
       "reviewPending": false
     },
+    "chinesedora": {
+      "countCheckedAt": "2026-12-15T15:28:15.629679+00:00",
+      "countStale": false,
+      "reviewPending": false
+    },
     "christianitytodayzh": {
       "countCheckedAt": "2026-12-06T21:40:24.316478+00:00",
       "countStale": true,
@@ -328,7 +335,7 @@
       "countCheckedAt": "2026-11-16T18:07:54.437055+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "drawing1024": {
       "countCheckedAt": "2026-11-14T18:24:16.977063+00:00",
@@ -487,8 +494,9 @@
       "reviewPending": false
     },
     "hktemperature": {
-      "countCheckedAt": "2026-12-14T13:12:32.822814+00:00",
+      "countCheckedAt": "2026-12-16T21:25:26.142902+00:00",
       "countStale": false,
+      "listConflict": false,
       "reviewPending": false
     },
     "huanqiu_news": {
@@ -502,6 +510,11 @@
       "countStale": true,
       "listConflict": false,
       "reviewPending": true
+    },
+    "icable_news": {
+      "countCheckedAt": "2026-12-13T17:08:46.147825+00:00",
+      "countStale": false,
+      "reviewPending": false
     },
     "ijustseesee": {
       "countCheckedAt": "2026-11-18T01:00:06.836276+00:00",
@@ -925,7 +938,7 @@
     },
     "postgraduate_offer": {
       "countCheckedAt": "2026-12-09T21:21:29.951709+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": true
     },
@@ -1103,6 +1116,11 @@
       "listConflict": false,
       "reviewPending": true
     },
+    "siforex": {
+      "countCheckedAt": "2026-12-13T16:10:44.083999+00:00",
+      "countStale": false,
+      "reviewPending": false
+    },
     "sitandrelaxlab": {
       "countCheckedAt": "2026-11-14T20:05:02.808731+00:00",
       "countStale": true,
@@ -1165,7 +1183,7 @@
     },
     "stockintelligence": {
       "countCheckedAt": "2026-12-09T21:21:40.417925+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -1638,7 +1656,5 @@
       "reviewPending": true
     }
   },
-  "updated_counts": [
-    "bloombergzh"
-  ]
+  "updated_counts": []
 }
