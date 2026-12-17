@@ -137,7 +137,9 @@
 <a id="section-channel-3"></a>
 | 降溫大會 | [@hktemperature](https://t.me/hktemperature) | 771 | 當香港出現酷熱或寒冷天氣。 |
 
-| 智能講股💸SIForex EA | [@siforex](https://t.me/siforex) | 1,389 | 💸SIForex EA 24小。 |
+| 智能講股💸SIForex EA | [@siforex](https://t.me/siforex) | 1,405 | 💸SIForex EA 24小。 |
+
+| 高潮大會 | [@hkfloods](https://t.me/hkfloods) | 361 | 當潮水升至海圖基準面以上2.8。 |
 
 ### 👨‍💻 开发运维
 
@@ -425,8 +427,8 @@
 | Trump.truthsocial_中文 | [@trump_ts](https://t.me/trump_ts) | 4,287 | You can view an。 |
 | vchat闲谈 | [@v_chat_channel](https://t.me/v_chat_channel) | 1,210 | 目前发布开机通知。 |
 | 小夜美目美化 | [@xymhbnb](https://t.me/xymhbnb) | 1,724 | You can view an。 |
-| 哆啦A夢中文網 | [@chinesedora](https://t.me/chinesedora) | 627 | 讓你發現更多哆啦A夢。 |
-| 有線新聞 i-CABLE News | [@icable_news](https://t.me/icable_news) | 986 | (由第三方維護)		一手掌握有。 |
+| 哆啦A夢中文網 | [@chinesedora](https://t.me/chinesedora) | 626 | 讓你發現更多哆啦A夢。 |
+| 有線新聞 i-CABLE News | [@icable_news](https://t.me/icable_news) | 989 | (由第三方維護)		一手掌握有。 |
 
 
 

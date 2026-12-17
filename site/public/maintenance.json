@@ -1,11 +1,9 @@
 {
   "added": [
-    "chinesedora",
-    "icable_news",
-    "siforex"
+    "hkfloods"
   ],
-  "generated_at": "2026-12-16T22:30:28.967808+00:00",
-  "readme_sha256": "ee5dd1966b45830d87208e1d87c64d7fa8da6f93aeada83237999bd34059b2d7",
+  "generated_at": "2026-12-17T22:30:35.848045+00:00",
+  "readme_sha256": "85a61fca09b6be344fcb1c7f3aff53a4b4a29aedf6ce6afd7b87f8dd8e1c25a3",
   "removed": [],
   "resources": {
     "abcthoughts": {
@@ -249,8 +247,9 @@
       "reviewPending": false
     },
     "chinesedora": {
-      "countCheckedAt": "2026-12-15T15:28:15.629679+00:00",
+      "countCheckedAt": "2026-12-17T20:12:03.203786+00:00",
       "countStale": false,
+      "listConflict": false,
       "reviewPending": false
     },
     "christianitytodayzh": {
@@ -425,7 +424,7 @@
       "countCheckedAt": "2026-11-17T20:03:34.737203+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "googleplaypublic": {
       "countCheckedAt": "2026-11-14T18:41:07.598240+00:00",
@@ -493,6 +492,11 @@
       "listConflict": false,
       "reviewPending": false
     },
+    "hkfloods": {
+      "countCheckedAt": "2026-12-14T13:28:31.252776+00:00",
+      "countStale": false,
+      "reviewPending": false
+    },
     "hktemperature": {
       "countCheckedAt": "2026-12-16T21:25:26.142902+00:00",
       "countStale": false,
@@ -512,8 +516,9 @@
       "reviewPending": true
     },
     "icable_news": {
-      "countCheckedAt": "2026-12-13T17:08:46.147825+00:00",
+      "countCheckedAt": "2026-12-17T20:11:52.734340+00:00",
       "countStale": false,
+      "listConflict": false,
       "reviewPending": false
     },
     "ijustseesee": {
@@ -1117,8 +1122,9 @@
       "reviewPending": true
     },
     "siforex": {
-      "countCheckedAt": "2026-12-13T16:10:44.083999+00:00",
+      "countCheckedAt": "2026-12-16T21:58:01.802343+00:00",
       "countStale": false,
+      "listConflict": false,
       "reviewPending": false
     },
     "sitandrelaxlab": {
@@ -1635,7 +1641,7 @@
       "countCheckedAt": "2026-11-21T21:57:04.458571+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "zhihuribao_rss": {
       "countCheckedAt": "2026-11-14T21:08:31.119143+00:00",
@@ -1656,5 +1662,9 @@
       "reviewPending": true
     }
   },
-  "updated_counts": []
+  "updated_counts": [
+    "siforex",
+    "chinesedora",
+    "icable_news"
+  ]
 }
