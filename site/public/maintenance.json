@@ -1,9 +1,9 @@
 {
   "added": [
-    "hkfloods"
+    "yipee88"
   ],
-  "generated_at": "2026-12-17T22:30:35.848045+00:00",
-  "readme_sha256": "85a61fca09b6be344fcb1c7f3aff53a4b4a29aedf6ce6afd7b87f8dd8e1c25a3",
+  "generated_at": "2026-12-18T22:30:27.960777+00:00",
+  "readme_sha256": "e2a756dd6e2df277d860a0af7b055a4f5f5b9068d28151186ea365c295d28238",
   "removed": [],
   "resources": {
     "abcthoughts": {
@@ -493,8 +493,9 @@
       "reviewPending": false
     },
     "hkfloods": {
-      "countCheckedAt": "2026-12-14T13:28:31.252776+00:00",
+      "countCheckedAt": "2026-12-17T20:12:24.170312+00:00",
       "countStale": false,
+      "listConflict": false,
       "reviewPending": false
     },
     "hktemperature": {
@@ -1601,6 +1602,11 @@
       "listConflict": false,
       "reviewPending": false
     },
+    "yipee88": {
+      "countCheckedAt": "2026-12-18T02:48:14.719824+00:00",
+      "countStale": false,
+      "reviewPending": false
+    },
     "yitianshijie": {
       "countCheckedAt": "2026-11-19T20:00:29.205427+00:00",
       "countStale": true,
@@ -1662,9 +1668,5 @@
       "reviewPending": true
     }
   },
-  "updated_counts": [
-    "siforex",
-    "chinesedora",
-    "icable_news"
-  ]
+  "updated_counts": []
 }
