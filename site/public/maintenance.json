@@ -1,9 +1,9 @@
 {
   "added": [
-    "yipee88"
+    "mindiworldnews"
   ],
-  "generated_at": "2026-12-18T22:30:27.960777+00:00",
-  "readme_sha256": "e2a756dd6e2df277d860a0af7b055a4f5f5b9068d28151186ea365c295d28238",
+  "generated_at": "2026-12-19T22:30:39.110748+00:00",
+  "readme_sha256": "68abdf0615428ccde15f23a089234b3afe7f3abca839891d5b00ab74fb500956",
   "removed": [],
   "resources": {
     "abcthoughts": {
@@ -142,7 +142,7 @@
       "countCheckedAt": "2026-11-19T20:39:10.266056+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "beautifultgtheme": {
       "countCheckedAt": "2026-11-14T18:02:54.045546+00:00",
@@ -484,7 +484,7 @@
       "countCheckedAt": "2026-11-19T20:03:18.020924+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "hk_traffic_news": {
       "countCheckedAt": "2026-11-28T07:13:06.902737+00:00",
@@ -634,7 +634,7 @@
       "countCheckedAt": "2026-11-19T18:34:54.826653+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "ksc666": {
       "countCheckedAt": "2026-11-14T18:59:00.413038+00:00",
@@ -755,6 +755,11 @@
       "countStale": true,
       "listConflict": false,
       "reviewPending": true
+    },
+    "mindiworldnews": {
+      "countCheckedAt": "2026-12-18T17:58:17.209101+00:00",
+      "countStale": false,
+      "reviewPending": false
     },
     "misakatech": {
       "countCheckedAt": "2026-11-15T19:02:06.032385+00:00",
@@ -1166,7 +1171,7 @@
     },
     "ssoneio": {
       "countCheckedAt": "2026-12-12T20:35:47.746449+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -1603,15 +1608,16 @@
       "reviewPending": false
     },
     "yipee88": {
-      "countCheckedAt": "2026-12-18T02:48:14.719824+00:00",
+      "countCheckedAt": "2026-12-18T19:28:07.027252+00:00",
       "countStale": false,
+      "listConflict": false,
       "reviewPending": false
     },
     "yitianshijie": {
       "countCheckedAt": "2026-11-19T20:00:29.205427+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "ywtrzm": {
       "countCheckedAt": null,

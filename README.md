@@ -431,6 +431,8 @@
 | 小夜美目美化 | [@xymhbnb](https://t.me/xymhbnb) | 1,724 | You can view an。 |
 | 哆啦A夢中文網 | [@chinesedora](https://t.me/chinesedora) | 626 | 讓你發現更多哆啦A夢。 |
 | 有線新聞 i-CABLE News | [@icable_news](https://t.me/icable_news) | 989 | (由第三方維護)		一手掌握有。 |
+| 敏迪選讀 | [@mindiworldnews](https://t.me/mindiworldnews) | 3,341 | 手機裡的國際新聞台。 |
+
 
 
 
