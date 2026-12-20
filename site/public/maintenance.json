@@ -1,9 +1,13 @@
 {
   "added": [
-    "mindiworldnews"
+    "backpackerscomtw",
+    "onepiecexxx",
+    "sci_feed",
+    "technews_tw",
+    "ustv_stock"
   ],
-  "generated_at": "2026-12-19T22:30:39.110748+00:00",
-  "readme_sha256": "68abdf0615428ccde15f23a089234b3afe7f3abca839891d5b00ab74fb500956",
+  "generated_at": "2026-12-20T22:30:30.084514+00:00",
+  "readme_sha256": "aa4a0b3b59108449fe7cc46e6c35c25046a70905d5558a46dd4ef2a3e24d80de",
   "removed": [],
   "resources": {
     "abcthoughts": {
@@ -120,6 +124,11 @@
       "listConflict": true,
       "reviewPending": true
     },
+    "backpackerscomtw": {
+      "countCheckedAt": "2026-12-19T10:32:33.074754+00:00",
+      "countStale": false,
+      "reviewPending": false
+    },
     "baipiaozy": {
       "countCheckedAt": "2026-11-14T18:01:51.003635+00:00",
       "countStale": true,
@@ -176,7 +185,7 @@
     },
     "bloombergzh": {
       "countCheckedAt": "2026-12-13T21:06:01.127944+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -214,7 +223,7 @@
       "countCheckedAt": "2026-11-20T02:37:09.177036+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "cankaoxiaoxi_news": {
       "countCheckedAt": "2026-11-28T04:52:17.682471+00:00",
@@ -244,7 +253,7 @@
       "countCheckedAt": "2026-11-20T03:07:09.549155+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "chinesedora": {
       "countCheckedAt": "2026-12-17T20:12:03.203786+00:00",
@@ -298,7 +307,7 @@
       "countCheckedAt": "2026-11-20T03:19:48.878508+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "daily5kong": {
       "countCheckedAt": "2026-11-16T18:03:32.468148+00:00",
@@ -757,8 +766,9 @@
       "reviewPending": true
     },
     "mindiworldnews": {
-      "countCheckedAt": "2026-12-18T17:58:17.209101+00:00",
+      "countCheckedAt": "2026-12-20T21:29:12.324496+00:00",
       "countStale": false,
+      "listConflict": false,
       "reviewPending": false
     },
     "misakatech": {
@@ -849,6 +859,11 @@
       "countCheckedAt": "2026-12-06T21:43:54.322407+00:00",
       "countStale": true,
       "listConflict": false,
+      "reviewPending": false
+    },
+    "onepiecexxx": {
+      "countCheckedAt": "2026-12-18T14:48:14.871755+00:00",
+      "countStale": false,
       "reviewPending": false
     },
     "openwrt_flippy": {
@@ -1085,6 +1100,11 @@
       "listConflict": false,
       "reviewPending": true
     },
+    "sci_feed": {
+      "countCheckedAt": "2026-12-19T22:30:05.436853+00:00",
+      "countStale": false,
+      "reviewPending": false
+    },
     "science": {
       "countCheckedAt": "2026-11-14T19:59:16.149788+00:00",
       "countStale": true,
@@ -1246,6 +1266,11 @@
       "countStale": true,
       "listConflict": false,
       "reviewPending": true
+    },
+    "technews_tw": {
+      "countCheckedAt": "2026-12-18T07:58:14.598811+00:00",
+      "countStale": false,
+      "reviewPending": false
     },
     "telebookstall": {
       "countCheckedAt": "2026-11-14T20:15:48.408128+00:00",
@@ -1437,7 +1462,7 @@
       "countCheckedAt": "2026-11-20T21:31:40.001535+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "tsecrecord": {
       "countCheckedAt": "2026-11-14T20:37:03.793489+00:00",
@@ -1497,6 +1522,11 @@
       "countCheckedAt": "2026-11-24T19:15:42.924312+00:00",
       "countStale": true,
       "listConflict": false,
+      "reviewPending": false
+    },
+    "ustv_stock": {
+      "countCheckedAt": "2026-12-20T02:04:48.661134+00:00",
+      "countStale": false,
       "reviewPending": false
     },
     "v_chat_channel": {
@@ -1635,7 +1665,7 @@
       "countCheckedAt": "2026-11-20T10:35:16.760421+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "zh_video": {
       "countCheckedAt": "2026-11-28T18:52:23.388323+00:00",

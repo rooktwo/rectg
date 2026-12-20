@@ -143,6 +143,10 @@
 
 | 三嘻行動哇 Yipee! | [@yipee88](https://t.me/yipee88) | 2,617 | 綜合3C科技，交通工具。 |
 
+| 生物医学科技前线 | [@sci_feed](https://t.me/sci_feed) | 656 | 看看这世界生物医学科学又进步了。 |
+
+| TechNews 科技新報 | [@technews_tw](https://t.me/technews_tw) | 5,501 | 這裡是科技新報官方 Teleg。 |
+
 ### 👨‍💻 开发运维
 
 | 名称 | 链接 | 人数 | 简介 |
@@ -432,6 +436,12 @@
 | 哆啦A夢中文網 | [@chinesedora](https://t.me/chinesedora) | 626 | 讓你發現更多哆啦A夢。 |
 | 有線新聞 i-CABLE News | [@icable_news](https://t.me/icable_news) | 989 | (由第三方維護)		一手掌握有。 |
 | 敏迪選讀 | [@mindiworldnews](https://t.me/mindiworldnews) | 3,341 | 手機裡的國際新聞台。 |
+| 背包客棧 | [@backpackerscomtw](https://t.me/backpackerscomtw) | 4,125 | 最大的中文旅遊社群。 |
+| 🏴‍☠️草帽海賊大聲說🏴‍☠️ https://t.me/OnePieceXxX | [@onepiecexxx](https://t.me/onepiecexxx) | 1,349 | 分享連結 		🏴‍☠️草帽海賊。 |
+| 非凡新聞-台股即時動態 | [@ustv_stock](https://t.me/ustv_stock) | 5,340 | 大家好。 |
+
+
+
 
 
 
