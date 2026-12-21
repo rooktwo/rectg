@@ -145,7 +145,9 @@
 
 | 生物医学科技前线 | [@sci_feed](https://t.me/sci_feed) | 656 | 看看这世界生物医学科学又进步了。 |
 
-| TechNews 科技新報 | [@technews_tw](https://t.me/technews_tw) | 5,501 | 這裡是科技新報官方 Teleg。 |
+| TechNews 科技新報 | [@technews_tw](https://t.me/technews_tw) | 5,503 | 這裡是科技新報官方 Teleg。 |
+
+| 巴哈姆特GNN🎮 | [@gamer_tw_gnn](https://t.me/gamer_tw_gnn) | 767 | 巴哈姆特遊戲新聞資訊	#遊戲。 |
 
 ### 👨‍💻 开发运维
 
@@ -304,6 +306,8 @@
 | Suzy & Sansa | [@sweet_kartoshka](https://t.me/sweet_kartoshka) | 103 | 记录 Suzy 和 Sansa 两只猫的日常。 |
 
 <a id="section-channel-15"></a>
+| 柏立社 GloNews Room | [@glonewsroom](https://t.me/glonewsroom) | 472 | 🎥 始於 2017 年。 |
+
 ### 📡 社媒搬运
 
 | 名称 | 链接 | 人数 | 简介 |
@@ -436,9 +440,11 @@
 | 哆啦A夢中文網 | [@chinesedora](https://t.me/chinesedora) | 626 | 讓你發現更多哆啦A夢。 |
 | 有線新聞 i-CABLE News | [@icable_news](https://t.me/icable_news) | 989 | (由第三方維護)		一手掌握有。 |
 | 敏迪選讀 | [@mindiworldnews](https://t.me/mindiworldnews) | 3,341 | 手機裡的國際新聞台。 |
-| 背包客棧 | [@backpackerscomtw](https://t.me/backpackerscomtw) | 4,125 | 最大的中文旅遊社群。 |
+| 背包客棧 | [@backpackerscomtw](https://t.me/backpackerscomtw) | 4,127 | 最大的中文旅遊社群。 |
 | 🏴‍☠️草帽海賊大聲說🏴‍☠️ https://t.me/OnePieceXxX | [@onepiecexxx](https://t.me/onepiecexxx) | 1,349 | 分享連結 		🏴‍☠️草帽海賊。 |
-| 非凡新聞-台股即時動態 | [@ustv_stock](https://t.me/ustv_stock) | 5,340 | 大家好。 |
+| 非凡新聞-台股即時動態 | [@ustv_stock](https://t.me/ustv_stock) | 5,335 | 大家好。 |
+| 財經新聞頻道 | [@tw_economic_news](https://t.me/tw_economic_news) | 1,513 | 定時更新台灣財經新聞。 |
+
 
 
 

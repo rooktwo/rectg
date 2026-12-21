@@ -1,13 +1,11 @@
 {
   "added": [
-    "backpackerscomtw",
-    "onepiecexxx",
-    "sci_feed",
-    "technews_tw",
-    "ustv_stock"
+    "gamer_tw_gnn",
+    "glonewsroom",
+    "tw_economic_news"
   ],
-  "generated_at": "2026-12-20T22:30:30.084514+00:00",
-  "readme_sha256": "aa4a0b3b59108449fe7cc46e6c35c25046a70905d5558a46dd4ef2a3e24d80de",
+  "generated_at": "2026-12-21T22:30:38.924066+00:00",
+  "readme_sha256": "3871e2951b5d5ed72a1b60cfd069f3a16dc9ff6db26d65608a1edc91a8ab51bb",
   "removed": [],
   "resources": {
     "abcthoughts": {
@@ -125,8 +123,9 @@
       "reviewPending": true
     },
     "backpackerscomtw": {
-      "countCheckedAt": "2026-12-19T10:32:33.074754+00:00",
+      "countCheckedAt": "2026-12-20T21:30:15.307012+00:00",
       "countStale": false,
+      "listConflict": false,
       "reviewPending": false
     },
     "baipiaozy": {
@@ -411,6 +410,11 @@
       "listConflict": false,
       "reviewPending": true
     },
+    "gamer_tw_gnn": {
+      "countCheckedAt": "2026-12-19T05:26:51.960592+00:00",
+      "countStale": false,
+      "reviewPending": false
+    },
     "gaokaocountdown": {
       "countCheckedAt": "2026-12-06T02:31:56.563312+00:00",
       "countStale": true,
@@ -428,6 +432,11 @@
       "countStale": true,
       "listConflict": true,
       "reviewPending": true
+    },
+    "glonewsroom": {
+      "countCheckedAt": "2026-12-20T20:19:04.106105+00:00",
+      "countStale": false,
+      "reviewPending": false
     },
     "golden_wind_news": {
       "countCheckedAt": "2026-11-17T20:03:34.737203+00:00",
@@ -862,8 +871,9 @@
       "reviewPending": false
     },
     "onepiecexxx": {
-      "countCheckedAt": "2026-12-18T14:48:14.871755+00:00",
+      "countCheckedAt": "2026-12-20T21:30:25.786723+00:00",
       "countStale": false,
+      "listConflict": false,
       "reviewPending": false
     },
     "openwrt_flippy": {
@@ -1103,6 +1113,7 @@
     "sci_feed": {
       "countCheckedAt": "2026-12-19T22:30:05.436853+00:00",
       "countStale": false,
+      "listConflict": false,
       "reviewPending": false
     },
     "science": {
@@ -1268,8 +1279,9 @@
       "reviewPending": true
     },
     "technews_tw": {
-      "countCheckedAt": "2026-12-18T07:58:14.598811+00:00",
+      "countCheckedAt": "2026-12-20T21:30:04.831707+00:00",
       "countStale": false,
+      "listConflict": false,
       "reviewPending": false
     },
     "telebookstall": {
@@ -1476,6 +1488,11 @@
       "listConflict": false,
       "reviewPending": false
     },
+    "tw_economic_news": {
+      "countCheckedAt": "2026-12-20T01:53:25.700331+00:00",
+      "countStale": false,
+      "reviewPending": false
+    },
     "twitter_translate": {
       "countCheckedAt": "2026-11-14T20:38:48.577371+00:00",
       "countStale": true,
@@ -1525,8 +1542,9 @@
       "reviewPending": false
     },
     "ustv_stock": {
-      "countCheckedAt": "2026-12-20T02:04:48.661134+00:00",
+      "countCheckedAt": "2026-12-20T21:30:46.735445+00:00",
       "countStale": false,
+      "listConflict": false,
       "reviewPending": false
     },
     "v_chat_channel": {
@@ -1704,5 +1722,9 @@
       "reviewPending": true
     }
   },
-  "updated_counts": []
+  "updated_counts": [
+    "technews_tw",
+    "backpackerscomtw",
+    "ustv_stock"
+  ]
 }
