@@ -1,11 +1,9 @@
 {
   "added": [
-    "gamer_tw_gnn",
-    "glonewsroom",
-    "tw_economic_news"
+    "weathersafe"
   ],
-  "generated_at": "2026-12-21T22:30:38.924066+00:00",
-  "readme_sha256": "3871e2951b5d5ed72a1b60cfd069f3a16dc9ff6db26d65608a1edc91a8ab51bb",
+  "generated_at": "2026-12-22T22:30:33.422610+00:00",
+  "readme_sha256": "f4b9f412eb3b6fba69bb625f176adb6292eba0da7b4ae03ec022a9e88069115b",
   "removed": [],
   "resources": {
     "abcthoughts": {
@@ -411,8 +409,9 @@
       "reviewPending": true
     },
     "gamer_tw_gnn": {
-      "countCheckedAt": "2026-12-19T05:26:51.960592+00:00",
+      "countCheckedAt": "2026-12-22T19:59:51.505653+00:00",
       "countStale": false,
+      "listConflict": false,
       "reviewPending": false
     },
     "gaokaocountdown": {
@@ -434,8 +433,9 @@
       "reviewPending": true
     },
     "glonewsroom": {
-      "countCheckedAt": "2026-12-20T20:19:04.106105+00:00",
+      "countCheckedAt": "2026-12-22T21:02:07.227355+00:00",
       "countStale": false,
+      "listConflict": false,
       "reviewPending": false
     },
     "golden_wind_news": {
@@ -1111,7 +1111,7 @@
       "reviewPending": true
     },
     "sci_feed": {
-      "countCheckedAt": "2026-12-19T22:30:05.436853+00:00",
+      "countCheckedAt": "2026-12-22T19:43:50.741268+00:00",
       "countStale": false,
       "listConflict": false,
       "reviewPending": false
@@ -1489,8 +1489,9 @@
       "reviewPending": false
     },
     "tw_economic_news": {
-      "countCheckedAt": "2026-12-20T01:53:25.700331+00:00",
+      "countCheckedAt": "2026-12-22T19:58:46.513716+00:00",
       "countStale": false,
+      "listConflict": false,
       "reviewPending": false
     },
     "twitter_translate": {
@@ -1564,6 +1565,11 @@
       "countStale": true,
       "listConflict": false,
       "reviewPending": true
+    },
+    "weathersafe": {
+      "countCheckedAt": "2026-12-20T02:39:29.604908+00:00",
+      "countStale": false,
+      "reviewPending": false
     },
     "weeklyfreeepicgames": {
       "countCheckedAt": "2026-11-14T20:49:10.503221+00:00",
@@ -1723,8 +1729,9 @@
     }
   },
   "updated_counts": [
-    "technews_tw",
-    "backpackerscomtw",
-    "ustv_stock"
+    "sci_feed",
+    "gamer_tw_gnn",
+    "glonewsroom",
+    "tw_economic_news"
   ]
 }

@@ -143,11 +143,13 @@
 
 | 三嘻行動哇 Yipee! | [@yipee88](https://t.me/yipee88) | 2,617 | 綜合3C科技，交通工具。 |
 
-| 生物医学科技前线 | [@sci_feed](https://t.me/sci_feed) | 656 | 看看这世界生物医学科学又进步了。 |
+| 生物医学科技前线 | [@sci_feed](https://t.me/sci_feed) | 655 | 看看这世界生物医学科学又进步了。 |
 
 | TechNews 科技新報 | [@technews_tw](https://t.me/technews_tw) | 5,503 | 這裡是科技新報官方 Teleg。 |
 
-| 巴哈姆特GNN🎮 | [@gamer_tw_gnn](https://t.me/gamer_tw_gnn) | 767 | 巴哈姆特遊戲新聞資訊	#遊戲。 |
+| 巴哈姆特GNN🎮 | [@gamer_tw_gnn](https://t.me/gamer_tw_gnn) | 768 | 巴哈姆特遊戲新聞資訊	#遊戲。 |
+
+| WeatherSafe 天氣倍安心 | [@weathersafe](https://t.me/weathersafe) | 330 | 「WeatherSafe天氣倍。 |
 
 ### 👨‍💻 开发运维
 
@@ -306,7 +308,7 @@
 | Suzy & Sansa | [@sweet_kartoshka](https://t.me/sweet_kartoshka) | 103 | 记录 Suzy 和 Sansa 两只猫的日常。 |
 
 <a id="section-channel-15"></a>
-| 柏立社 GloNews Room | [@glonewsroom](https://t.me/glonewsroom) | 472 | 🎥 始於 2017 年。 |
+| 柏立社 GloNews Room | [@glonewsroom](https://t.me/glonewsroom) | 471 | 🎥 始於 2017 年。 |
 
 ### 📡 社媒搬运
 
@@ -443,7 +445,7 @@
 | 背包客棧 | [@backpackerscomtw](https://t.me/backpackerscomtw) | 4,127 | 最大的中文旅遊社群。 |
 | 🏴‍☠️草帽海賊大聲說🏴‍☠️ https://t.me/OnePieceXxX | [@onepiecexxx](https://t.me/onepiecexxx) | 1,349 | 分享連結 		🏴‍☠️草帽海賊。 |
 | 非凡新聞-台股即時動態 | [@ustv_stock](https://t.me/ustv_stock) | 5,335 | 大家好。 |
-| 財經新聞頻道 | [@tw_economic_news](https://t.me/tw_economic_news) | 1,513 | 定時更新台灣財經新聞。 |
+| 財經新聞頻道 | [@tw_economic_news](https://t.me/tw_economic_news) | 1,514 | 定時更新台灣財經新聞。 |
 
 
 
