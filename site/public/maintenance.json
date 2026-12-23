@@ -1,9 +1,7 @@
 {
-  "added": [
-    "weathersafe"
-  ],
-  "generated_at": "2026-12-22T22:30:33.422610+00:00",
-  "readme_sha256": "f4b9f412eb3b6fba69bb625f176adb6292eba0da7b4ae03ec022a9e88069115b",
+  "added": [],
+  "generated_at": "2026-12-23T22:30:34.240421+00:00",
+  "readme_sha256": "f5c34aeadf92b4669f2a9300f5d0f52a304e353918c0168aae12ccbd7f23d068",
   "removed": [],
   "resources": {
     "abcthoughts": {
@@ -484,7 +482,7 @@
       "countCheckedAt": "2026-11-23T18:07:56.225526+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "hearrain": {
       "countCheckedAt": "2026-11-14T18:46:13.454899+00:00",
@@ -518,7 +516,7 @@
     },
     "hktemperature": {
       "countCheckedAt": "2026-12-16T21:25:26.142902+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -886,7 +884,7 @@
       "countCheckedAt": "2026-11-23T18:08:17.144521+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "otp_channel": {
       "countCheckedAt": "2026-11-14T19:31:13.243820+00:00",
@@ -1066,7 +1064,7 @@
       "countCheckedAt": "2026-12-01T18:49:05.319359+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "rthk_new_c": {
       "countCheckedAt": "2026-11-29T05:22:08.005164+00:00",
@@ -1160,7 +1158,7 @@
     },
     "siforex": {
       "countCheckedAt": "2026-12-16T21:58:01.802343+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -1462,7 +1460,7 @@
       "countCheckedAt": "2026-11-23T19:17:54.593707+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "trendingstickers": {
       "countCheckedAt": "2026-11-14T20:36:32.383213+00:00",
@@ -1540,7 +1538,7 @@
       "countCheckedAt": "2026-11-24T19:15:42.924312+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "ustv_stock": {
       "countCheckedAt": "2026-12-20T21:30:46.735445+00:00",
@@ -1567,8 +1565,9 @@
       "reviewPending": true
     },
     "weathersafe": {
-      "countCheckedAt": "2026-12-20T02:39:29.604908+00:00",
+      "countCheckedAt": "2026-12-22T21:03:32.362583+00:00",
       "countStale": false,
+      "listConflict": false,
       "reviewPending": false
     },
     "weeklyfreeepicgames": {
@@ -1729,9 +1728,6 @@
     }
   },
   "updated_counts": [
-    "sci_feed",
-    "gamer_tw_gnn",
-    "glonewsroom",
-    "tw_economic_news"
+    "weathersafe"
   ]
 }

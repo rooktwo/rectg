@@ -149,7 +149,7 @@
 
 | 巴哈姆特GNN🎮 | [@gamer_tw_gnn](https://t.me/gamer_tw_gnn) | 768 | 巴哈姆特遊戲新聞資訊	#遊戲。 |
 
-| WeatherSafe 天氣倍安心 | [@weathersafe](https://t.me/weathersafe) | 330 | 「WeatherSafe天氣倍。 |
+| WeatherSafe 天氣倍安心 | [@weathersafe](https://t.me/weathersafe) | 331 | 「WeatherSafe天氣倍。 |
 
 ### 👨‍💻 开发运维
 
