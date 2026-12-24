@@ -1,7 +1,10 @@
 {
-  "added": [],
-  "generated_at": "2026-12-23T22:30:34.240421+00:00",
-  "readme_sha256": "f5c34aeadf92b4669f2a9300f5d0f52a304e353918c0168aae12ccbd7f23d068",
+  "added": [
+    "qna25",
+    "yehpopsci"
+  ],
+  "generated_at": "2026-12-24T22:30:27.903745+00:00",
+  "readme_sha256": "4d64625e9a4a1b9a1ed4c36ce5ed4bab58d0de6a2c9e94ac1ff0fbdd37e989ad",
   "removed": [],
   "resources": {
     "abcthoughts": {
@@ -252,7 +255,7 @@
     },
     "chinesedora": {
       "countCheckedAt": "2026-12-17T20:12:03.203786+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -510,7 +513,7 @@
     },
     "hkfloods": {
       "countCheckedAt": "2026-12-17T20:12:24.170312+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -534,7 +537,7 @@
     },
     "icable_news": {
       "countCheckedAt": "2026-12-17T20:11:52.734340+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -1023,6 +1026,11 @@
       "countStale": true,
       "listConflict": false,
       "reviewPending": true
+    },
+    "qna25": {
+      "countCheckedAt": "2026-12-21T21:51:48.386422+00:00",
+      "countStale": false,
+      "reviewPending": false
     },
     "quanxnews": {
       "countCheckedAt": "2026-11-14T19:49:49.372903+00:00",
@@ -1642,6 +1650,11 @@
       "listConflict": false,
       "reviewPending": false
     },
+    "yehpopsci": {
+      "countCheckedAt": "2026-12-22T04:27:18.267551+00:00",
+      "countStale": false,
+      "reviewPending": false
+    },
     "yeqingjie_gjg666": {
       "countCheckedAt": "2026-11-14T21:03:14.364108+00:00",
       "countStale": true,
@@ -1727,7 +1740,5 @@
       "reviewPending": true
     }
   },
-  "updated_counts": [
-    "weathersafe"
-  ]
+  "updated_counts": []
 }
