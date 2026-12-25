@@ -1,10 +1,7 @@
 {
-  "added": [
-    "qna25",
-    "yehpopsci"
-  ],
-  "generated_at": "2026-12-24T22:30:27.903745+00:00",
-  "readme_sha256": "4d64625e9a4a1b9a1ed4c36ce5ed4bab58d0de6a2c9e94ac1ff0fbdd37e989ad",
+  "added": [],
+  "generated_at": "2026-12-25T22:30:43.317399+00:00",
+  "readme_sha256": "f298bd3b4677d69cf60ae370e0a53e2a4825fd61e3707439eda2c21162f49af0",
   "removed": [],
   "resources": {
     "abcthoughts": {
@@ -269,7 +266,7 @@
       "countCheckedAt": "2026-11-26T18:39:31.581584+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "cnbeta_com": {
       "countCheckedAt": "2026-11-15T20:35:03.588416+00:00",
@@ -1028,8 +1025,9 @@
       "reviewPending": true
     },
     "qna25": {
-      "countCheckedAt": "2026-12-21T21:51:48.386422+00:00",
+      "countCheckedAt": "2026-12-24T19:32:17.889016+00:00",
       "countStale": false,
+      "listConflict": false,
       "reviewPending": false
     },
     "quanxnews": {
@@ -1108,7 +1106,7 @@
       "countCheckedAt": "2026-11-26T18:39:10.459202+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "saltplayerupdate": {
       "countCheckedAt": "2026-11-14T19:58:55.216757+00:00",
@@ -1432,7 +1430,7 @@
       "countCheckedAt": "2026-11-25T18:03:56.352695+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "timehorizonx": {
       "countCheckedAt": "2026-11-15T19:00:30.338740+00:00",
@@ -1600,7 +1598,7 @@
       "countCheckedAt": "2026-11-25T18:03:35.348192+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "wolleynews": {
       "countCheckedAt": "2026-11-14T20:52:19.747683+00:00",
@@ -1651,8 +1649,9 @@
       "reviewPending": false
     },
     "yehpopsci": {
-      "countCheckedAt": "2026-12-22T04:27:18.267551+00:00",
+      "countCheckedAt": "2026-12-25T18:57:41.407150+00:00",
       "countStale": false,
+      "listConflict": false,
       "reviewPending": false
     },
     "yeqingjie_gjg666": {
@@ -1675,7 +1674,7 @@
     },
     "yipee88": {
       "countCheckedAt": "2026-12-18T19:28:07.027252+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -1740,5 +1739,7 @@
       "reviewPending": true
     }
   },
-  "updated_counts": []
+  "updated_counts": [
+    "qna25"
+  ]
 }
