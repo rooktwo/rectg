@@ -1,7 +1,9 @@
 {
-  "added": [],
-  "generated_at": "2026-12-25T22:30:43.317399+00:00",
-  "readme_sha256": "f298bd3b4677d69cf60ae370e0a53e2a4825fd61e3707439eda2c21162f49af0",
+  "added": [
+    "ingressbeijing"
+  ],
+  "generated_at": "2026-12-26T22:30:36.447394+00:00",
+  "readme_sha256": "3286c5d3dd4a54744386e140d0c9f5b3ab424a53cca0ad9d4e8930c130ba5c4a",
   "removed": [],
   "resources": {
     "abcthoughts": {
@@ -164,7 +166,7 @@
       "countCheckedAt": "2026-11-26T18:40:03.031142+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "billchenla": {
       "countCheckedAt": "2026-11-14T18:05:21.227196+00:00",
@@ -380,7 +382,7 @@
       "countCheckedAt": "2026-11-27T18:42:30.906989+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "fanren4k": {
       "countCheckedAt": "2026-11-14T12:51:32.918111+00:00",
@@ -556,6 +558,11 @@
       "listConflict": false,
       "reviewPending": true
     },
+    "ingressbeijing": {
+      "countCheckedAt": "2026-12-20T15:43:38.785257+00:00",
+      "countStale": false,
+      "reviewPending": false
+    },
     "ingresschinese": {
       "countCheckedAt": "2026-11-14T18:50:57.440884+00:00",
       "countStale": true,
@@ -584,7 +591,7 @@
       "countCheckedAt": "2026-11-26T18:39:42.054021+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "jia17888": {
       "countCheckedAt": "2026-12-05T20:04:47.810283+00:00",
@@ -1739,7 +1746,5 @@
       "reviewPending": true
     }
   },
-  "updated_counts": [
-    "qna25"
-  ]
+  "updated_counts": []
 }

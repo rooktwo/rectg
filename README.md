@@ -319,6 +319,8 @@
 | 微博热搜 | [@weiboresou](https://t.me/weiboresou) | 1,570 | 通过第三方 RSS 订阅微博热搜。 |
 
 <a id="section-channel-16"></a>
+| IngressBeijing | [@ingressbeijing](https://t.me/ingressbeijing) | 1,231 | Ingress北京公众号信息频。 |
+
 ### 👗 生活消费
 
 | 名称 | 链接 | 人数 | 简介 |
