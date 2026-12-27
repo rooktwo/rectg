@@ -1,9 +1,7 @@
 {
-  "added": [
-    "ingressbeijing"
-  ],
-  "generated_at": "2026-12-26T22:30:36.447394+00:00",
-  "readme_sha256": "3286c5d3dd4a54744386e140d0c9f5b3ab424a53cca0ad9d4e8930c130ba5c4a",
+  "added": [],
+  "generated_at": "2026-12-27T22:30:35.655625+00:00",
+  "readme_sha256": "cc71b915b0bf20a443a677dca8ee7d65a52450b248d1c9c48e8932b0d5f5830c",
   "removed": [],
   "resources": {
     "abcthoughts": {
@@ -100,7 +98,7 @@
       "countCheckedAt": "2026-11-29T18:36:51.764945+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "awesomechatgpt": {
       "countCheckedAt": "2026-11-14T18:00:05.697990+00:00",
@@ -122,7 +120,7 @@
     },
     "backpackerscomtw": {
       "countCheckedAt": "2026-12-20T21:30:15.307012+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -559,8 +557,9 @@
       "reviewPending": true
     },
     "ingressbeijing": {
-      "countCheckedAt": "2026-12-20T15:43:38.785257+00:00",
+      "countCheckedAt": "2026-12-26T19:05:42.495000+00:00",
       "countStale": false,
+      "listConflict": false,
       "reviewPending": false
     },
     "ingresschinese": {
@@ -603,13 +602,13 @@
       "countCheckedAt": "2026-11-27T03:51:06.966807+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "jinxw": {
       "countCheckedAt": "2026-11-28T18:51:51.959832+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "jisfw": {
       "countCheckedAt": "2026-11-14T18:54:16.623108+00:00",
@@ -781,7 +780,7 @@
     },
     "mindiworldnews": {
       "countCheckedAt": "2026-12-20T21:29:12.324496+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -877,7 +876,7 @@
     },
     "onepiecexxx": {
       "countCheckedAt": "2026-12-20T21:30:25.786723+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -1291,7 +1290,7 @@
     },
     "technews_tw": {
       "countCheckedAt": "2026-12-20T21:30:04.831707+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -1555,7 +1554,7 @@
     },
     "ustv_stock": {
       "countCheckedAt": "2026-12-20T21:30:46.735445+00:00",
-      "countStale": false,
+      "countStale": true,
       "listConflict": false,
       "reviewPending": false
     },
@@ -1563,7 +1562,7 @@
       "countCheckedAt": "2026-11-27T18:43:44.369249+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "vanillatg": {
       "countCheckedAt": "2026-11-14T20:44:14.589931+00:00",
@@ -1653,7 +1652,7 @@
       "countCheckedAt": "2026-11-28T18:51:30.987766+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "yehpopsci": {
       "countCheckedAt": "2026-12-25T18:57:41.407150+00:00",
@@ -1746,5 +1745,7 @@
       "reviewPending": true
     }
   },
-  "updated_counts": []
+  "updated_counts": [
+    "ingressbeijing"
+  ]
 }
