@@ -1,6 +1,6 @@
 {
   "added": [],
-  "generated_at": "2026-12-27T22:30:35.655625+00:00",
+  "generated_at": "2026-12-28T22:30:34.014927+00:00",
   "readme_sha256": "cc71b915b0bf20a443a677dca8ee7d65a52450b248d1c9c48e8932b0d5f5830c",
   "removed": [],
   "resources": {
@@ -224,7 +224,7 @@
       "countCheckedAt": "2026-11-28T04:52:17.682471+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "cantonweather": {
       "countCheckedAt": "2026-11-15T18:32:04.888785+00:00",
@@ -506,7 +506,7 @@
       "countCheckedAt": "2026-11-28T07:13:06.902737+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "hkfloods": {
       "countCheckedAt": "2026-12-17T20:12:24.170312+00:00",
@@ -524,7 +524,7 @@
       "countCheckedAt": "2026-11-28T14:12:08.198943+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "ibeta_channel": {
       "countCheckedAt": "2026-11-14T18:48:40.205833+00:00",
@@ -668,7 +668,7 @@
       "countCheckedAt": "2026-11-28T15:53:49.162934+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "laoself": {
       "countCheckedAt": "2026-11-14T19:00:03.812155+00:00",
@@ -1496,7 +1496,7 @@
       "countCheckedAt": "2026-11-28T10:14:36.781044+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "tw_economic_news": {
       "countCheckedAt": "2026-12-22T19:58:46.513716+00:00",
@@ -1712,7 +1712,7 @@
       "countCheckedAt": "2026-11-28T18:52:23.388323+00:00",
       "countStale": true,
       "listConflict": false,
-      "reviewPending": false
+      "reviewPending": true
     },
     "zh_wool": {
       "countCheckedAt": null,
@@ -1745,7 +1745,5 @@
       "reviewPending": true
     }
   },
-  "updated_counts": [
-    "ingressbeijing"
-  ]
+  "updated_counts": []
 }
