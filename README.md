@@ -216,7 +216,7 @@
 
 | 名称 | 链接 | 人数 | 简介 |
 | --- | --- | ---: | --- |
-| 凡人修仙传4K「每周六11点更新」 | [@fanren4k](https://t.me/fanren4k) | 109 | 每周六更新凡人修仙传4K。 |
+| 凡人修仙传 4K｜高清原盘连载 | [@fanren4k](https://t.me/fanren4k) | 109 | 《凡人修仙传》动画 4K / 1080P 高清连载自动同步更新。 |
 | 电影爱好者 | [@MovieAnywhere](https://t.me/MovieAnywhere) | 26,848 | 电影爱好者讨论群入口，供影迷交流电影。 |
 | 國家地理雜誌 中文版 | [@natgeomedia](https://t.me/natgeomedia) | 14,841 | 《国家地理》杂志中文版的内容更新。 |
 | 人人影视字幕文件 | [@yyets_subtitles](https://t.me/yyets_subtitles) | 7,298 | 分享人人影视字幕文件。 |
@@ -325,7 +325,7 @@
 
 | 名称 | 链接 | 人数 | 简介 |
 | --- | --- | ---: | --- |
-| 鸭鸭｜远程工作与招聘 | [@ReeJob](https://t.me/reejob) | 8 | 远程工作与招聘，交流求职和面试。 |
+| 鸭鸭远程招聘｜开发·产品·设计·运营 | [@ReeJob](https://t.me/reejob) | 8 | 远程工作与招聘，交流求职和面试。 |
 | 悟空的日常TG频道 | [@daily5kong](https://t.me/daily5kong) | 19,134 | 悟空的博客更新与资源索引。 |
 | rvalue的生草日常 | [@rvalue_daily](https://t.me/rvalue_daily) | 8,814 | rvalue 的个人频道与日常记录。 |
 | 笔记本：Lin's 文字世界 : 个人见闻/B站视频/网络见闻 | [@LinsBookA](https://t.me/LinsBookA) | 8,089 | Lin 的文字随笔、网络见闻与生活记录。 |
@@ -418,7 +418,7 @@
 | Wolley News | [@wolleynews](https://t.me/wolleynews) | 462 | Wolley 社区助手入口，机器人主页有账号绑定与评论通知的说明。 |
 | PVSZ for QuanX | [@PVSZforQuanX](https://t.me/PVSZforQuanX) | 346 | PVSZ for QuanX 图标项目的社区讨论入口。 |
 | 无籽水稻种植基地 | [@seedless_channel](https://t.me/seedless_channel) | 315 | 频道原创内容采用 CC BY-SA 4.0 授权。 |
-| 技术拾荒者 | [@tech_scavenger](https://t.me/tech_scavenger) | 458 | 分享故障排查、性能优化和架构取舍的工程实践。 |
+| 技术拾荒者｜编程与工程实战 | [@tech_scavenger](https://t.me/tech_scavenger) | 458 | 分享故障排查、性能优化和架构取舍的工程实践。 |
 | QDOWGLE | [@ZH_wool](https://t.me/ZH_wool) | 114 | - |
 | Tbo 交流群 | [@TboJiangGroup](https://t.me/TboJiangGroup) | 51 | Tbo 框架用户讨论群的加入入口。 |
 | 𝐕 𝐀 𝐆 𝐔 𝐄 - 針 | [@oz_sensei](https://t.me/oz_sensei) | 46 | - |
